@@ -78,7 +78,7 @@ Kimse itiraz etmedi.
 
 Kimse de tam anlamadı.
 
-Lu Shen yedi satırlık şeridi katlayıp yazı tomarına koydu. Kaydı yeni bir şeride geçirirken *bedel* kelimesini *kan* olarak yazdı. Taş üzerine kazınacak kelime somut olmalıydı — Çin saray kayıtlarında da böyleydi. Soyut kelimeler unutulurdu. Kan somuttu. Bedel soyuttu. Ve soyutun torunları olmuyordu.
+Lu Shen yedi satırlık şeridi katlayıp yazı tomarına koydu. Kaydı yeni bir şeride geçirirken *bedel* kelimesini *kan* olarak yazdı. Taş üzerine kazınacak kelime ona göre somut olmalıydı; saray kayıtlarını tutarken öğrendiği alışkanlık buydu. Soyut kelimelerin daha kolay unutulacağına inanıyordu. Kan somuttu. Bedel soyuttu. Ve soyutun torunları olmuyordu.
 
 Eirene bunu biliyordu.
 

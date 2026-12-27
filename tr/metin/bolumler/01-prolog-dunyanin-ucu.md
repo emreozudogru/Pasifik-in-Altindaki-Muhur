@@ -18,7 +18,7 @@ Mısır'daki eski rahipler, Babil'deki yıldız kâtipleri, Pers ateş tapınakl
 
 Bugün biz oraya Japonya diyoruz. Ama o dönemin gizli kayıtlarında adı farklıydı: **Güneşin Arkasındaki Kapı.** Ve oraya götürülen şey, insan değildi. Tam olarak insan değildi.
 
-Onu yakaladıktan sonra oraya taşımaları yedi yıl sürdü; dünyanın ucunda kapıyı kapatmak yedi mühürle mümkün oldu ve nice cana mal oldu. Ama onu oraya götürenlerin hiçbiri, asıl soruyu sormadı: Bir şey neden bu kadar kolay yakalanır?
+Onu yakaladıktan sonra oraya taşımaları yedi yıl sürdü; dünyanın ucunda kapıyı kapatmak yedi mühürle mümkün oldu ve nice cana mal oldu. Ama onu oraya götürenlerin hiçbiri asıl soruyu yüksek sesle sormadı: Bir şey neden bu kadar kolay yakalanır?
 
 ---
 
