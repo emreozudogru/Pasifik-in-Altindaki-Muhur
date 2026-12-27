@@ -8,7 +8,7 @@ Bunu bir anda fark etmedi. Yalnızlık öyle gelmez; bir oda dolusu insan tek te
 
 Ya da Ren öyle sanıyordu. Çünkü Kerem, kaybolmadan önce ona şifreli bir dosya göndermişti. Dosyanın adı şuydu: **YEDINCI_MUHUR.zip**.
 
-Ren dosyayı açmak için üç gün uğraştı. Üç gün, üç gece; kahve, ekran ışığı, yanlış denenen yüzlerce parola. Kerem bir siber güvenlik mühendisiydi; Ren onun parolayı kendisinin bulabileceği bir yerden seçtiğini düşünüyordu. Bir anlam taşımalıydı. Ren sonunda anladı: şifre, İstanbul defterindeki o cümlenin son kelimesiydi — "onu hapsetmek isteyen önce kendini susturur." Son kelime: "Susturur." Yazdı. Dosya açıldı. Ve Ren, Kerem'in sesini son kez, yazıyla duydu.
+Ren dosyayı açmak için üç gün uğraştı. Üç gün, üç gece; kahve, ekran ışığı, yanlış denenen yüzlerce parola. Kerem bir siber güvenlik mühendisiydi; Ren onun parolayı kendisinin bulabileceği bir yerden seçtiğini düşünüyordu. Bir anlam taşımalıydı. Ren sonunda anladı: şifre, Kerem'in İstanbul defterindeki o cümle için not ettiği Türkçe çevirinin son kelimesiydi — "onu hapsetmek isteyen önce kendini susturur." Son kelime: *susturur.* İlk harfini büyük yazdı: "Susturur." Dosya açıldı. Ve Ren, Kerem'in sesini son kez, yazıyla duydu.
 
 Dosyanın içinde Kerem’in notları vardı. Kerem, En-Nakar’ın modern dünyada fiziksel varlığını korusa bile esas gücünün bilgi ağlarında büyüdüğünü düşünüyordu. Ama bu, onun zayıflığı da olabilirdi. Çünkü antik mühürler taş, gümüş ve kanla yapılmıştı. Modern mühür ise başka şeylerden yapılmalıydı: Doğrulama. Bağlam. Yavaşlatma. Unutma hakkı.
 

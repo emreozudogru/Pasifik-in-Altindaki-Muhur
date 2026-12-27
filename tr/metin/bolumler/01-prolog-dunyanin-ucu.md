@@ -94,7 +94,7 @@ Anlaşılabilirdi sadece. Tanınabilirdi. Ve beslenmediği yerde, küçülürdü
 
 Eirene eğildi. Kuru nehir yatağından düz, kara bir taş aldı. Avucunda tarttı. Soğuktu. Ağırdı. Bir kelime kadar ağır.
 
-Bu taşı kimseye göstermeyecekti. Bu taşı bir silah gibi kullanmayacaktı. Sadece taşıyacaktı — bir soru gibi. *Bunu görüyor musun? Ben görüyorum. Ve sana boyun eğmeyeceğim.*
+O gece bu taşı kimseye göstermemeye karar verdi. Onu bir silah gibi kullanmayacaktı. Sadece taşıyacaktı — bir soru gibi. *Bunu görüyor musun? Ben görüyorum. Ve sana boyun eğmeyeceğim.*
 
 Taşı cebine koydu.
 

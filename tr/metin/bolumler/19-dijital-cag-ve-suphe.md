@@ -34,7 +34,7 @@ O yıllarda Ren, En-Nakar'ın teknolojiyi doğrudan kontrol ettiğine ilişkin b
 
 Ayna bir şeyi oluşturmaz; sadece yansıtır.
 
-Ama bir ayna eğildiğinde, yansıttığı ışığı tek bir noktada toplayabilir.
+Ama içbükey bir ayna, yansıttığı ışığı tek bir noktada toplayabilir.
 
 Ren bir gece bunu defterine yazdı, sonra çizdi, sonra tekrar yazdı: Dikkat, modern çağın kanıydı. Antik mühürlerden biri sessizlikti — onu dikkatle beslememek. Ama modern dünya dikkatten para kazanıyordu. Bir cümle ne kadar çok korkutursa o kadar çok paylaşılıyor, ne kadar çok öfkelendirirse o kadar çok tıklanıyor, ne kadar çok bölerse o kadar uzun ekranda tutuyordu. Sakinlik kâr getirmezdi. Şüphe yavaş yayılırdı. Ama korku ışık hızındaydı. Sistem, sakin olanı değil, en çok kanatan cümleyi öne çıkarmak üzere kurulmuştu. Ren bunu fark ettiğinde elleri titredi: Bu sistemleri tasarlayanların amacı kötülük değil, en yüksek etkileşimi sağlamak gibi görünüyordu. Ve Ren'in incelediği örneklerde en yüksek etkileşim çoğu kez korkunun rengindeydi.
 
@@ -74,7 +74,7 @@ Kerem, şirketin kamuya açık patent başvurularını taradı. Bir patent dikka
 
 Kerem patentin başvuru tarihlerini, mucit listesini, atıf yaptığı diğer belgeleri çıkardı. Voss'un adı doğrudan görünmüyordu. Hiçbir yerde görünmüyordu. Ama patent, onun konferansta savunacağı fikrin teknik tarifiydi — duyguyu önce ölçmek, sonra adlandırmak, sonra ona en güçlü tepkiyi üretecek içeriği eşlemek. "Bu bir ürün değil," diye yazdı Kerem. "Bu bir yöntem. Ve yöntem, ondan önce de vardı, ondan sonra da var olacak. Voss patenti almıyor. Patent zaten yazılı. O sadece imzalanacak yeri gösteriyor."
 
-Ren, Arakawa'nın notlarındaki bir çeviriyi hatırladı. Çeviri, bir Mühürcü'nün En-Nakar'ın yöntemini anlattığı bir parçaydı: *"Önce korkuyu bulur. Sonra öfkeyi adlandırır. Sonra aidiyeti vaat eder. Sonra susar ve izler."*
+Ren, Arakawa'nın notlarındaki bir çeviriyi hatırladı. Çeviri, bir Mühürcünün En-Nakar'ın yöntemini anlattığı bir parçaydı: *"Önce korkuyu bulur. Sonra öfkeyi adlandırır. Sonra aidiyeti vaat eder. Sonra susar ve izler."*
 
 Patent ile Mühürcü notu arasında iki bin yılı aşkın bir zaman vardı. Ama anlattıkları şey aynıydı. Biri taşa kazınmıştı, diğeri hukuk diline. Biri "varlık" diyordu, diğeri "sistem". Ama tarif edilen mekanizma tek bir mekanizmaydı: İnsanın en kırılgan yerini bul, oraya bas, sonra geri çekil ve sonucu izle.
 

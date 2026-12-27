@@ -93,7 +93,7 @@ Bazen birkaç saniye, bir mührün ilk taşıdır.
 
 Ren o gece kâğıtlardan birini bir tren istasyonunun bankına bıraktı. İmza yok. Başlık yok. Sadece beş kural, küçük punto. Bir adam aldı, okudu, cebine koydu. Ren izlemedi uzun. İzlemek, sahiplenmek olurdu. Sahiplenmek, isim. Metroya bindi. Telefon kapalıydı. Voss yazmış mıydı, Ren bilmedi. Bilmemek, o gece, bir tür mühürdü. Evde perde kapalı. Çay soğuk. Yarım saniye, defterde, hâlâ duruyordu: *Cevap verme.* Yeterli sandı. Yeterli değildi belki. Ama sofraya oturmakta gecikenler çoğalmıştı. İlk taş, bu kadardı.
 
-Sabah telefonunu açtığında Ana'nın mesajını gördü: "Bir kâğıt buldum. Senin mi?" Ren: "İmzası yok. Uyguluyorsan yeter." Ana "uyguluyorum" dedi. Konu kapandı. Kapı dar.
+Sabah telefonunu açtığında Ana'nın mesajını gördü: "Bir tanıdık elime küçük bir kâğıt verdi. Senin mi?" Ren: "İmzası yok. Uyguluyorsan yeter." Ana "uyguluyorum" dedi. Konu kapandı. Kapı dar.
 
 Öğleden sonra Ren bir kütüphaneye girdi, beş kuralı bir ansiklopedinin arasına bıraktı. İmza yok. Çıktı. Görevli sormadı. İyi. Sokakta rüzgâr. Telefon kapalı. Voss'un sesi yoktu; yine de "başka çaren yok" cümlesi, bir reklamda, benzer tonda. Ren okumadı uzun. Okumak, masaya oturmak olurdu. Evde perde. Çay demledi. İçmedi. Soğudu. Defterde *Cevap verme.* Tarih yok, yeni. Eski tarih yetmişti. Ren kahraman olmadı. Kâğıtlar, sahipsiz, dolaştı. Sofraya oturanlar bir saniye daha gecikti. İlk taş, ikinci taş. Mühür, yığılmadan işliyordu.
 

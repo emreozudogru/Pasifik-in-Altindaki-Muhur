@@ -66,7 +66,7 @@ Astronom kardeşini öldürmedi. Bir an, öldürebileceğini hissetti — yaral�
 
 Astronom zincirleri bıraktı. Kardeşi yere düştü. Nefes alıyordu. Ama gözleri hâlâ boştu. Konuşmuyordu. Astronom yanına çöktü, kanlı eliyle kardeşinin yüzüne dokundu, adını söyledi. Onu küçüklüğünden tanıyordu; bu gözlerin ardındaki çocuğu bilirdi. Şimdi orada kimse yoktu. Kardeş yüzüne baktı ama tanımadı. Bir yabancıya bakar gibi baktı. Astronom, kardeşini durdurmuştu ama kurtaramamıştı. İkisi arasındaki fark, o gece onu yaşlandıran şey oldu.
 
-O gece kervana eşlik eden yardımcılardan birkaçı daha kendi karanlığında kayboldu — kimi kendi eliyle, kimi birbirine. Sessizlik andını içmemişlerdi; fısıltıya karşı hazırlıksızdılar. Ama yedi Mühürcü'nün hiçbiri o gece fısıltıya teslim olmadı. En-Nakar zincirlenmişti. Sabah onu hazırladıkları ağır sandığa indirdiler.
+O gece kervana eşlik eden yardımcılardan birkaçı daha kendi karanlığında kayboldu — kimi kendi eliyle, kimi birbirine. Sessizlik andını içmemişlerdi; fısıltıya karşı hazırlıksızdılar. Ama yedi Mühürcünün hiçbiri o gece fısıltıya teslim olmadı. En-Nakar zincirlenmişti. Sabah onu hazırladıkları ağır sandığa indirdiler.
 
 ---
 

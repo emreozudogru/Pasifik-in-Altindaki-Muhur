@@ -72,7 +72,7 @@ Bu, eski fısıltının modern versiyonuydu. Kelimesi kelimesine değil. Ama öz
 
 İçinden bir ses, kalk ve git, diyordu. Ama bedeni hareket etmiyordu. Çünkü konuşmanın bir yanı mantıklıydı. En korkunç kısmı buydu. Ren bazı kesin hükümlere itiraz edebilirdi. Ama korkunun gerçekten nasıl çerçevelenebildiğini, gerekçenin bazen kararın ardından geldiğini biliyordu. Adam tanıdık doğruları, onu izleyen bir avcının soğukkanlılığıyla yan yana koyuyordu.
 
-Ren, hocasının bir kenar notunu daha hatırladı; o notta Arakawa, yüzyıllar boyunca bu sesin nasıl konuştuğunu derlemeye çalışmıştı. *Asla emretmez,* diye yazmıştı hocası. *Asla tehdit etmez. Sadece zaten içinde olduğun şeyi sana gösterir ve "işte busun" der. İtiraz edemezsin, çünkü doğrudur. İşte tuzak budur — yalanla değil, gerçekle avlar.* O zaman Ren bunu fazla şiirsel bulmuştu. Şimdi, sahnedeki adam tam da bunu yaparken, notun her kelimesinin ne kadar tam, ne kadar ölçülü olduğunu anlıyordu. Arakawa bu odada hiç bulunmamıştı. Ama bu konuşmayı, ölmeden çok önce, kelime kelime tarif etmişti.
+Ren, hocasının bir kenar notunu daha hatırladı; o notta Arakawa, yüzyıllar boyunca bu sesin nasıl konuştuğunu derlemeye çalışmıştı. *En etkili olduğu anda emrediyor gibi konuşmaz,* diye yazmıştı hocası. *Tehdidi bile kendi kararın gibi duymana yol açar. Zaten içinde olan şeyi sana gösterir ve "işte busun" der. İtiraz edemezsin, çünkü doğrudur. İşte tuzak budur — yalanla değil, gerçekle avlar.* O zaman Ren bunu fazla şiirsel bulmuştu. Şimdi, sahnedeki adam tam da bunu yaparken, notun her kelimesinin ne kadar tam, ne kadar ölçülü olduğunu anlıyordu. Arakawa bu odada hiç bulunmamıştı. Ama bu konuşmanın özünü, ölmeden çok önce tarif etmişti.
 
 Voss slaytı değiştirdi. Ekranda tek bir cümle belirdi:
 

@@ -58,7 +58,7 @@ O gece, kâğıdı aldığı gece, rüya görmedi. Sabaha karşı bir kez uyand�
 
 ---
 
-Marta, metindeki bir cümleyi çevirdiğinde herkes sustu. Cümle şuydu: "Onu öldürmek isteyen onun işini yapar; onu anlamak isteyen kendi kalbini açar; onu hapsetmek isteyen önce kendini susturur."
+Marta, metindeki bir cümleyi çevirdiğinde herkes sustu. Kerem, çevirinin Türkçe karşılığını da grubun notlarına ekledi: "Onu öldürmek isteyen onun işini yapar; onu anlamak isteyen kendi kalbini açar; onu hapsetmek isteyen önce kendini susturur."
 
 Amerikalı psikiyatrist Daniel bunu şöyle yorumladı: "Bu bir varlıktan çok, bilişsel enfeksiyon gibi. Onunla mücadele etmeye çalışırken bile onun düşünce biçimini kopyalıyorsun."
 

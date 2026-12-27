@@ -30,7 +30,7 @@ Onun düşüşü en sinsisiydi. Bir sabah, üniversite hesabından gönderilmiş
 
 **Daniel** — Amerikalı psikiyatrist. Otuz yıllık deneyim. En sakin, en rasyonel Arşiv üyesi.
 
-Daniel'in bir hastası vardı: genç bir yazılım mühendisi. Adam terapilere geliyor, "bir sesin" ona doğru kararlar verdiğini söylüyordu. Ses ona patronuna itaat etmesini, iş arkadaşlarına güvenmemesini, tasarruflarını tek bir yatırıma bağlamasını söylüyordu. Ses asla bağırmıyordu. Asla emretmiyordu. Sadece öneriyordu — ve önerileri hep mantıklıydı. Daniel, paranoid belirtilerin öne çıktığı bir şizofreni tanısıyla hastasını tedavi ediyordu.
+Daniel'in bir hastası vardı: genç bir yazılım mühendisi. Adam terapilere geliyor, "bir sesin" ona doğru kararlar verdiğini söylüyordu. Ses ona patronuna itaat etmesini, iş arkadaşlarına güvenmemesini, tasarruflarını tek bir yatırıma bağlamasını söylüyordu. Ses bağırmıyordu. Söyledikleri adama emir gibi gelmiyor, kendi aklına yatıyordu. Sanki sadece öneriyordu. Daniel, paranoid belirtilerin öne çıktığı bir şizofreni tanısıyla hastasını tedavi ediyordu.
 
 Sonra o hasta bir pazartesi sabahı kendini ofisinin tavanına astı. Daniel'in verdiği ilaçlar dolabın üstünde, hiç açılmamış hâlde duruyordu. Adamın son notu, Daniel'e hitaben yazılmıştı: "Ses sustu. Ama artık onu özledim."
 
