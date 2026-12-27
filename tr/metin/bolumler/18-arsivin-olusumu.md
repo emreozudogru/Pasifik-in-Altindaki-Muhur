@@ -6,15 +6,31 @@ Ren yalnız çalışmıyordu artık. İnternette küçük, dağınık, birbirine
 
 Arşiv'de bir Brezilyalı adli bilişim uzmanı, bir Polonyalı dilbilimci, bir Türk siber güvenlik mühendisi, bir Hintli tarihçi, bir Amerikalı psikiyatrist ve Ren vardı. Hiçbiri hikâyenin tamamına inanmıyordu. Ama hepsi verilerde bir şey gördüklerini kabul ediyordu. Aynı imza farklı çağlarda tekrar ediyordu. Aynı cümle yapıları. Aynı karar kalıpları. Aynı sembolik davranış. Aynı sonuç: Kişiler ve kurumlar kendi yıkımlarını özgür irade sanıyordu.
 
-Arşiv'in kuruluşu yavaş ve temkinli olmuştu. Ren, 2011 depreminden sonra internette eski fotoğrafları ve notları ararken bir forumda Kerem'in paylaştığı bir kayda denk gelmişti. Kerem'in yazdıkları, Arakawa'nın notlarıyla örtüşüyordu. İletişim önce şifreli mesajlarla, sonra güven arttıkça daha açık yazışmalarla devam etti.
+Arşiv'in kuruluşu yavaş ve temkinli olmuştu. Ren, 2011 depreminden sonra internette eski fotoğrafları ve notları ararken bir forumda Kerem'in paylaştığı bir kayda denk gelmişti. Kerem'in yazdıkları, Arakawa'nın notlarıyla örtüşüyordu. İletişim önce şifreli mesajlarla, sonra güven arttıkça daha açık yazışmalarla devam etti. İlk aylarında Kerem bir görüntüyü olduğu gibi göndermeyi teklif etti. Ren kaynak bilgisi dışında hiçbir kişisel bilginin gerekmediğini söyledi. Kerem önce bunun işlerini yavaşlatacağını düşündü. Biraz sonra görüntüyü yeniden hazırlayıp yolladı; nereden, kimden izinle aldığını ayrı bir satırda açıklamıştı. Ren o satırı, görüntünün kendisinden daha uzun süre inceledi.
 
 Kerem'le yazışmak diğerleri gibi değildi. Kerem, ciddi bir konuyu bir espriyle kesmeyi severdi. Bir keresinde Ren'e "Bazen keşke normal bir komplo teorisine inansaydım," diye yazmıştı. "Düz dünyacılar en azından hafta sonu tatili yapabiliyor." Ren gülümsememişti ama o mesajı saklamıştı.
+
+İlk kez sesli konuştuklarında Kerem durmadan konuştu. Ren onu dinliyordu. Bir sorudan sonra uzun bir boşluk olunca Kerem bağlantının koptuğunu sandı.
+
+“Orada mısın?”
+
+“Buradayım,” dedi Ren.
+
+“Cevap vermeyince korkuyorum.”
+
+Ren bir an düşündü. "Bir nefes al. Üçe kadar say. Bazen sadece düşünüyorum."
+
+Kerem telefonda saydı. Bir, iki, üç. Ren'in cevabı geldiğinde ikisi de güldü. O günden sonra bazı geceler Kerem uzun bir sessizlikte “bir” diye yazardı. Ren “iki” yazarsa, Kerem onun orada olduğunu bilirdi. Üçüncü sayıya her zaman gerek yoktu.
+
+Bu zaman içinde birbirlerine adadan başka şeyleri de anlatmaya başladılar. Ren, annesinin mahalledeki korosundan söz etti. Kerem bir gün Ren'in de katılacağını sandı. Ren, şarkı söylemek için değil dinlemek için gittiğini anlattı. Kerem, birkaç hafta boyunca her görüşmede annesinin nasıl olduğunu sorup durdu. Başka bir görüşmede Ren, bir gün İstanbul'da ya da Tokyo'da buluşabileceklerini söyledi. Kerem bunu önce çok ister gibi konuştu, sonra sustu. Hayatında uçağa hiç binmediğini itiraf etti. Ren ona korkusunun saçma olduğunu söylemedi. “O zaman şimdilik böyle devam ederiz,” dedi.
+
+Kerem bu cümleyi sevdi. Bir şey yapması için kendisine bir sebep gösteriliyordu hep; ilk kez birini hayal kırıklığına uğratmadan hayır diyebilmişti.
 
 Başka bir gece, geç saatte, Kerem içini döktü: "Bunun gerçek olduğunu düşünmek istemiyorum. Çünkü gerçekse, hiçbir şey eskisi gibi olmayacak. Ama sahte olduğunu da düşünemiyorum. Çünkü o zaman neden korktuğumu bilemem."
 
 Ren'in cevabı kısaydı: "Aynı şey."
 
-O gece ikisi de uzun süre uyuyamadı. Ama aynı şeyi bilmek, yalnız olmadığını hissettirmeye yetiyordu.
+O gece ikisi de uzun süre uyuyamadı. Ama aynı şeyi bilmek, yalnız olmadığını hissettirmeye yetiyordu. Daha sonra Kerem ona, kendisine günlerce ulaşamazsa arayabileceği bir yakınının iletişim bilgisini verdi. Ren de aynı şeyi yaptı. Önce insanı soracaklardı, sonra dağınık kayıtları inceleyeceklerdi. Kerem bunu ciddi bir sesle söyleyip hemen ardından ekledi: “Gecenin ikisinde duş alıyorsam kayıp sayılmıyorum, tamam mı?” Ren bir daha güldü.
 
 Sabaha karşı Kerem bir taslak açtı. Konu: "Ada. İsim." Sonra sildi. "Ada" kelimesi bile fazla gelmişti. Ren'e yazmadı. Yazmak, paylaşmak, işareti çoğaltmaktı. Bunun yerine ekranı kapattı, mutfağa gitti, su içti. Camdan İstanbul ışıkları. Pencere aralıktı. Kerem kapattı. Nedenini bilmedi. Elleri bildi. Sabah Ren'e sadece "uyudun mu" yazdı. Ren: "Hayır." Yeterli. İsim yoktu. Kapı dar kaldı.
 
@@ -74,7 +90,9 @@ Adam omuz silkti. "Nagasaki’deki eski hastane kayıtlarını arıyormuşsunuz.
 
 Ren zarfı aldı. Teşekkür etti. Kapıyı kapattı. Kâğıdı camın önüne koydu. Dışarıda akşam. Bir an, aklından ileride tanıyacağı bir ses geçti; henüz adı yoktu. Yine de elini kâğıttan çekti. Cevap yazmadı. Kimseye sormadı. Kâğıdı Arakawa'nın kendisine verdiği notların arasına koydu. Kurşun parçasını da aynı çekmecede sakladı.
 
-Ertesi gün Kerem'e bu zarfı anlatmayı düşündü: "Biri bana Nagasaki'den kâğıt getirdi." Yazmadı. Paylaşmak, işaret çoğaltmaktı. İşaret çoğaldıkça kapı genişlerdi; bunu defterde okumuştu. Kâğıdı yalnız taşıdı. Haftalarca cebinde, sonra çekmecede. Hastane koridorunda Voss "başka çaren yok" dediğinde, o cümle *Do not answer* ile çarpışacaktı. Ren o gün cevap vermeyecekti. Kâğıt, o anda, işe yarayacaktı.
+Ertesi gün Kerem'e bu zarfı anlatmayı düşündü: "Biri bana Nagasaki'den kâğıt getirdi." Yıllar içinde aralarında bir alışkanlık oluşmuştu: birbirlerine bütün belgeyi göndermeleri gerekmiyordu, ama yeni bir şey bulduklarında varlığından söz ederlerdi. Bu kez Ren o basit haberi bile yazmadı. Kerem'in zaten elinde bir defter vardı. Bir de kendi bulmuş olduğu kâğıdı ona anlatırsa ne kadar ilerleyeceğini düşünüyordu.
+
+Paylaşmak, işaret çoğaltmaktı. İşaret çoğaldıkça kapı genişlerdi; bunu defterde okumuştu. Ren, Kerem'in bununla ilgili ne düşüneceğine sormadan karar verdi. Kâğıdı yalnız taşıdı. Haftalarca cebinde, sonra çekmecede. Hastane koridorunda Voss "başka çaren yok" dediğinde, o cümle *Do not answer* ile çarpışacaktı. Ren o gün cevap vermeyecekti. Kâğıt, o anda, işe yarayacaktı.
 
 O gece, kâğıdı aldığı gece, rüya görmedi. Sabaha karşı bir kez uyandı. Camın önünde durdu. Perdeyi aralamadı. Deniz yoktu, sadece sokak lambası. Yine de o tarafa bakmamak, bir alışkanlık gibi geldi. İyi bir gece sayılırdı.
 

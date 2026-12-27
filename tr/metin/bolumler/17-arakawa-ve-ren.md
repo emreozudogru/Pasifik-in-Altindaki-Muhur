@@ -40,13 +40,31 @@ Ren bir şey söyleyecek oldu. O tarihe Arakawa ile bir çalışma koymuştu. An
 
 Dinleti günü Ren arka sıralardan birine oturdu. Annesi sahnede onu görünce belli belirsiz elini kaldırdı. Bir şarkının ortasında gerçekten şaşırdı, sonra yandakini dinleyip yeniden katıldı. Ren eve dönene kadar annesine bunu söylemedi. Kadın yolda kendisi anlattı, kendi hatasına güldü. Ren de güldü. O akşam yanında hiçbir belge yoktu.
 
-Arakawa neden ona çekildiğini bir gün kendi kendine itiraf etti: çünkü Ren'in sessizliği onunkine benziyordu, ama daha derindi. Kendisi yıllarca konuşmaya, ikna etmeye, kanıtlamaya çalışmış ve yorulmuştu. Ren hiç başlamamıştı bile. Ona sandığı göstermedi — henüz değil — ama bazı kâğıtları çözmesi için verdi. Ren onlara haftalarca dokunmadı, sonra tek bir not getirdi: "Bunu yazan kişi, okunmasını değil, hatırlanmasını istemiş." Arakawa o akşam ilk kez, bu işi bir gün bırakabileceğini düşündü; çünkü bırakacak birini bulmuştu. Yanılmıyordu. Sadece sırayı yanlış biliyordu. Son aylarda, Ren'i bir akşam odasında tutup sandığı da gösterdi. Kırık pusulayı çıkarıp ona bıraktı; belki iğnesini onarabilirdi. Ren'e verdiği kâğıtların arasında parmak izini gösteren sürtme kopyasının fotokopisi ve Lu Shen'e atfedilen son notun bir sureti de vardı. Sandıktaki nüsha Arakawa'da kaldı.
+Arakawa neden ona çekildiğini bir gün kendi kendine itiraf etti: çünkü Ren'in sessizliği onunkine benziyordu, ama daha derindi. Kendisi yıllarca konuşmaya, ikna etmeye, kanıtlamaya çalışmış ve yorulmuştu. Ren hiç başlamamıştı bile. Ona sandığı göstermedi — henüz değil — ama bazı kâğıtları çözmesi için verdi. Ren onlara haftalarca dokunmadı, sonra tek bir not getirdi: "Bunu yazan kişi, okunmasını değil, hatırlanmasını istemiş." Arakawa o akşam ilk kez, bu işi bir gün bırakabileceğini düşündü; çünkü bırakacak birini bulmuştu. Ama kararını vermeden önce Ren'e küçük bir görev verdi: ertesi seminerde, kâğıtlarından birindeki çeviriyi savunmasını istedi. Ren çevirisini vermeye hazırdı; konuşmak istemiyordu.
+
+“Yanlış çıkarsam?” dedi.
+
+Arakawa elindeki kalemi masaya bıraktı. “O zaman düzeltirsin.”
+
+“Söylediğim şey geri alınamaz.”
+
+“Söylemediğin de, bazen.”
+
+Ren o hafta seminerde tek bir cümle kurdu. Bir başka öğrencinin, eski bir yazının anlamı üzerinde fazla kolay emin olmasına itiraz etmişti. Yanlış olabilecek tek bir işareti gösterdi. Öteki öğrenci destek istedi, sonra metne yeniden baktı. Ren'in işaret ettiği yer belirsizdi gerçekten. Konu değişti. Ren o gün yanılmış olabileceği bir şeyi söylemiş, dünya yıkılmamıştı.
+
+Daha sonra Arakawa, koridorda yanından geçerken yalnızca “İyi,” dedi. Ren gülümsedi. Arakawa, bu işi bir gün gerçekten bırakabileceğine o gün inanmıştı. Yanılmıyordu. Sadece sırayı yanlış biliyordu. Son aylarda, Ren'i bir akşam odasında tutup sandığı da gösterdi. Kırık pusulayı çıkarıp ona bıraktı; belki iğnesini onarabilirdi. Ren'e verdiği kâğıtların arasında parmak izini gösteren sürtme kopyasının fotokopisi ve Lu Shen'e atfedilen son notun bir sureti de vardı. Sandıktaki nüsha Arakawa'da kaldı.
 
 Son aylarda değişti. Sandığı artık bölümde değil, evinde tutuyordu. Kapısını kilitler oldu. Aynı sokaktan iki gün üst üste geçmezdi. Öğrencilerine e-postaları kısaldı, imzasız hâle geldi. Bir keresinde Ren'e, koridorda, alçak sesle, "Bir şeyi araştırdığını sandığın anda, aslında o şey seni okuyordur," dedi ve hızla uzaklaştı. Ren bunu paranoya sandı. Sonra sanmaz oldu.
 
 Aynı hafta, Arakawa'nın dairesinde, denize bakan pencere perdesi hep kapalıydı. Komşu sormuştu: "Manzara güzel, neden?" Arakawa gülümsemişti: "Rüzgâr." Yalan değildi. Tam da değildi. Bir gece telefon çaldı. Bilinmeyen numara. Arakawa baktı, açmadı. Üç kez çaldı. Dördüncü kez çalmadı. Sabah sesli mesaj yoktu. Arakawa not defterine yazdı: *Cevap verme. Bazen en eski kural.* Sonra üstünü çizdi. Ren'e göstermedi.
 
-Ertesi akşam Ren, ofiste, Arakawa'nın masasına bir soru notu bırakmıştı: "Verdiğiniz sürtme kopyasındaki parmak izi kimin?" Arakawa notu okudu, cevap yazmadı. Notu çekmecesine koydu. Ren bir hafta bekledi. Soru boşa düştü. Ren sormayı bıraktı. Yıllar sonra, hastane koridorunda, o susuşun kendi ailesinin geçmişiyle bir ilgisi olabileceğini düşünecekti.
+Ertesi akşam Ren, ofiste, Arakawa'nın masasına bir soru notu bıraktı: "Verdiğiniz sürtme kopyasındaki parmak izi kimin?" Arakawa notu okudu, cevap yazmadı. Notu çekmecesine koydu.
+
+Ren bir hafta sonra ofis kapısını çaldı. “Bilmiyorsanız, söyleyebilirsiniz,” dedi.
+
+Arakawa yüzüne baktı. Bir zamanlar ona yanılmanın o kadar tehlikeli olmadığını kendisi öğretmişti. Şimdi bu öğrencinin bir şeyleri bilmemesini, yanlış bilmesinden daha güvenli buluyordu. “Üzerinde çalışma,” dedi.
+
+Ren kâğıtlarını topladı. Arakawa'nın önceden anlattığı o şeyi, söylemediğin bir şeyin de bazen geri alınamadığını hatırladı. Hocası ona artık güvenmiyor muydu, yoksa onu kendisinden korumaya mı çalışıyordu? İkisi arasındaki farkı öğrenemedi. Ren sormayı bıraktı. Yıllar sonra, hastane koridorunda, o susuşun kendi ailesinin geçmişiyle bir ilgisi olabileceğini düşünecekti.
 
 O hafta Arakawa bir gece sandığı açtı, kapattı. Parmak izine bakmadı uzun. Bakmak, sormak olurdu. Sormak, cevap isterdi. Cevap, o dairede, henüz erken geldi. Perde kapalı kaldı. Komşu bir daha sormadı. İyi. Arakawa deftere yazdı: *Ren sormasın. Ben de cevap vermeyeyim.* Üstünü çizmedi bu kez. Çizmek, silmek, bazen iz bırakırdı. Sabah ofiste Ren'e baktı, selam vermedi. Selam da sesti, o sabah. Ren anladı ya da anlamadı. Sormadı.
 

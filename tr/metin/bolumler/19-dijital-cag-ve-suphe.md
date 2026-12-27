@@ -147,7 +147,11 @@ Gece yarısı forumda yeni bir başlık açıldı: *Kuroshima. Gerçek mi?* Ren 
 
 Öğleden sonra Ana yazdı: "Forumda bir şey vardı. Gördün mü?" Ren üç nokta yazdı, sildi. "Hayır," diye cevapladı. Yalan değildi, diye düşündü Ren; tıklamamıştı. Ama başlığı görmüştü. Ana "tamam" dedi. Konu kapandı. Küçük bir yalan, büyük bir kapıdan daha güvenliydi. Ren ekranı kapattı. Ellerini ovuşturdu. Soğuktu. Dışarıda trafik. İçeride, bir süre, sadece saat tiktak etti.
 
-Gece, Kerem aradı. Bir kez. Ren baktı. Açmadı. Sonra mesaj: "Sadece sesini duymak istedim." Ren yazdı: "Yarın." Sildi. Yerine: "Uyuyorum." Yalan. Kerem "tamam" dedi. Konu kapandı. Ren perdeyi çekti. Tokyo ışıkları çizgi. Forum başlığı aklında, tıklanmamış. Tıklamamak, yarın da sürecekti. Belki. Şimdilik, saat tiktak, kapı dar.
+Gece, Kerem aradı. Bir kez. Ren baktı. Açmadı. Sonra mesaj: "Sadece sesini duymak istedim." Altına tek kelime yazdı: "Bir."
+
+Ren daha önce defalarca o mesaja "iki" diye cevap vermişti. Bu kez parmaklarını klavyenin üzerinde tuttu. Yukarıdaki forum başlığını düşünmeden Kerem'le konuşamayacağını sanıyordu. Yazdı: "Yarın." Sildi. Yerine "Uyuyorum" yazdı. Yalan.
+
+Kerem "tamam" dedi. Konu kapandı. Ren perdeyi çekti. Tokyo ışıkları çizgi. Forum başlığı aklında, tıklanmamış. Bir arkadaşın yalnızca sesini duymak istemesi başka bir şeydi elbette. O gece Ren iki şeyi de kapalı tuttu. Şimdilik, saat tiktak, kapı dar.
 
 Sabah Ana yine yazdı: "Sildiğimizi sandığımız şey geri gelebilir." Ren: "Belki." Sonra: "Yine de tıklama." Ana "anladım" dedi. İki kadın, ekranlar arasında, isimsiz bir kuralı tuttu. Forum boş kaldı. Bir süre.
 

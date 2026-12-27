@@ -22,7 +22,11 @@ Beş parmak, ince, bir kadın eli. Defterin ilk sayfasında, mürekkebi solmuş.
 
 Sonra, bir gece — neden yaptığını kendisi de tam bilmeden — eski görüntüyü modern bir örnekle karşılaştırmayı düşündü.
 
-Arşiv'in ilk yıllarında, tarihî parmak izleri üzerine çalışırken kendi küçük deneme veri kümelerini hazırlamışlardı. Test için Kerem ve Ren, kendi izlerini gönüllü olarak paylaşmıştı. Kayıtlarda adları yerine iki kod vardı. Kerem o eski görüntüyü test koleksiyonuna karşılaştırılmak üzere verdi.
+Arşiv'in ilk yıllarında, tarihî parmak izleri üzerine çalışırken kendi küçük deneme veri kümelerini hazırlamışlardı. Test için Kerem ve Ren, kendi izlerini gönüllü olarak paylaşmıştı. Kayıtlarda adları yerine iki kod vardı. Bu örnekleri, görüntülerdeki benzerliğin nasıl ölçüldüğünü anlamak için vermişlerdi; başka bir amaçla kullanmadan önce yeniden konuşacaklarına söz vermişlerdi.
+
+Kerem, Ren'den izin almak için bir mesaj taslağı açtı. Ona neyi düşündüğünü anlatmadan bir cevap istemesi mümkün değildi. Anlatırsa, Ren'in buna nasıl tepki vereceğinden korktu. Ekranda iki küçük kod vardı. Sadece deneme, diye düşündü. Hiçbir şey eşleşmezse, Ren'e gereksiz yere korkusunu göstermemiş olacaktı.
+
+Mesaj göndermedi. Kerem o eski görüntüyü test koleksiyonuyla karşılaştırdı.
 
 Ekran bir sonuç gösterdi.
 
@@ -38,7 +42,7 @@ Kerem o gece hiçbir şey yazmadı.
 
 Ertesi gün de. Ren sonradan, bu iki günlük sessizliğin, Kerem'in tüm yazışmalarındaki en uzun boşluk olduğunu fark edecekti. Kerem susmuştu — çünkü ilk kez, söyleyeceği şeyden korkmuştu.
 
-Ne diyecekti? *Ren, iki bin yıl önce o varlığı mühürleyen kadının parmak izi seninkine ürkütücü derecede benziyor. Soydan geçen bir benzerlik bu kadarını tek başına açıklamaz. Bunun ne anlama geldiğini bilmiyorum. Ama sanki aynı hikâyeye çağrılıyorsun.*
+Ne diyecekti? *Ren, izin istemeden izini karşılaştırdım.* Önce o cümleyi kurması gerekirdi. Ama onun önüne geçen daha ağır bir cümle vardı: *İki bin yıl önce o varlığı mühürleyen kadının parmak izi seninkine ürkütücü derecede benziyor. Soydan geçen bir benzerlik bu kadarını tek başına açıklamaz. Bunun ne anlama geldiğini bilmiyorum. Ama sanki aynı hikâyeye çağrılıyorsun.*
 
 Bunu nasıl yazardı? Ve yazsa, Ren ne yapardı? Belki de En-Nakar tam da bunu istiyordu — Ren'in kendi rolünü öğrenmesini, kahraman olmasını, kapıya koşmasını. Çünkü Kerem artık kuralı biliyordu: bu varlığa karşı atılan en hızlı adım, ona doğru atılan adımdı.
 
@@ -46,7 +50,9 @@ Sonunda bir karar verdi. Bir taslak açtı. Konu satırına yazdı: "Eirene'nin 
 
 Sonra parmakları klavyenin üstünde durdu.
 
-Eşleşme sonucunu sildi. Ham görüntüleri ayrı ayrı sakladı. Yalnızca konu satırını bıraktı — boş bir gövdenin üstünde asılı duran bir başlık. Bir uyarı değil; bir soru işareti. Ren bulursa, kendisi bağlantıyı kurardı. Kuramazsa, demek ki henüz hazır değildi. Kerem, bilgiyi vermek yerine, onu bölmüştü — tıpkı eski Mühürcüler gibi, ama bunu öğrenmeden, içgüdüyle.
+Eşleşme sonucunu sildi. Ham görüntüleri ayrı ayrı sakladı. Yalnızca konu satırını bıraktı — boş bir gövdenin üstünde asılı duran bir başlık. Bir uyarı değil; bir soru işareti. Ren bulursa, kendisi bağlantıyı kurardı. Kuramazsa, demek ki henüz hazır değildi, diye düşündü Kerem. Bir an, bu düşüncenin ne kadar tanıdık olduğunu fark etti. Ren'in hazır olup olmadığına, kendisinden başka biri nasıl karar verebilirdi?
+
+Kerem yine de bilgiyi vermek yerine bölmüştü; tıpkı eski Mühürcüler gibi. Sonucu kendisine sakladı, ama ham görüntüleri yok etmedi. En azından Ren'in bir gün aynı görüntüleri görüp ilerlemeye ya da kendisine kızmaya karar verebilmesini istiyordu.
 
 Belki de bu, onun taşıdığı küçük mühür payıydı.
 
@@ -64,7 +70,7 @@ Ardından iki kelimeyi Türkçe söyledi. Ren bu kelimeleri Kerem'le yazışmala
 
 Kerem İngilizce devam etti:
 
-"Bak, sana bir şey söyleyecektim ama söylemeyeceğim. Çünkü söylersem, sen koşarsın. Ben de senin yerinde olsam koşardım. Onun istediği de bu zaten. O yüzden söylemiyorum. Kendin bulacaksın. Geç bulacaksın, ama doğru zamanda bulacaksın.
+"Bak, sana bir şey söyleyecektim ama söylemeyeceğim. Çünkü söylersem, sen koşarsın. Ben de senin yerinde olsam koşardım. Onun istediği de bu zaten, sanıyorum. Sana söylememeyi seçtim. Bunun senin iyiliğin için olduğuna inanıyorum ama yanılmış da olabilirim. Beni bağışlamak zorunda değilsin. Bulursan, bu kez kendin karar ver.
 
 Sadece şunu bil: yedinci mühür kan değildi. Yanlış çevirmişiz. Kan değil, bedel. Ve bedel..." Sesi bir an kesildi. "Bedel her zaman, onu en sevmediğin anda gelir. Hazır ol. Ama kahraman olma. Sakın kahraman olma."
 

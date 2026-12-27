@@ -156,7 +156,9 @@ Kerem'in notlarını tekrar açtı. Bir cümle defalarca tekrarlanıyordu: "Bede
 
 Ödenmişti.
 
-Kerem’in ayrı ayrı sakladığı iki parmak izi görüntüsü hâlâ dosyadaydı. Ren eski izin yüksek çözünürlüklü fotoğrafını kendi izinin görüntüsüyle yan yana açtı. Eirene'nin izi. İki bin yıllık soru. Benziyorlardı — aynı incelik, aynı eğim — ama tam örtüşmediler.
+Kerem’in ayrı ayrı sakladığı iki parmak izi görüntüsü hâlâ dosyadaydı. Ren birinin kodunu tanıdı; yıllar önce deneme için vermiş olduğu kendi iziydi. Önce sonucu değil, Kerem'in kendisine neden sormadığını düşündü. Bir gün bir şey bulduklarında birbirlerine bir haber vereceklerdi. Şimdi Kerem bu sözünü tutmamıştı. Ren de ona Warren'ın zarfından söz etmemişti. Bu karşılıklılığı görmek, Kerem'e kızgınlığını söndürmedi; yalnızca kızgınlığın içinde başka bir şey daha olduğunu gösterdi.
+
+Ren eski izin yüksek çözünürlüklü fotoğrafını kendi izinin görüntüsüyle yan yana açtı. Eirene'nin izi. İki bin yıllık soru. Benziyorlardı — aynı incelik, aynı eğim — ama tam örtüşmediler.
 
 Kerem'in "karşılaştırma dosyası"nın neden boş olduğunu şimdi anlar gibi oldu. Kerem bu benzerliği bulmuş olmalıydı. Ren, iki izin ancak bedel ödendiğinde üst üste oturacağı düşüncesini zihninden atamıyordu. Eirene bunu iki bin yıl önce bilmişti: parmak izi bir kimlik değil, bir soruydu. *Bedeli ödemeye hazır mısın?*
 
