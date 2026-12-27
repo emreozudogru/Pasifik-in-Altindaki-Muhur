@@ -14,7 +14,7 @@ Bir zamanlar antik çağların insanları onu dünyanın ucuna hapsetti. Atom at
 
 Eski kayıtlarda Lu Shen’in son bir notu vardır. Bu notun gerçekliği tartışmalıdır. Bazılarına göre sonradan eklenmiştir. Bazılarına göre bütün hikâyenin anahtarıdır. Not şudur: “Düşman dışarıda olduğu sürece onu zincirle. İçeri girdiğinde onu isimlendirme. Sadece tanı. Çünkü tanınan karanlık küçülür; tapılan karanlık büyür.”
 
-Aynı parşömenin kenarında, başka bir el yazısı vardı. Daha kadınsı. Daha eski. Tek kelime: **Bedel.**
+Notun bugüne ulaşan nüshasının kenarında, daha eski bir el yazısından kopyalanmış gibi duran tek bir kelime vardı: **Bedel.**
 
 Kerem kaybolduktan üç ay sonra, kayıtları dağıtmak için Tokyo'ya dönmüş olan Ren, hocasının sandığından çıkan kırık pusulayı tamir etmeye çalışıyordu. Cam çatlaktı; iğne takılı kalmıştı. Pusulayı çevirdiğinde iğne, bugüne dek takıldığı güneybatıdan kuzeybatıya kaydı. Kuroshima’ya değil, Ege yönüne.
 

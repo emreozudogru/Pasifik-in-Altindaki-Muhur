@@ -8,9 +8,9 @@ Bazen de, kimin yendiğini söylemek o kadar kolay değildi.
 
 ## I. Dünyanın Ucu
 
-MÖ 217 yılı.
+Bu yolculuğun hikâyesi MÖ 217 yılında başladı.
 
-Roma henüz bütün dünyaya hükmetmiyordu. Çin'de Qin Hanedanı ülkeyi birleştireli yalnızca birkaç yıl olmuştu. Hindistan'da imparatorluklar parçalanıp yeniden birleşiyor, Akdeniz'de Kartaca ile Roma birbirini boğazlıyordu. O zamanlar dünyanın haritaları eksikti. İnsanlar doğuya gittikçe güneşin doğduğu yere, batıya gittikçe ölülerin ülkesine varacaklarına inanırlardı. Denizlerin sonunda uçurumlar, dağların ardında tanrıların sarayları, çöllerin ötesinde cinlerin şehirleri olduğu söylenirdi.
+Roma henüz bütün dünyaya hükmetmiyordu. Çin'de Qin Hanedanı ülkeyi birleştireli yalnızca birkaç yıl olmuştu. Hindistan'da Aşoka'nın ölümünün ardından Maurya İmparatorluğu hâlâ geniş toprakları yönetiyor, Akdeniz'de Kartaca ile Roma birbirini boğazlıyordu. O zamanlar dünyanın haritaları eksikti. İnsanlar doğuya gittikçe güneşin doğduğu yere, batıya gittikçe ölülerin ülkesine varacaklarına inanırlardı. Denizlerin sonunda uçurumlar, dağların ardında tanrıların sarayları, çöllerin ötesinde cinlerin şehirleri olduğu söylenirdi.
 
 Ama bazıları daha fazlasını biliyordu.
 
@@ -18,7 +18,7 @@ Mısır'daki eski rahipler, Babil'deki yıldız kâtipleri, Pers ateş tapınakl
 
 Bugün biz oraya Japonya diyoruz. Ama o dönemin gizli kayıtlarında adı farklıydı: **Güneşin Arkasındaki Kapı.** Ve oraya götürülen şey, insan değildi. Tam olarak insan değildi.
 
-Onu oraya götürmek için yedi yıl, yedi mühür ve sayısız ölü gerekti. Ama onu oraya götürenlerin hiçbiri, asıl soruyu sormadı: Bir şey neden bu kadar kolay yakalanır?
+Onu yakaladıktan sonra oraya taşımaları yedi yıl sürdü; dünyanın ucunda kapıyı kapatmak yedi mühürle mümkün oldu ve nice cana mal oldu. Ama onu oraya götürenlerin hiçbiri, asıl soruyu sormadı: Bir şey neden bu kadar kolay yakalanır?
 
 ---
 

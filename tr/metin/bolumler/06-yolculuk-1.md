@@ -42,11 +42,11 @@ Eirene yanına gitti. Adamın ellerini tuttu, açtı, kendi önünde saydı: bir
 
 Matematikçi ona baktı. Gözlerinde, sayıların hiç barındırmadığı bir şey vardı: kesinlik. "Hayır," dedi sakince. "Ben zaten ölmüşüm. Denklem öyle diyor. Sen yanlış sayıyorsun."
 
-O gün, ölmeden önce, Lu Shen'e küçük bir kâğıt parçası uzattı. Üzerinde tek bir kelime yazılıydı — kendi dilinde, ama altına başka dillerde de yazmıştı, sanki bu kelimenin her dilde söylenmesi gerektiğini biliyormuş gibi. Lu Shen sordu: "Bu ne?"
+O gün, ölmeden önce, Lu Shen'e küçük bir papirüs parçası uzattı. Üzerinde tek bir kelime yazılıydı — kendi dilinde, ama altına başka dillerde de yazmıştı, sanki bu kelimenin her dilde söylenmesi gerektiğini biliyormuş gibi. Lu Shen sordu: "Bu ne?"
 
 Matematikçi cevap vermedi. Sadece gülümsedi — yolculuk boyunca ilk ve son kez. Sonra, o gece, zincirleri tutan iplerden birini kendi boğazına doladı.
 
-Lu Shen kâğıdı katladı, cebine koydu. Kelimeyi okudu, ama matematikçinin neden onu bıraktığını o an anlayamadı. Yıllar sonra, dünyanın öbür ucunda, obsidyen bir odanın önünde, o kâğıdı açıp masaya koyacaktı. Kelime şuydu: **isim.** Matematikçi, ölmeden önce, dördüncü mührü bırakmıştı — onlara değil, geleceğe.
+Lu Shen papirüsü katladı, cebine koydu. Kelimeyi okudu, ama matematikçinin neden onu bıraktığını o an anlayamadı. Yıllar sonra, dünyanın öbür ucunda, obsidyen bir odanın önünde, o papirüsü açıp masaya koyacaktı. Kelime şuydu: **isim.** Matematikçi, ölmeden önce, dördüncü mührü bırakmıştı — onlara değil, geleceğe.
 
 Eirene, cesedi toprağa vermeden önce adamın ellerine son kez baktı. Donmuş, açık parmaklara. İçinden, *Hesabın tuttu mu sonunda?* diye sordu. Cevap yoktu. Sadece on parmak vardı, ve hiçbir denklem onları geri getiremezdi.
 
@@ -68,13 +68,13 @@ Sabaha karşı, kulaklarında taze balmumuyla sandığın yanında nöbet tutan 
 
 Akşam, Eirene yaşlı muhafıza balmumu bastırdı. Muhafız titredi, kabul etti. "Adımı unut," demedi kimse. Unutmak emredilmezdi; seçilirdi. Muhafız o gece rüya görmedi. Ya da gördü, hatırlamadı. Fark etmedi. Sandık sustu. Kervan uyudu, yarım.
 
-Matematikçiyi toprağa vermişlerdi; yine de o gece yemek başında boş bir yer vardı. Kimse oturmadı. Eirene suyu o yere koymadı. Koymak, isim koymak gibiydi. Lu Shen cebindeki kâğıdı yokladı, açmadı. *İsim.* Kelimenin neden bir miras olduğunu henüz bilmiyordu. Yaşlı muhafız sandığa sırtı dönük uyudu. Rüya gelmedi. Ya da geldi, isimsiz. Sabah kervan yürüdü. Boş yer, tozda kayboldu. İyi. Boşluk, bazen, en temiz kayıttı.
+Matematikçiyi toprağa vermişlerdi; yine de o gece yemek başında boş bir yer vardı. Kimse oturmadı. Eirene suyu o yere koymadı. Koymak, isim koymak gibiydi. Lu Shen cebindeki papirüsü yokladı, açmadı. *İsim.* Kelimenin neden bir miras olduğunu henüz bilmiyordu. Yaşlı muhafız sandığa sırtı dönük uyudu. Rüya gelmedi. Ya da geldi, isimsiz. Sabah kervan yürüdü. Boş yer, tozda kayboldu. İyi. Boşluk, bazen, en temiz kayıttı.
 
 Pers rahibi o sabah dua etmedi. Dua, isim isterdi. Yürüdü. Yeterli.
 
 Eirene taşını sıktı. Soğuk. Net. Yola devam.
 
-Öğleden sonra kervan dar bir geçide girdi. Rüzgâr tuz getirdi; deniz henüz görünmüyordu. Yaşlı muhafız sandığa sırtını döndü, yürüdü. "Adım," fısıltısı rüyadan kalmıştı; balmumu bastırılmıştı. Eirene su uzattı. İçti. Teşekkür yok. Lu Shen kâğıdı açmadı. Matematikçinin kelimesi cebinde, *isim*, henüz masaya konmamıştı. Konmak, dördüncü mühür olurdu; erken. Pers rahibi dua etmedi yine. Astronom suskun. Boş yer, tozda, hâlâ hissediliyordu. Kimse oturmadı oraya. Oturmak, isim koymak gibiydi. Geçit daraldı. Kervan sıkıştı, sustu. Sandık tırnak atmadı. İyi. Susmak, o geçitte, tek silahtı.
+Öğleden sonra kervan dar bir geçide girdi. Rüzgâr tuz getirdi; deniz henüz görünmüyordu. Yaşlı muhafız sandığa sırtını döndü, yürüdü. "Adım," fısıltısı rüyadan kalmıştı; balmumu bastırılmıştı. Eirene su uzattı. İçti. Teşekkür yok. Lu Shen papirüsü açmadı. Matematikçinin kelimesi cebinde, *isim*, henüz masaya konmamıştı. Konmak, dördüncü mühür olurdu; erken. Pers rahibi dua etmedi yine. Astronom suskun. Boş yer, tozda, hâlâ hissediliyordu. Kimse oturmadı oraya. Oturmak, isim koymak gibiydi. Geçit daraldı. Kervan sıkıştı, sustu. Sandık tırnak atmadı. İyi. Susmak, o geçitte, tek silahtı.
 
 Çıktılar. Gölge. Su. Yola devam. Taş soğuk. Net.
 

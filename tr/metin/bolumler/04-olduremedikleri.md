@@ -24,7 +24,7 @@ Mısırlı bunu duyduğunda diz çöktü. Anladı ki bedeni öldürmek, yalnızc
 
 İkinci denemeyi Persli yaptı.
 
-Zagros Dağları'nda, bir ateş tapınağında köşeye sıkıştırdı onu. Bu kez parçalamadı — yaktı. Ateş, Pers rahibinin tanrısıydı; arındırırdı, bitirirdi, geri dönüşü olmazdı. En-Nakar'ın o günkü bedeni alevlerin içinde çığlık attı, sonra kül oldu. Rahip külleri dört rüzgâra savurdu, hiçbir parça bir arada kalmasın diye.
+Zagros Dağları'nda, bir ateş tapınağında köşeye sıkıştırdı onu. Bu kez parçalamadı — yaktı. Ateş, Pers rahibi için kutsal bir arınma ve hakikat işaretiydi; o gün ondan geri dönüşü olmayan bir son bekledi. En-Nakar'ın o günkü bedeni alevlerin içinde çığlık attı, sonra kül oldu. Rahip külleri dört rüzgâra savurdu, hiçbir parça bir arada kalmasın diye.
 
 Aylar sonra, aynı tapınakta, genç bir rahip yükseldi. Çok yetenekliydi; ateşi herkesten iyi okuyordu. Bir gün cemaate, kâfirlerin de ateşle arındırılması gerektiğini söyledi. Tapınak, bir mabetten bir mahkemeye döndü. Yakılanların çığlıkları, En-Nakar'ın yandığı geceki çığlıktan daha uzun sürdü.
 
@@ -66,21 +66,21 @@ Kimse cevap veremedi.
 
 Ve onu ödemeye karar verdiler.
 
-Karar gecesi, masanın etrafında kimse alkışlamadı. Mısırlı astronom oğluna mektup yazdı, sonra yırttı. Pers rahibi ateşe baktı, dua etmedi. Lu Shen kâğıda bir satır yazdı: *Gidenler dönmeyebilir.* Satırı sildi. Eirene taşını masaya koydu. "Bunu götüreceğim," dedi. "Ağırlığı unutmayalım." Kimse taşın ne olduğunu sormadı. Sormak, cevap istemekti. Cevap, o gece, henüz erken geldi. Yola çıkmadan önce, her biri kendi adını bir kez fısıldadı, kendi kendine, sonra sustu. Yakalamaya hazırlandıkları varlığın adını anmadılar. Eirene taşını cebine koydu. "Bedeli unutursak," dedi, "o unutmaz." Kimse gülmedi. Şafakta onu bulmak için yola çıkacaklardı. Geri dönenler az olacaktı. Bunu herkes biliyordu. Yine de kalktılar. Güneş henüz doğmamıştı. Hava soğuktu, netti.
+Karar gecesi, masanın etrafında kimse alkışlamadı. Mısırlı astronom oğluna mektup yazdı, sonra yırttı. Pers rahibi ateşe baktı, dua etmedi. Lu Shen papirüse bir satır yazdı: *Gidenler dönmeyebilir.* Kurumadan satırı bezle sildi. Eirene taşını masaya koydu. "Bunu götüreceğim," dedi. "Ağırlığı unutmayalım." Kimse taşın ne olduğunu sormadı. Sormak, cevap istemekti. Cevap, o gece, henüz erken geldi. Yola çıkmadan önce, her biri kendi adını bir kez fısıldadı, kendi kendine, sonra sustu. Yakalamaya hazırlandıkları varlığın adını anmadılar. Eirene taşını cebine koydu. "Bedeli unutursak," dedi, "o unutmaz." Kimse gülmedi. Şafakta onu bulmak için yola çıkacaklardı. Geri dönenler az olacaktı. Bunu herkes biliyordu. Yine de kalktılar. Güneş henüz doğmamıştı. Hava soğuktu, netti.
 
 Yola çıkmadan önceki son saatte, Mısırlı astronom bir çocuğun elini tuttu. Kendi oğlu değildi; kervansarayın kapısındaki dilenci çocuk. "Adını söyleme," dedi astronom, fısıltıyla değil, işaretle. Çocuk anlamadı. Astronom cebinden bir parça ekmek verdi, gitti. Çocuk arkasından bağırdı. Astronom dönmedi. Dönmek, isim istemek olurdu. Eirene bunu gördü. Taşını sıktı. Soğuk. İlk bedel, bazen, bir çocuğun sesine sırtını dönmekti. Kervan sonunda toz kaldırdı. Güneş henüz doğmamıştı.
 
 Pers rahibi, kervanın ortasında, ateş çubuğunu yere bıraktı. "Burada ateş yok," dedi kimseye. Lu Shen duydu, yazmadı. Hintli matematikçi denklem taşını cebine koydu, sonra çıkardı, yere bıraktı. Taş yol kenarında kaldı. Bir çoban buldu, anlamadı, duvar ördü. Denklem kayboldu. Fikir kaldı: besleme. Kervan ilerledi. Eirene en önde değildi. En arkada da. Ortada, taş cebinde, isimsiz.
 
-İlk günün akşamı mola yerinde kimse ateş yakmadı. Pers rahibi çubuğu yere bırakmıştı; kimse kaldırmadı. Soğuk geldi. İyi. Sıcak, sohbet isterdi. Sohbet, isim. Lu Shen kâğıdı açtı, kapattı. Boş. Astronom kardeşine mektup yazmadı. Yazmak, dönme sözü gibiydi. Eirene su dağıttı, konuşmadı. Usta ellerini yıkadı, kan gitti, toz kaldı. O gece sandıkta henüz kimse yoktu. Yine de sandığa koyacakları varlığı düşünmemek elde değildi. Ona aralarındaki konuşmalardan yeni bir yer açmamaya söz verdiler. Sabah kalktılar. Toz. Yola devam.
+İlk günün akşamı mola yerinde kimse ateş yakmadı. Pers rahibi çubuğu yere bırakmıştı; kimse kaldırmadı. Soğuk geldi. İyi. Sıcak, sohbet isterdi. Sohbet, isim. Lu Shen papirüsü açtı, kapattı. Boş. Astronom kardeşine mektup yazmadı. Yazmak, dönme sözü gibiydi. Eirene su dağıttı, konuşmadı. Usta ellerini yıkadı, kan gitti, toz kaldı. O gece sandıkta henüz kimse yoktu. Yine de sandığa koyacakları varlığı düşünmemek elde değildi. Ona aralarındaki konuşmalardan yeni bir yer açmamaya söz verdiler. Sabah kalktılar. Toz. Yola devam.
 
 Çocuk, kervansarayda, ekmeği yedi. Astronomun adını bilmedi. Bilmemek, o sabah, bir lütuftu.
 
-İkinci günün sabahında kervan bir köye uğramadı. Uğramak, isim sormak olurdu. Suyu dereden aldılar. Eirene taşını ıslatmadı. Islatmak, iz silmek. Usta derede ellerini yıkadı, konuşmadı. Lu Shen kâğıda *köy* yazmadı. Yazmak, haritaya nokta koymaktı. Nokta, kapı. Matematikçinin denklem taşı yoktu artık; taş, bir duvarda kalmıştı. Fikir, ağızlarda susuyordu. Öğleye doğru bir çoban selam verdi. Kimse selam almadı. Selam, isim isterdi. Çoban omuz silkti, gitti. Kervan tozda kayboldu. İyi. Görünmemek, o gün, bir tür mühürdü.
+İkinci günün sabahında kervan bir köye uğramadı. Uğramak, isim sormak olurdu. Suyu dereden aldılar. Eirene taşını ıslatmadı. Islatmak, iz silmek. Usta derede ellerini yıkadı, konuşmadı. Lu Shen papirüse *köy* yazmadı. Yazmak, haritaya nokta koymaktı. Nokta, kapı. Matematikçinin denklem taşı yoktu artık; taş, bir duvarda kalmıştı. Fikir, ağızlarda susuyordu. Öğleye doğru bir çoban selam verdi. Kimse selam almadı. Selam, isim isterdi. Çoban omuz silkti, gitti. Kervan tozda kayboldu. İyi. Görünmemek, o gün, bir tür mühürdü.
 
 Akşam yine ateş yok. Soğuk. Eirene su dağıttı. Konuşmadı. Yeterli.
 
-Lu Shen kâğıdı katladı. Boş. Cebinde. Yarın belki. Bu gece değil. Uyudular, yarım. Toz. Yola devam.
+Lu Shen yazı şeridini katladı. Boş. Cebinde. Yarın belki. Bu gece değil. Uyudular, yarım. Toz. Yola devam.
 
 
 

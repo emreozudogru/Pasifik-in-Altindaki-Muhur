@@ -6,7 +6,7 @@
 
 Mühürcüler o geceyi ada kıyısında, ateşin başında oturarak geçirdiler. Ateş küçüktü. Gece büyüktü. Deniz, içlerinden birinin nefes alıp verdiği gibi hışırdıyordu.
 
-Çinli kâtip Lu Shen masaya bir kâğıt açtı. Yedi boş satır vardı. "Taş, gümüş ve kurşun hazır," dedi. "Ama bunlar tek başına yeter mi? Yedi mührün hangisi kalıcı olacak?"
+Çinli kâtip Lu Shen masaya bir papirüs açtı. Yedi boş satır vardı. "Taş, gümüş ve kurşun hazır," dedi. "Ama bunlar tek başına yeter mi? Yedi mührün hangisi kalıcı olacak?"
 
 Mısırlı astronom ilk konuştu.
 
@@ -18,13 +18,13 @@ Pers rahibi ateşe baktı. "Ateşin gördüğü şeyi gümüş saklar. Gümüş,
 
 "Kurşun," dedi Arabistanlı tüccar. "Ben yük taşıdım. En ağır yük, kurşundur. Zincir yapılmaz, ama bastırır. Üçüncü mühür kurşun."
 
-Üç mühür kâğıda geçti. Taş. Gümüş. Kurşun. Hepsi madde. Hepsi gözle görülen, elle tutulan.
+Üç mühür papirüse geçti. Taş. Gümüş. Kurşun. Hepsi madde. Hepsi gözle görülen, elle tutulan.
 
 Lu Shen duraksadı. "Madde yeter mi?"
 
 Kimse cevap vermedi.
 
-Hintli matematikçi — yolculuğun başında yitip giden — yoktu. Ama bıraktığı küçük kâğıt parçası Lu Shen'in elindeydi. Üzerinde tek bir kelime. Farklı dillerde farklı okunuyordu; ama hepsinde aynı anlam:
+Hintli matematikçi — yolculuğun başında yitip giden — yoktu. Ama bıraktığı küçük papirüs parçası Lu Shen'in elindeydi. Üzerinde tek bir kelime. Farklı dillerde farklı okunuyordu; ama hepsinde aynı anlam:
 
 **İsim.**
 
@@ -58,7 +58,7 @@ Son satır boş kaldı.
 
 Yedinci mühür.
 
-Eirene o ana kadar hiç konuşmamıştı. Ateşin karşısında oturmuş, kâğıda bakıyordu. Sonra kalktı. Lu Shen'in kalemini aldı. Yedinci satıra tek kelime yazdı.
+Eirene o ana kadar hiç konuşmamıştı. Ateşin karşısında oturmuş, papirüse bakıyordu. Sonra kalktı. Lu Shen'in kalemini aldı. Yedinci satıra tek kelime yazdı.
 
 *Bedel.*
 
@@ -78,7 +78,7 @@ Kimse itiraz etmedi.
 
 Kimse de tam anlamadı.
 
-Lu Shen kâğıdı katlayıp defterinin arasına koydu. Yedi satırı yeniden yazarken *bedel* kelimesini *kan* olarak kaydetti. Taş üzerine kazınacak kelime somut olmalıydı — Çin saray kayıtlarında da böyleydi. Soyut kelimeler unutulurdu. Kan somuttu. Bedel soyuttu. Ve soyutun torunları olmuyordu.
+Lu Shen yedi satırlık şeridi katlayıp yazı tomarına koydu. Yedi satırı yeniden yazarken *bedel* kelimesini *kan* olarak kaydetti. Taş üzerine kazınacak kelime somut olmalıydı — Çin saray kayıtlarında da böyleydi. Soyut kelimeler unutulurdu. Kan somuttu. Bedel soyuttu. Ve soyutun torunları olmuyordu.
 
 Eirene bunu biliyordu.
 
@@ -94,7 +94,7 @@ Anadolu'lu usta ellerini açtı, baktı, kapattı. "Yarın ilk mührü vuracağ�
 
 "Sonra gideceğiz," dedi Mısırlı. "Kimimiz. Kimimiz kalamayız."
 
-Lu Shen kâğıdı göğsüne bastırdı. İçinde yedi satır vardı; yedincisi *kan* diye yazılmıştı, oysa ateşin yanında *bedel* denmişti. Bir an, kalemi yeniden çıkarıp düzeltmeyi düşündü. Sonra vazgeçti. Sarayda öğrendiği buydu: kayda geçen, kalır. Gerçek, bazen kayıttan dışarı sızar.
+Lu Shen papirüsü göğsüne bastırdı. İçinde yedi satır vardı; yedincisi *kan* diye yazılmıştı, oysa ateşin yanında *bedel* denmişti. Bir an, kalemi yeniden çıkarıp düzeltmeyi düşündü. Sonra vazgeçti. Sarayda öğrendiği buydu: kayda geçen, kalır. Gerçek, bazen kayıttan dışarı sızar.
 
 Eirene kıyıya indi. Ayakları ıslak kuma battı. Cebindeki taşı çıkardı — o köyde, kuru nehirden. Beş parmağını taşa bastırdı, bu kez kan yok, sadece baskı. İz bırakmadı. Bırakması da gerekmiyordu. Son mühürle birlikte eşiğe basacaktı.
 
@@ -116,4 +116,4 @@ Genç dudağını araladı. Bir hece hazırdı. Sonra Eirene, kıyıdan, sessiz 
 
 Şafağa doğru Anadolu'lu usta, son halka için hazırladığı kurşunu tünelin ağzına taşıdı. Pers rahibi sönmüş ateşin başından kalktı. Sis yüzünden ne deniz ne gökyüzü seçilebiliyordu. Astronom, gece boyunca çizdiği haritayı kapattı.
 
-Lu Shen yedi satırlık kaydı göğsüne bastırdı. Eirene taşını avucunda sıktı. Biri kâğıtta, biri taşta. Gün ağarmadan altı Mühürcü eşiğe doğru yürüdü.
+Lu Shen yedi satırlık kaydı göğsüne bastırdı. Eirene taşını avucunda sıktı. Biri papirüste, biri taşta. Gün ağarmadan altı Mühürcü eşiğe doğru yürüdü.

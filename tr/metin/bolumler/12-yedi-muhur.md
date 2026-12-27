@@ -82,15 +82,15 @@ Kimse konuşmadı.
 
 Bu mühür, konuşmakla değil, konuşmamakla vuruluyordu.
 
-Lu Shen kâğıda En-Nakar için bildiği adları ve tarifleri yazdı. Sümerce — kil tablete yanlış kazınan ilk ad. Mısırca: işiten yüz. Hint metinlerinde ad yerine geçen o tarif: konuşan açlık. Pers dilinde: yalanın bedeni. Kendi dilinde hiçbir şey yazmadı; çünkü kendi halkı ona hiç ad vermemiş, sadece bir uyarı bırakmıştı.
+Lu Shen papirüse En-Nakar için bildiği adları ve tarifleri yazdı. Sümerce — kil tablete yanlış kazınan ilk ad. Mısırca: işiten yüz. Hint metinlerinde ad yerine geçen o tarif: konuşan açlık. Pers dilinde: yalanın bedeni. Kendi dilinde hiçbir şey yazmadı; çünkü kendi halkı ona hiç ad vermemiş, sadece bir uyarı bırakmıştı.
 
 Sıraladı hepsini, alt alta. Farklı diller, farklı adlar, tek bir açlık.
 
-Sonra mumun alevini kâğıdın ucuna değdirdi.
+Sonra mumun alevini papirüsün ucuna değdirdi.
 
 Adlar tutuştu. Önce kenarlardan, sonra ortadan. Mürekkep yandıkça hafif bir çıtırtı oldu; her ad, kendi sesiyle ölüyordu sanki.
 
-Lu Shen kâğıdı bırakmadı. Yanana kadar parmaklarının arasında tuttu, küle dönene kadar. Parmak uçları karardı. Acımadı — ya da acıdıysa belli etmedi.
+Lu Shen papirüsü bırakmadı. Yanana kadar parmaklarının arasında tuttu, küle dönene kadar. Parmak uçları karardı. Acımadı — ya da acıdıysa belli etmedi.
 
 Külleri kapının eşiğine döktü.
 
@@ -142,7 +142,7 @@ En zoru buydu. Çünkü insan, kaybettiğini arar; bildiğini kullanır. Ama hi�
 
 Mühürcüler sıraya girdi. Her biri kapıya yaklaştı ve içinden bir şey sildi.
 
-Mısırlı, adayı haritasından sildi. Yıldızlarla çizdiği o haritayı yıllarca taşımıştı; şimdi adanın durduğu noktayı, parmağıyla, mürekkep henüz tazeyken bulanıklaştırdı. Bir leke kaldı geriye. Leke yön göstermezdi.
+Mısırlı, adayı haritasından sildi. Yıldızları işaretleyerek çizdiği o haritayı yıllarca taşımıştı. Adayı gösteren yeni işaretin mürekkebi daha kurumamıştı; parmağıyla bulanıklaştırdı. Bir leke kaldı geriye. Leke yön göstermezdi.
 
 Pers, yanında taşıdığı tapınak kayıtlarının kopyalarından sildi. Hangi ateşin neyi yaktığını, hangi duanın neyi mühürlediğini — hepsini kendi dilinde, kendi elinden çıkardı.
 
@@ -186,7 +186,7 @@ Kimse konuşmadı.
 
 Çünkü söylenecek söz, yedi yıllık yolculukta, sayısız ölüde söylenmişti. Geriye söz kalmamıştı. Sadece kan kalmıştı, ve kan da bir dildi — ama yalnızca bir kerelik konuşan bir dil.
 
-Lu Shen son defterini çıkardı. Sayfaların çoğu çoktan yanmıştı; yolculuk boyunca, her ölüde, her sırrı küle çevirmişti. Yedi mührün kaydını ayrı tutmuştu. Geri kalan son sayfayı yırttı, ateşe attı. Kül kapının eşiğine savruldu, dördüncü mührün külüne karıştı.
+Lu Shen son yazı tomarını çıkardı. Şeritlerin çoğu çoktan yanmıştı; yolculuk boyunca, her ölüde, bir sırrı küle çevirmişti. Yedi mührün kaydını ayrı tutmuştu. Geri kalan son parçayı yırttı, ateşe attı. Kül kapının eşiğine savruldu, dördüncü mührün külüne karıştı.
 
 "İsimler yanar," dedi. "Sadece iz kalır."
 
@@ -256,11 +256,11 @@ Kıyıda, panolu kulübenin önünde, tünelde çalışan genç (adı hâlâ yok
 
 Beş gölge adadan ayrılırken genç gemiye bakmadı. Bakmak, veda etmek olurdu. Veda, isim isterdi. Sis kapandı. Ada, dışarıdan, yine sıradan bir kara kayaydı. İçeride bekleme. Dışarıda pano. İkisi de sustu.
 
-Gemide Lu Shen kâğıdı açtı. Yedinci satır: *kan.* Kalemi tuttu. Düzeltmedi. Rüzgâr kâğıdı kıpırdattı. Eirene yanındaydı, bakmadı. Bakmak, yalanı çoğaltırdı. Ada sisin ardında küçüldü. Beş gölge, güvertede, farklı yönlere baktı. Kimse "ev" demedi. Ev, isimdi. Sandık yoktu artık; yerin altındaydı. Yine de herkes omuzunda bir ağırlık taşıyordu. Bedel, henüz bitmemişti. Sadece taşınmıştı.
+Gemide Lu Shen papirüsü açtı. Yedinci satır: *kan.* Kalemi tuttu. Düzeltmedi. Rüzgâr papirüsü kıpırdattı. Eirene yanındaydı, bakmadı. Bakmak, yalanı çoğaltırdı. Ada sisin ardında küçüldü. Beş gölge, güvertede, farklı yönlere baktı. Kimse "ev" demedi. Ev, isimdi. Sandık yoktu artık; yerin altındaydı. Yine de herkes omuzunda bir ağırlık taşıyordu. Bedel, henüz bitmemişti. Sadece taşınmıştı.
 
 Mısırlı astronom güverte kenarında durdu, yıldız aradı. Sis. "Kuzey yok," dedi kimseye. Kimse cevap vermedi. İyi.
 
-Gece gemi sallandı. Beş kişi güvertede nöbet tutmadı; hepsi uyudu, yarım. Ustadan boşalan yere kimse oturmadı. Lu Shen kâğıdı göğsünde, *kan* yazılı, düzeltmedi. Eirene taşını avucunda tuttu, iz gizli. Pers rahibi dua etmedi. Dua, isim. Ada geride, pano ve taş. İçeride bekleme. Dışarıda sis. Kimse "döndük mü" demedi. Dönmek, veda isterdi. Veda, isim. Sabah rüzgâr. Yön belirsiz. Yine de gittiler. Bedel, omuzlarda, isimsiz. Yedi mühür geride. Sekizinci, henüz yoktu. Sadece susmak, denizde de işliyordu.
+Gece gemi sallandı. Beş kişi güvertede nöbet tutmadı; hepsi uyudu, yarım. Ustadan boşalan yere kimse oturmadı. Lu Shen, göğsünde taşıdığı papirüsün yedinci satırını düzeltmedi: *kan.* Eirene taşını avucunda tuttu, iz gizli. Pers rahibi dua etmedi. Dua, isim. Ada geride, pano ve taş. İçeride bekleme. Dışarıda sis. Kimse "döndük mü" demedi. Dönmek, veda isterdi. Veda, isim. Sabah rüzgâr. Yön belirsiz. Yine de gittiler. Bedel, omuzlarda, isimsiz. Yedi mühür geride. Sekizinci, henüz yoktu. Sadece susmak, denizde de işliyordu.
 
 Sis kapandı. Ada kayboldu. Kimse el sallamadı. El sallamak, veda idi.
 

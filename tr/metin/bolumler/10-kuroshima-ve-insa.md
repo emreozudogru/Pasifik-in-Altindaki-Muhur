@@ -2,11 +2,11 @@
 
 🌑 **Pasifik’in Altındaki Mühür**
 
-Japon adalarının güneybatısında, bugün haritalarda adı olmayan küçük bir ada vardı. O zamanlar yerel halk ona **Kuroshima** diyordu. Kara Ada. Volkanik kayalardan oluşmuş, ağaçları rüzgârla yamulmuş, kıyıları keskin ve uğursuz bir yerdi. Balıkçılar oraya yaklaşmazdı. Çünkü adanın çevresinde pusula gibi davranan taşlar vardı. Kuşlar adanın üzerinden uçmazdı. Köpekler kıyıda ulurdu. Ada, dünyadan nefret ediyormuş gibi dururdu.
+Japon adalarının güneybatısında, bugün haritalarda adı olmayan küçük bir ada vardı. Sonraki kayıtlarda ona **Kuroshima** denecekti. Kara Ada. Volkanik kayalardan oluşmuş, ağaçları rüzgârla yamulmuş, kıyıları keskin ve uğursuz bir yerdi. Balıkçılar oraya yaklaşmazdı. Çünkü adanın çevresinde demiri kendine çeken, akıl erdiremedikleri taşlar vardı. Kuşlar adanın üzerinden uçmazdı. Köpekler kıyıda ulurdu. Ada, dünyadan nefret ediyormuş gibi dururdu.
 
 İlk gün, kıyıya ayak bastıklarında, kimse konuşmadı.
 
-Konuşacak bir şey yoktu. Adanın kendisi bir sesti zaten. Rüzgâr yoktu, ama bir uğultu vardı — sanki kayaların altından, çok derinden, bir nefes alıp veriliyordu. Toprak siyahtı, cüruf gibi, ayak altında çıtırdıyordu. Hava metalik kokuyordu; yanmış taşın, kükürdün, bir de çok eski bir şeyin kokusu. Mısırlı astronom başını kaldırıp gökyüzüne baktı ve yıldızların yerini bulamadı. Bu enlemlerde gökyüzü bile ona yabancıydı.
+Konuşacak bir şey yoktu. Adanın kendisi bir sesti zaten. Rüzgâr yoktu, ama bir uğultu vardı — sanki kayaların altından, çok derinden, bir nefes alıp veriliyordu. Toprak siyahtı, cüruf gibi, ayak altında çıtırdıyordu. Hava metalik kokuyordu; yanmış taşın, kükürdün, bir de çok eski bir şeyin kokusu. Mısırlı astronom başını kaldırıp gökyüzüne baktı ve yıldızların yerini bulamadı. Bu enlemlerde tanıdığı yıldızlardan bazılarını görmeyi beklerdi. Gökyüzü bile burada ona yabancılaşmıştı.
 
 Pusula işe yaramıyordu. İğne dönüyor, bir yön seçip sonra vazgeçiyordu — sanki adanın altında, demiri kendine çağıran başka bir kuzey vardı. Lu Shen pusulayı cebine koydu. Burada yön, taşa sorulacaktı; iğneye değil.
 
@@ -16,7 +16,7 @@ Tünele ilk inenler meşale taşıdı. Ama ateş, içeride farklı yanıyordu �
 
 Oda yuvarlaktı, ama yuvarlaklığı insan eli yapmamıştı. Tavanı bir kubbe gibi kapanıyor, dipte daralan bir koridora bağlanıyordu. Ses, burada geri dönüyordu. Bir adam fısıldasa, fısıltı duvarları dolaşıp arkasından geliyordu — kendi sesi, ama biraz değişmiş, biraz başkalaşmış. Bu yüzden Mühürcüler kararı verdiler: oda kapatılana kadar burada kimse gereksiz konuşmayacaktı. Ses, bu duvarların sevdiği yemekti.
 
-Eirene, cebindeki taşı tutuyordu — yedi yıllık yolculukta parmak izi derinleşmişti. Lu Shen, son defterini sıkıca kavramıştı; sayfaların çoğu yanmıştı. Anadolu’lu usta ise ellerindeki yaraları sayıyordu; her halka, her taş için bir yara. Üçü de aynı şeyi düşünüyordu: Burası, son durak olmalıydı.
+Eirene, cebindeki taşı tutuyordu — yedi yıllık yolculukta parmak izi derinleşmişti. Lu Shen, son yazı tomarını sıkıca kavramıştı; papirüs parçalarının çoğu yanmıştı. Anadolu’lu usta ise ellerindeki yaraları sayıyordu; her halka, her taş için bir yara. Üçü de aynı şeyi düşünüyordu: Burası, son durak olmalıydı.
 
 Hapishane yedi ayda inşa edildi.
 
@@ -42,7 +42,7 @@ Kimse şikâyet etmedi. Çünkü şikâyet bir sesti, ve ses tehlikeliydi. Ama h
 
 Yedinci ayın son haftasında, tünelde çalışan yerli bir genç (adı kayıtlara girmedi) obsidyen duvara kulağını dayadı. İçeriden bir ritim geldi. Kendi kalbi gibi. "Anne," sandı. "Beni çağırıyor." Elini duvara koydu. Duvar ılıktı. Ağzını açtı. Anadolu'lu usta, arkasından, taşla duvara bir kez vurdu. Sert. Ses kesti. Usta parmaklarıyla işaret etti: hayır. Konuşma. Genç sustu. O gece tünelden çıktı, kıyıya indi, kulübenin denize bakan penceresindeki gevşemiş panoyu yeniden çaktı. Nedenini bilmiyordu. Elleri biliyordu. Sabah işe döndü. Kimseye bir şey demedi. Akşam yemeğinde annesi sordu: "Tünelde ne gördün?" Genç omuz silkti. "Taş." Yalan değildi. Eksikti. Annesi ısrar etmedi. Masada balık vardı, tuzlu. O gece yine panoyu kontrol etti. Çiviler yerindeydi. Yıllar sonra o kulübe yıkıldı; tahta panolar denize dağıldı. Alışkanlık kaldı: o koyda pencereler gece kapanırdı. Çocuklar "uğursuz rüzgâr" derdi. Rüzgâr, bazen, bir elin hatırasıydı.
 
-Aynı gece, genç panoyu çaktıktan sonra, Lu Shen kıyıya indi. Panoya baktı. Çiviler düzensizdi, acele. Kâğıdına bir not düşmek istedi: *yerli, pencere, sus.* Sonra yazmadı. Yazmak, kayda almak, kaydı okunur kılmaktı. Okunan şey, bir gün isim olurdu. Lu Shen kâğıdı katladı. Boş. Eirene arkadan geldi. "Gördün," dedi. Lu Shen başını salladı. "Görmedim," dedi. Yalan değildi. Tam da değildi. İkisi de gülümsemedi. Tuz, rüzgârda.
+Aynı gece, genç panoyu çaktıktan sonra, Lu Shen kıyıya indi. Panoya baktı. Çiviler düzensizdi, acele. Papirüsüne bir not düşmek istedi: *yerli, pencere, sus.* Sonra yazmadı. Yazmak, kayda almak, kaydı okunur kılmaktı. Okunan şey, bir gün isim olurdu. Lu Shen papirüsü katladı. Boş. Eirene arkadan geldi. "Gördün," dedi. Lu Shen başını salladı. "Görmedim," dedi. Yalan değildi. Tam da değildi. İkisi de gülümsemedi. Tuz, rüzgârda.
 
 Yedinci ayın sonunda oda hazırdı.
 

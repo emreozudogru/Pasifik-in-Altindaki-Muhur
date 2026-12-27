@@ -18,7 +18,7 @@ Onu bir kervan kılığında yakaladılar. Plan, aylarca süren takibin son anı
 
 Kervan gerçek bir kervan gibi göründü. Yük hayvanları, denkler, toz, ter. Mısırlı astronom, bir kervancı gibi davranıyordu — develerin yularını tutan, fiyat pazarlığı eden bir adam. Pers rahibi, yük hayvanlarını süren adamdı; ateşten ve duadan uzak, sadece bir sürücü. Eirene, yaralı bir yolcu rolündeydi. Yüzü toz içindeydi, eli sargılıydı. Sargının altında küçük bir bıçak vardı. Konuşmuyordu. Yaralı bir kadının konuşmamasından daha doğal bir şey yoktu.
 
-Çinli katip Lu Shen, pusulayı elinde tutuyordu. Pusulanın iğnesi titriyordu. En-Nakar'a yaklaştıkça daha çok titriyordu — sanki demir bile yönünü unutuyordu onun yanında. Lu Shen not defterine tek bir cümle yazdı: "Yönünü kaybeden pusula, yönünü kaybeden insandan daha dürüsttür." Sonra sayfayı yırttı ve ateşe attı. Geride iz bırakmayacaklardı. Ne isim, ne hikâye, ne yazı.
+Çinli kâtip Lu Shen, sonraki kayıtların pusula diye adlandıracağı tuhaf bir yön aracını elinde tutuyordu. O çağda böyle bir iğnenin nasıl yapıldığına ilişkin başka kayıt yoktu. İğnesi titriyordu. En-Nakar'a yaklaştıkça daha çok titriyordu — sanki demir bile yönünü unutuyordu onun yanında. Lu Shen yazı tomarından çıkardığı ince bir şeride tek bir cümle yazdı: "Yönünü kaybeden pusula, yönünü kaybeden insandan daha dürüsttür." Sonra şeridi yırttı ve ateşe attı. Geride iz bırakmayacaklardı. Ne isim, ne hikâye, ne yazı.
 
 En-Nakar'a bir yolcu gibi yaklaştılar. Akşam karanlığında, bir köy çeşmesinin yanında oturuyordu; tek başına, sakin. Suyun sesini dinler gibiydi. Bir kervan ona doğru geldi; o ne kaçtı, ne korktu. Başını kaldırdı, kervana baktı, sonra Eirene'nin sargılı eline. Bir an, sargının altındakini biliyormuş gibi göründü. Dudağının kenarı kıpırdadı. Ama yine de kalkmadı. Oturduğu yerde kaldı, sanki bu anı çoktan görmüş, çoktan kabul etmiş gibi.
 
@@ -84,7 +84,7 @@ Eirene cevap vermedi. Cebindeki taşı geri aldı, tozlu yüzeyini avucuna bast�
 
 O gün vadiden ayrıldılar. Yedi yıl sürecek bir yolculuğun ilk adımıydı. Kimse o vadide ne olduğunu yazmadı. Kimse "orada bir şey vardı" demedi. Sadece "kervan kayboldu" dediler.
 
-Yola çıkmadan önce, bir yardımcı sandığın yanına eğildi. Dudakları kıpırdadı. Belki bir isim. Belki bir lanet. Eirene elini onun omzuna koydu, hekim eli, sıkı. Yardımcı sustu. "Söyleme," demedi Eirene yüksek sesle. Sadece baktı. Yardımcı balmumu istedi. Kulaklarına bastırdı. Lu Shen uzaktan izledi, kâğıdına bir şey yazmadı. Yazmak da isim koymaktı. O günden sonra sandığa isim fısıldanmadı. En azından bilinçli olarak. Rüyalar başka işti. Onları da yutmamaya çalışacaklardı. Her sabah, her gece, yeniden. Durmadan, inatla.
+Yola çıkmadan önce, bir yardımcı sandığın yanına eğildi. Dudakları kıpırdadı. Belki bir isim. Belki bir lanet. Eirene elini onun omzuna koydu, hekim eli, sıkı. Yardımcı sustu. "Söyleme," demedi Eirene yüksek sesle. Sadece baktı. Yardımcı balmumu istedi. Kulaklarına bastırdı. Lu Shen uzaktan izledi, papirüsüne bir şey yazmadı. Yazmak da isim koymaktı. O günden sonra sandığa isim fısıldanmadı. En azından bilinçli olarak. Rüyalar başka işti. Onları da yutmamaya çalışacaklardı. Her sabah, her gece, yeniden. Durmadan, inatla.
 
 Ve sessizlik, o andan itibaren Mühürcüler'in tek silahı oldu.
 
@@ -92,13 +92,13 @@ Astronomun kardeşi yolculuğun üçüncü günü konuşmaya başladı. İlk sö
 
 Gömmeden önce Eirene kardeşin gözkapaklarını kapattı. Astronom sordu: "Adını söyleyelim mi?" Eirene başını salladı. Hayır. İsim, mezar taşına da yazılmayacaktı. Toprağa verdiler, taş yok, yazı yok. Astronomun gözleri yaşlıydı. Sandık uzaktaydı, yine de tırnak attı gibi geldi. Kimse yaklaşmadı. Toprağı örttükten sonra kervan yürüdü. Yardımcı, balmumu kulağında, en arkada. Omzunda Eirene'nin elinin izi hâlâ sıcaktı. Söylemedi. Söylemek, o vadide kalan adı geri çağırmak olurdu.
 
-O öğle, yukarıdaki geçide varmadan önce, Lu Shen yere oturdu. Kâğıda bir satır yazdı, sildi: *yakalandı.* Yerine *taşındı* yazdı. Sonra onu da sildi. Boş kâğıt, o gün, en dürüst kayıttı. Eirene yanından geçti, durmadı. Selam yok. İkisi de biliyordu: konuşmak, sandığı beslerdi. Yürüdüler.
+O öğle, yukarıdaki geçide varmadan önce, Lu Shen yere oturdu. Papirüse bir satır yazdı, kurumadan sildi: *yakalandı.* Yerine *taşındı* yazdı. Sonra onu da sildi. Boş şerit, o gün, en dürüst kayıttı. Eirene yanından geçti, durmadı. Selam yok. İkisi de biliyordu: konuşmak, sandığı beslerdi. Yürüdüler.
 
 Son sırtı aşarken Eirene bir kez döndü. Geriye baktı. Mezarın yerini gösteren bir taş yoktu. İyi. Mezar, isim isterdi. Astronom yanında yürüyordu, gözleri kuru. "Kardeşim," demedi. Demek, geri çağırmak olurdu. Yardımcı balmumunu sıkı tuttu. Sandık omuzlarda, ağır. İçeriden tıkırtı. Kimse cevap vermedi. Tıkırtı kesildi. Ya da dinledi. Fark etmedi. Kervan tozda kayboldu. Vadi, arkada, isimsiz kaldı.
 
-Lu Shen boş kâğıdı yırtmadı. Yırtmak da iz bırakırdı. Katladı, cebine koydu. Ağırlığı yoktu. Yine de taşıdı.
+Lu Shen boş papirüsü yırtmadı. Yırtmak da iz bırakırdı. Katladı, cebine koydu. Ağırlığı yoktu. Yine de taşıdı.
 
-Kardeşi toprağa verdikleri günün gecesi sandık tırnak attı. Yardımcı balmumunu bastırdı. Eirene omzuna dokunmadı; eli hâlâ mezarın başındaki vedayı hatırlıyordu. Sadece baktı. Yardımcı sustu. Astronom "kardeşim" demedi yine. Demek, mezar açmak olurdu. Lu Shen boş kâğıdı yokladı, açmadı. Açmak, *yakalandı* yazmak isterdi. Yazmadı. Kervan uyudu, yarım. Sabah vadi geride, isimsiz. Sandık ağır. İçeride bir şey dinliyordu. Dışarıda kimse cevap vermedi. Küçük zafer. İsimsiz. Tutuyordu.
+Kardeşi toprağa verdikleri günün gecesi sandık tırnak attı. Yardımcı balmumunu bastırdı. Eirene omzuna dokunmadı; eli hâlâ mezarın başındaki vedayı hatırlıyordu. Sadece baktı. Yardımcı sustu. Astronom "kardeşim" demedi yine. Demek, mezar açmak olurdu. Lu Shen boş papirüsü yokladı, açmadı. Açmak, *yakalandı* yazmak isterdi. Yazmadı. Kervan uyudu, yarım. Sabah vadi geride, isimsiz. Sandık ağır. İçeride bir şey dinliyordu. Dışarıda kimse cevap vermedi. Küçük zafer. İsimsiz. Tutuyordu.
 
 Yardımcı sabah balmumunu yeniledi. Teşekkür yok. Teşekkür sesti. Yürüdüler.
 

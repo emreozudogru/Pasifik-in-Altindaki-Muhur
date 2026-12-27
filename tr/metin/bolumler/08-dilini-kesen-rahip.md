@@ -30,7 +30,7 @@ Rahip, sandığın içindeki sesin, tanrısı olduğuna inandı. Kendi tanrısı
 
 Beşinci gece, rahip bir sunu hazırladı.
 
-Tanrılara en değerli şey sunulurdu — kan, ilk hasat, ilk doğan. Ama rahip, bunların yeterince değerli olmadığını düşündü. Sandığın içindeki ses ona, gerçek bir sununun, insanın en çok kaybetmekten korktuğu şeyden vazgeçmesi olduğunu fısıldamıştı. Rahip, bir ömür boyu konuşmaktan, dua etmekten, vaaz vermekten korkmuştu — sözcüklerin yetersizliğinden. Öyleyse en değerli sunu, sözün kendisiydi.
+Tanrılara en değerli şey sunulurdu — kan, ilk hasat, ilk doğan. Ama rahip, bunların yeterince değerli olmadığını düşündü. Sandığın içindeki ses ona, gerçek bir sununun, insanın en çok kaybetmekten korktuğu şeyden vazgeçmesi olduğunu fısıldamıştı. Rahip ömrünü konuşmaya, dua etmeye, vaaz vermeye adamıştı. Sözcüklerin yetersiz kalmasından, sonunda onu terk etmesinden korkmuştu hep. Öyleyse ona göre en değerli sunu, sözün kendisiydi.
 
 Dilini kesti.
 
@@ -70,7 +70,7 @@ O öğleden sonra, kervan mola verdiğinde, genç bir muhafız (balmumu hâlâ k
 
 Ertesi gece başka bir nöbetçi rüyasında rahibi gördü. Dilsiz adam, sandığın yanında gülümsüyor, eliyle gel diyordu. Nöbetçi uyandı, sandığa doğru üç adım attı. Sonra Eirene'nin uzattığı balmumunu hatırladı, geri döndü. Rüyayı kimseye anlatmadı.
 
-Şafakta Anadolu'lu usta sandığın iplerini yokladı. Elleri kan içindeydi. Lu Shen, yasaklar listesine "huzur" kelimesini eklemek için kâğıdını açtı. Kalemi uzun süre elinde kaldı. Sonunda yazmadı; o kelimenin de bir isme dönüşmesinden korktu.
+Şafakta Anadolu'lu usta sandığın iplerini yokladı. Elleri kan içindeydi. Lu Shen, yasaklar listesine "huzur" kelimesini eklemek için papirüsünü açtı. Kalemi uzun süre elinde kaldı. Sonunda yazmadı; o kelimenin de bir isme dönüşmesinden korktu.
 
 Kervan yola çıktığında genç muhafız arkadan yetişti. Bu kez Eirene’nin yanında yürüdü. Bir kürekçi rahibin sözünü tekrarlamaya yeltendi, yuttu. Denizin tuzu rüzgârda hissediliyordu.
 

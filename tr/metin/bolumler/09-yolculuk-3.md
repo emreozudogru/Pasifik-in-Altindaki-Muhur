@@ -16,7 +16,7 @@ Yola yedi Mühürcü çıkmıştı. Şimdi altıydılar; Hintli matematikçi dah
 
 Gemi, yedi yıllık yolculuğun son ayında daha yavaş ilerliyordu. Deniz değişmişti. Renkler farklıydı. Ufuk çizgisi, batıda alıştıkları mavi değil, yeşilimsi gri bir şeydi. Kuşlar farklı cinsti. Su farklı kokuyordu.
 
-Eirene bu değişiklikleri kaydediyordu. Söz değil, işaretlerle. Küçük sembolleri şerit kâğıda çiziyordu. Kaydın ne işe yarayacağını bilmiyordu. Ama kaydetmek, gözlemlemek demekti. Ve gözlemlemek, hâlâ burada olmak demekti.
+Eirene bu değişiklikleri kaydediyordu. Söz değil, işaretlerle. Küçük sembolleri papirüs şeridine çiziyordu. Kaydın ne işe yarayacağını bilmiyordu. Ama kaydetmek, gözlemlemek demekti. Ve gözlemlemek, hâlâ burada olmak demekti.
 
 Lu Shen pusulayı elinde tutuyordu.
 
@@ -54,7 +54,7 @@ O gece, sandığın kurşun halkalarından biri daha gevşedi. Fiziksel olarak e
 
 Adayı gördüklerinde sis içindeydi.
 
-Günlerdir sis vardı — ama bu sis farklıydı. Hareket ediyordu, ama rüzgâr yoktu. Ters yöne akıyordu: denizden karaya değil, karadan denize, sanki ada nefes verir gibi. Tuz kokusu kesilmişti. Yerine başka bir koku gelmişti, tarifsiz; eski, kuru, mineral bir koku. Mürekkep gibi. Kan gibi. Çok eski bir kâğıt gibi.
+Günlerdir sis vardı — ama bu sis farklıydı. Hareket ediyordu, ama rüzgâr yoktu. Ters yöne akıyordu: denizden karaya değil, karadan denize, sanki ada nefes verir gibi. Tuz kokusu kesilmişti. Yerine başka bir koku gelmişti, tarifsiz; eski, kuru, mineral bir koku. Mürekkep gibi. Kan gibi. Çok eski bir papirüs gibi.
 
 Önce koku geldi. Volkanik taşın yanmış, metalik kokusu. Sonra ses — denizin kayalara çarptığı düzensiz ses, alıştıklarından farklıydı. Her kıyı bir ritimle konuşur; dalga gelir, çarpar, çekilir. Ama bu kıyının ritmi yoktu. Dalgalar yanlış zamanlarda geliyor, birbirini kesiyordu. Kıyı, kırık bir dil gibi konuşuyordu — bir şey söylemeye çalışan ama söyleyemeyen birinin tutuk, kopuk sesi gibi.
 
@@ -100,7 +100,7 @@ Ve aşağıda, sandığın içinde, iki bin yıla uzanacak bekleyişin son hazı
 
 Mısırlı astronom kayalara tırmandı, geri indi. "Ada küçük," dedi. Eirene başını salladı. Küçük, iyiydi. Büyük yerler, daha çok isim isterdi.
 
-İkinci gece karada, Lu Shen kâğıda *ada* yazmayı düşündü. Yazmadı. Ada, isimdi. Yerine boş satır. Eirene çadırdan çıktı, muhafıza baktı. Balmumu yerinde. Sandık tırnak atmadı. Yerli çocuk, uzaktan, panoyu işaret etti, gitti. Usta panoya dokunmadı. Dokunmak, sormak olurdu. Sis sabaha kadar kaldı. Altı Mühürcü, isimsiz, adanın kıyısında uyudu. Uyku yarım. Yeterli. Bekleme, sandığın içinde ve dışında birden işliyordu.
+İkinci gece karada, Lu Shen papirüse *ada* yazmayı düşündü. Yazmadı. Ada, isimdi. Yerine boş satır. Eirene çadırdan çıktı, muhafıza baktı. Balmumu yerinde. Sandık tırnak atmadı. Yerli çocuk, uzaktan, panoyu işaret etti, gitti. Usta panoya dokunmadı. Dokunmak, sormak olurdu. Sis sabaha kadar kaldı. Altı Mühürcü, isimsiz, adanın kıyısında uyudu. Uyku yarım. Yeterli. Bekleme, sandığın içinde ve dışında birden işliyordu.
 
 Pers rahibi ateş yakmadı. "Ada ateş istemez," dedi kimseye. Kimse sormadı. Tuz, dilde. Yeterli.
 
