@@ -58,9 +58,33 @@ Eirene, çözümü bulan oldu. Yıllar sonra, yedi Mühürcü bir araya geldiği
 
 "Onu bir kez yakalayacağız," dedi. "Bir kez. Sonra dünyanın ucuna götürüp, bir daha asla aranmayacak bir yere gömeceğiz. Onu öldürmeyeceğiz — çünkü öldürmek besler. İfşa etmeyeceğiz — çünkü ifşa besler. Sadece adını silip, yerini unutup, üzerine sessizlik dökeceğiz. Bedel ağır olacak. Ama bedel her zaman ağırdır. Soru şu: bu nesil mi ödeyecek, yoksa her nesle mi bırakacağız?"
 
-Kimse cevap veremedi.
+Kimse hemen cevap vermedi.
 
-Çünkü cevabın ne olduğunu hepsi biliyordu — ve hiçbiri yüksek sesle söylemeye cesaret edemiyordu. Onu dünyanın ucuna götürmek, gidenlerin çoğunun geri dönmemesi demekti. Yıllar sürecek bir yol. Evlerinden, dillerinden, adlarından vazgeçmek.
+Arabistanlı tüccar, dünyanın ucuna giden yolları bildiği kadar, o yollarda bir insanın kaç paraya besleneceğini de biliyordu. Ayağa kalktı, uzun bir hesap yaptı. Yiyecek, hayvan, yol, taşıyıcı. Bir gemi, sonra belki bir başka gemi. Satması gereken evleri söyledi. Sonunda, "Bunların hiçbiri geri gelmeyecek," dedi.
+
+Anadolulu usta, masaya iki elini koydu. "Adamlarını nasıl bulacaksın?"
+
+"Para vereceğim."
+
+"Borcu olanı da alacak mısın?"
+
+"Borcu olanın paraya ihtiyacı var."
+
+Usta ayağa kalktı. Kendi şehrinde de bir kral böyle konuşmuştu. Tapınağın taşlarını taşıyan adamların bazısı, borçlarının ancak çalışarak ödenebileceğini sanıyordu. Ölenlerden birinin borcu hâlâ hesap kaydında duruyordu; kendisi taşın altında, borcu kâtibin yazı şeridinde.
+
+"Bedeli biz ödeyeceksek, öteki adamlara seçme hakkı vereceğiz."
+
+Tüccar kızdı. "Yedi kişi bir sandığı dünyanın öbür ucuna taşıyamaz."
+
+"Yedi kişi bir adamı borçla da taşıyamaz."
+
+Pers rahibi araya girdi. Bu kez bir inançtan söz etmiyordu. "Giden bilsin. Dönmek isteyen dönsün."
+
+Astronom ağzını açtı, kapadı. Kardeşini düşünüyordu. Bu yolun gereğini bir gün ona anlatması gerekecekti. Kendi oğlu zaten yeterince küçüktü; bir de kardeşini kaybetmek istemiyordu.
+
+Lu Shen yazı şeridini masaya serdi. Gidilecek yolları, bütün ayrıntılarıyla bir yazı tomarına geçirmeyi önerdi. Yolculukta ona bir şey olursa öteki beşi, altısı, kaç kişi kalırsa, devam edebilmeliydi. Eirene papirüsü üç boş parçaya ayırdı. Birinde çıkış, birinde yol, birinde varış yazılabileceğini gösterdi. Bütün yolun tek bir elde durması gerekmiyordu. Lu Shen bir an parçalarını birleştirmek istedi. Sonra, ayrı ayrı katladı.
+
+Yıllar sürecek bir yol vardı önlerinde. Evlerinden, dillerinden, belki birbirlerinden vazgeçeceklerdi. Hiçbiri masadan bir zafer umuduyla kalkmadı. Yalnızca ödeyecekleri şeylerin hesabını değiştirmişlerdi: kendilerinin ödeyecekleri, bir de başkalarına ödetmeyecekleri.
 
 İlk bedel, daha yola çıkmadan istenmişti.
 
@@ -68,13 +92,21 @@ Ve onu ödemeye karar verdiler.
 
 Karar gecesi, masanın etrafında kimse alkışlamadı. Mısırlı astronom oğluna mektup yazdı, sonra yırttı. Pers rahibi ateşe baktı, dua etmedi. Lu Shen papirüse bir satır yazdı: *Gidenler dönmeyebilir.* Kurumadan satırı bezle sildi. Eirene taşını masaya koydu. "Bunu götüreceğim," dedi. "Ağırlığı unutmayalım." Kimse taşın ne olduğunu sormadı. Sormak, cevap istemekti. O gece cevap için henüz erkendi. Yola çıkmadan önce, her biri kendi adını bir kez fısıldadı, kendi kendine, sonra sustu. Yakalamaya hazırlandıkları varlığın adını anmadılar. Eirene taşını cebine koydu. "Bedeli unutursak," dedi, "o unutmaz." Kimse gülmedi. Şafakta onu bulmak için yola çıkacaklardı. Geri dönenler az olacaktı. Bunu herkes biliyordu. Yine de kalktılar. Güneş henüz doğmamıştı. Hava soğuktu, netti.
 
-Yola çıkmadan önceki son saatte, Mısırlı astronom bir çocuğun elini tuttu. Kendi oğlu değildi; kervansarayın kapısındaki dilenci çocuk. "Adını söyleme," dedi astronom, fısıltıyla değil, işaretle. Çocuk anlamadı. Astronom cebinden bir parça ekmek verdi, gitti. Çocuk arkasından bağırdı. Astronom dönmedi. Dönmek, isim istemek olurdu. Eirene bunu gördü. Taşını sıktı. Soğuk. İlk bedel, bazen, bir çocuğun sesine sırtını dönmekti. Kervan sonunda toz kaldırdı. Güneş henüz doğmamıştı.
+Yola çıkmadan önceki son saatte astronom, kervansaray kapısında bekleyen bir ulakla kardeşine kısa bir haber gönderdi. Erzak gerektiğinde hangi kasabalara haber bırakacağını söyledi. Ne taşıyacaklarını söylemedi. Kardeşi yıllardır onun işlerini sorusuz sualsiz yapardı; bunu da yapacağını biliyordu.
+
+"Yolun hiçbir yerinde bizi aramasın," diye ekledi.
+
+Ulak, "Neden?" dedi.
+
+Astronom elini salladı. "Biraz uzun bir iş."
+
+Eirene onun bu sözünü duydu. Masada, gidenin neye gittiğini bilmesine karar vermişlerdi. Astronomun kardeşi onlarla gitmeyecekti, kendini böyle ikna etmiş olmalıydı. Sormaya vakit kalmadı. Kervan sonunda toz kaldırdı. Güneş henüz doğmamıştı.
 
 Pers rahibi, kervanın ortasında, ateş çubuğunu yere bıraktı. "Burada ateş yok," dedi kimseye. Lu Shen duydu, yazmadı. Hintli matematikçi denklem taşını cebine koydu, sonra çıkardı, yere bıraktı. Taş yol kenarında kaldı. Bir çoban buldu, anlamadı, duvar ördü. Denklem kayboldu. Fikir kaldı: besleme. Kervan ilerledi. Eirene en önde değildi. En arkada da. Ortada, taş cebinde, isimsiz.
 
 İlk günün akşamı mola yerinde kimse ateş yakmadı. Pers rahibi çubuğu yere bırakmıştı; kimse kaldırmadı. Soğuk geldi. İyi. Sıcak, sohbet isterdi. Sohbet, isim. Lu Shen papirüsü açtı, kapattı. Boş. Astronom kardeşine mektup yazmadı. Yazmak, dönme sözü gibiydi. Eirene su dağıttı, konuşmadı. Usta ellerini yıkadı, kan gitti, toz kaldı. O gece sandıkta henüz kimse yoktu. Yine de sandığa koyacakları varlığı düşünmemek elde değildi. Ona aralarındaki konuşmalardan yeni bir yer açmamaya söz verdiler. Sabah kalktılar. Toz. Yola devam.
 
-Çocuk, kervansarayda, ekmeği yedi. Astronomun adını bilmedi. Bilmemek, o sabah, bir lütuftu.
+Ulak çoktan yola çıkmıştı. Bir kardeş, kendisine emanet edilen işin ne kadar küçük olduğunu sanarak bekleyecekti.
 
 İkinci günün sabahında kervan bir köye uğramadı. Uğramak, isim sormak olurdu. Suyu dereden aldılar. Eirene taşını ıslatmadı. Islatmak, iz silmek. Usta derede ellerini yıkadı, konuşmadı. Lu Shen papirüse *köy* yazmadı. Yazmak, haritaya nokta koymaktı. Nokta, kapı. Matematikçinin denklem taşı yoktu artık; taş, bir duvarda kalmıştı. Fikir, ağızlarda susuyordu. Öğleye doğru bir çoban selam verdi. Kimse selam almadı. Selam, isim isterdi. Çoban omuz silkti, gitti. Kervan tozda kayboldu. İyi. Görünmemek, o gün, bir tür mühürdü.
 

@@ -18,7 +18,21 @@ Hindistan'daki kuyuda öğrendiklerini Çinli kâtip Lu Shen sonradan şöyle ö
 
 Mühürcülerin asıl gücü, birbirlerini sevmemelerinden geliyordu. Mısırlı astronom, Pers rahibine tapınağının ateşi için “sadece duman” demişti. Hintli matematikçi, Çinli kâtibin sayılarını “çocuk oyuncağı” diye alaya almıştı. Anadolulu taş ustası, Arabistanlı tüccara “kan parası ödeyen” demişti. Ama hepsi, aynı hastayı aynı göz bebeğinde görmüştü.
 
-Bu, bilinçli bir seçimdi. Birbirini seven insanlar, birbirini korumak için yalan söyler; birbirinden hoşlanmayan insanlar ise birbirini denetler. Eirene bunu erken anlamıştı: En-Nakar, sevgiyi de, sadakati de, birliği de kullanabilirdi — bunları "biz" ve "onlar"a çevirip silaha dönüştürürdü. Ama karşılıklı, soğuk bir saygıyı kendi lehine kullanması daha zordu. Çünkü orada beslenecek bir tutku yoktu. Mühürcüler birbirine güvenmiyordu; sadece aynı şeyi gördüklerine güveniyorlardı. Ve bu, aşktan daha sağlam bir bağdı.
+Bu, bilinçli bir seçimdi. Birbirini seven insanlar, birbirini korumak için yalan söyleyebilirdi. Birbirinden hoşlanmayanlar ise aynı hakikatin bambaşka taraflarını görürdü. Eirene bunu erken anlamıştı: En-Nakar, sevgiyi de, sadakati de, birliği de kullanabilirdi — bunları "biz" ve "onlar"a çevirip silaha dönüştürürdü. Mühürcülerin birbirinin yanılmış olmasına tahammül etmeyi öğrenmeleri gerekiyordu. Yalnızca aynı şeyi gördüklerine güvenebilirlerdi belki; fakat gördükleri şey hakkında aynı karara varmak zorunda değillerdi.
+
+Yedi kişi ilk kez aynı masaya oturduğunda bunun ne kadar zor olacağı anlaşıldı. Astronom, gümüş bir çanağı masanın ortasına koyup fısıltının duyulduğu yerleri küçük taşlarla işaretledi. Matematikçi taşlardan birini itti. Astronom itiraz etti; taşın temsil ettiği şehirde insanlar ölmüştü. Matematikçi de aynı şeyi biliyordu. Ama o şehre giden tek kişinin anlatısını iki ayrı tanık sanmışlardı. Lu Shen, birbirine benzer iki yazı şeridini yan yana açtı. Matematikçi haklıydı: bir şeritteki eksik işaret, öbürüne de geçmişti.
+
+Astronom taşı geri çekmek istemedi. Pers rahibi çanağın içinden olduğu gibi aldı, masanın öteki ucuna koydu.
+
+"Burada ölenler yok mu artık?" diye sordu astronom.
+
+"Var," dedi rahip. "Ama biz onları iki kez saymışız."
+
+Arabistanlı tüccar, iki adamın eline su kâsesi uzattı. "Aynı ölüye iki kez para vermezsin. İki kez yas tutabilirsin."
+
+Astronom bir süre sonra taşı yerinden kaldırdı. Şehir yine oradaydı. Ölüleri de öyle. Yalnızca onların bildikleri şey, azalmıştı.
+
+Eirene o gece anlaşmayı bundan ibaret saydı. Birisi bir gün bir şeyi yanlış gördüğünde, öteki ona bunu söyleyebilecekti. Birinin sevgisine değilse bile itirazına güvenebilecekti.
 
 Her biri farklı bir kapıdan gelmişti bu gerçeğe. Mısırlı, bir firavunun kendi mimarını öldürttüğü gece anlamıştı. Persli, kutsal ateşin bir cellat aletine dönüştüğünü görünce. Arabistanlı tüccar, bir kıtlık yılında en yakın dostunun, "zaten öleceklerdi" diyerek bir kervanın suyunu nasıl çaldığını izleyince. Anadolulu usta, kendi yaptığı bir tapınağın, yapımında ölen işçilerin anısına değil, onları ölüme süren kralın adına adandığını duyunca. Hepsi, hayatlarının bir anında, aynı griyi görmüştü — bir insanın gözünde, kendi en kötü kararını "kaçınılmaz" diye savunduğu o anda.
 
@@ -30,10 +44,10 @@ Yıllar sonra, onu yakalamak için yeniden toplandıkları gece, Eirene çadır�
 
 Aynı gece, çadırın öbür ucunda, Anadolulu usta uyanık yattı. Elleri hâlâ taş tozundaydı. İçinden bir ses, kendi oğlunun sesiyle sordu: "Neden buradasın? Evine dön. Adını söyle, yol açılır." Usta kalktı, çadırın direğine dayandı. Ağzını araladı. Sonra Eirene'nin taşa bastırdığını hatırladı: bedel. İsim değil. Usta sustu. Sabaha kadar direğe yaslandı. Konuşmadı. Sabah kervan hareket ederken, Eirene ona baktı. Usta başını salladı. Anlaşılan bir şey yoktu. Sadece iki insan, aynı gece, aynı kapıyı kapatmıştı. Biri hekim. Biri taş ustası. İkisi de isimsiz bir seçim.
 
-Sabah tüccar develeri saydı, eksik buldu, sormadı. Eksik, o sabah, yola çıkmanın bedeliydi. Mısırlı astronom oğluna mektup yazmayı bıraktı. Yarım cümle: "Dönersem..." O kısmı yırttı. Dönmek, söz vermekti. Söz, kapıydı. Kervan toz kaldırdı. Eirene en önde değildi. Usta ortada, elleri toz. Lu Shen en arkada, yazı şeridi boş. Kimse "vedalaşalım" demedi. Veda, isim isterdi. Güneş doğmadan gittiler. Köpek ulumadı. İyi.
+Sabah tüccar develeri saydı. İkisi eksikti; yola çıkmaktan vazgeçen iki yükçüsüne, eve dönebilmeleri için birer deve vermişti. Hâlâ eksik develere söyleniyordu. Yine de kimsenin peşlerinden adam yollamasına izin vermedi. Mısırlı astronom oğluna mektup yazmayı bıraktı. Yarım cümle: "Dönersem..." O kısmı yırttı. Dönmek, söz vermekti. Söz, kapıydı. Kervan toz kaldırdı. Eirene en önde değildi. Usta ortada, elleri toz. Lu Shen en arkada, yazı şeridi boş. Kimse "vedalaşalım" demedi. Veda, isim isterdi. Güneş doğmadan gittiler. Köpek ulumadı. İyi.
 
 Arabistanlı tüccar, son deveye bakarken, "kâr" kelimesini yuttu. Kâr da bir isimdi, o sabah. Yutmak, küçük bir mühürdü. Kimse duymadı.
 
 İlk mola yerinde Eirene taşı çıkardı, herkese göstermedi. Göstermek, ders vermek olurdu. Ders, isim isterdi. Usta yanına oturdu, konuşmadı. İki el, tozda, aynı soğuk. Lu Shen papirüsü açtı, *bedel* yazmayı düşündü, yazmadı. Erken. Kervan gölgede dinlendi. Kimse "neden buradayız" demedi. Soru, kapıydı. Gölge uzadı. Yola devam. Develer eksik, kâr yutulmuş, mektup silinmiş. Bedel, daha yola çıkmadan, işliyordu.
 
-Tüccar deve sayısını bir daha kontrol etti. Eksik. Sormadı. Eksik, yoldaştı artık.
+Tüccar deve sayısını bir daha kontrol etti. Eksikti, ama yüklerin hesabını tuttuğu şerit bu kez doğruydu. İki kişi kendi seçimiyle gitmişti. Onları geri çağıracak bir alacak yazmadı.

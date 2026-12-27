@@ -42,7 +42,7 @@ Ama asıl savaş, o gece başladı.
 
 Gece yarısı. Vadi rüzgârsızdı. Ateşler sönmüştü. En-Nakar zincirliydi, gözleri kapalıydı. Nöbetçiler uyanıktı. Her şey yolundaydı.
 
-Sonra Mısırlı astronomun kardeşi geldi. Genç bir adam, adı kayıtlara geçmedi. Sadece yiyecek getirmek için gelmişti. Kervanın erzağı bitmişti, o da yakındaki bir köyden ekmek ve kuru et almıştı. Ağabeyini bulmak, yükü bırakmak, biraz dinlenmek istiyordu — yolculuğun tehlikesinden habersizdi; ona söylenmemişti. Karanlıkta kimse onu fark etmedi.
+Sonra Mısırlı astronomun kardeşi geldi. Genç bir adam, adı kayıtlara geçmedi. Sadece yiyecek getirmek için gelmişti. Kervanın erzağı bitmişti, o da yakındaki bir köyden ekmek ve kuru et almıştı. Ağabeyinin haber bıraktığı yerden yolunu bulmuştu. Yükü bırakmak, biraz dinlenmek istiyordu. Uzaktan zincir sesini duyunca, ağabeyinin yeni bir hayvan satın aldığını sandı. Yolculuğun gerçek tehlikesinden habersizdi; ona söylenmemişti. Karanlıkta kimse onu fark etmedi.
 
 En-Nakar gözlerini açtı.
 
@@ -64,7 +64,9 @@ Astronom kardeşini öldürmedi. Bir an, öldürebileceğini hissetti — yaral�
 
 "Bu acı da geçici," dedi. "Sizin acınız kalıcı. Kardeşini bu gece öldürmedin. Ama onu durdurmak için kendi kanını akıttın. Bedel başladı bile. Bir dahaki sefere daha fazlasını isteyecek. Bunu düşün."
 
-Astronom zincirleri bıraktı. Kardeşi yere düştü. Nefes alıyordu. Ama gözleri hâlâ boştu. Konuşmuyordu. Astronom yanına çöktü, kanlı eliyle kardeşinin yüzüne dokundu, adını söyledi. Onu küçüklüğünden tanıyordu; bu gözlerin ardındaki çocuğu bilirdi. Şimdi orada kimse yoktu. Kardeş yüzüne baktı ama tanımadı. Bir yabancıya bakar gibi baktı. Astronom, kardeşini durdurmuştu ama kurtaramamıştı. İkisi arasındaki fark, o gece onu yaşlandıran şey oldu.
+Astronom zincirleri bıraktı. Kardeşi yere düştü. Nefes alıyordu. Ama gözleri hâlâ boştu. Konuşmuyordu. Astronom yanına çöktü, kanlı eliyle kardeşinin yüzüne dokundu, adını söyledi. Onu küçüklüğünden tanıyordu; bu gözlerin ardındaki çocuğu bilirdi. Şimdi orada kimse yoktu. Kardeş yüzüne baktı ama tanımadı. Bir yabancıya bakar gibi baktı. Astronom, kardeşini durdurmuştu ama kurtaramamıştı. İkisi arasındaki fark, o gece onu yaşlandıran şey oldu. Erzak torbası açılmadan yanlarında duruyordu. Kardeşinin getirdiği ekmek yere saçılmamış, bir bezin içinde temiz kalmıştı. Astronom elini uzattı; kardeşinin eliyle değil, ekmek torbasıyla karşılaştı.
+
+O an ona ne kadar az şey söylediğini hatırladı. *Biraz uzun bir iş.* Kardeşi, ağabeyinin kendisinden sakladığı şeyi bilmeden gelmişti. Onu kandıran ilk ses, sandığın içinden gelmemişti.
 
 O gece kervana eşlik eden yardımcılardan birkaçı daha kendi karanlığında kayboldu — kimi kendi eliyle, kimi birbirine. Sessizlik andını içmemişlerdi; fısıltıya karşı hazırlıksızdılar. Ama yedi Mühürcünün hiçbiri o gece fısıltıya teslim olmadı. En-Nakar zincirlenmişti. Sabah onu hazırladıkları ağır sandığa indirdiler.
 
@@ -88,7 +90,13 @@ Yola çıkmadan önce, bir yardımcı sandığın yanına eğildi. Dudakları k�
 
 Ve sessizlik, o andan itibaren Mühürcülerin tek silahı oldu.
 
-Astronomun kardeşi yolculuğun üçüncü günü konuşmaya başladı. İlk sözü "Neredeyim?" oldu. İkinci sözü "Ben ne yaptım?" oldu. Üçüncü sözü olmadı. Çünkü üçüncü günün gecesi, uyurken sessizce öldü. Kimse uyandıramadı.
+Astronomun kardeşi yolculuğun üçüncü günü konuşmaya başladı. İlk sözü "Neredeyim?" oldu. Sonra, ağabeyinin sargılı eline baktı.
+
+"Ben ne yaptım?"
+
+Astronom ona olanları anlatmak istedi; hepsini değil, kendi payını. "Sana söylemeliydim," diyebildi. Kardeşinin gözleri kapanmaya başlamıştı. Duyup duymadığını anlayamadı.
+
+Üçüncü günün gecesi, kardeşi uyurken sessizce öldü. Kimse uyandıramadı.
 
 Gömmeden önce Eirene kardeşin göz kapaklarını kapattı. Astronom sordu: "Adını söyleyelim mi?" Eirene başını salladı. Hayır. İsim, mezar taşına da yazılmayacaktı. Toprağa verdiler, taş yok, yazı yok. Astronomun gözleri yaşlıydı. Sandık uzaktaydı, yine de tırnak attı gibi geldi. Kimse yaklaşmadı. Toprağı örttükten sonra kervan yürüdü. Yardımcı, balmumu kulağında, en arkada. Omzunda Eirene'nin elinin izi hâlâ sıcaktı. Söylemedi. Söylemek, o vadide kalan adı geri çağırmak olurdu.
 
