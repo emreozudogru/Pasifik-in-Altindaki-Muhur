@@ -10,7 +10,7 @@ Bazen de, kimin yendiğini söylemek o kadar kolay değildi.
 
 MÖ 217 yılı.
 
-Roma henüz bütün dünyaya hükmetmiyordu. Çin'de Qin Hanedanı son yıllardaydı. Hindistan'da imparatorluklar parçalanıp yeniden birleşiyor, Akdeniz'de Kartaca ile Roma birbirini boğazlıyordu. O zamanlar dünyanın haritaları eksikti. İnsanlar doğuya gittikçe güneşin doğduğu yere, batıya gittikçe ölülerin ülkesine varacaklarına inanırlardı. Denizlerin sonunda uçurumlar, dağların ardında tanrıların sarayları, çöllerin ötesinde cinlerin şehirleri olduğu söylenirdi.
+Roma henüz bütün dünyaya hükmetmiyordu. Çin'de Qin Hanedanı ülkeyi birleştireli yalnızca birkaç yıl olmuştu. Hindistan'da imparatorluklar parçalanıp yeniden birleşiyor, Akdeniz'de Kartaca ile Roma birbirini boğazlıyordu. O zamanlar dünyanın haritaları eksikti. İnsanlar doğuya gittikçe güneşin doğduğu yere, batıya gittikçe ölülerin ülkesine varacaklarına inanırlardı. Denizlerin sonunda uçurumlar, dağların ardında tanrıların sarayları, çöllerin ötesinde cinlerin şehirleri olduğu söylenirdi.
 
 Ama bazıları daha fazlasını biliyordu.
 
@@ -18,7 +18,7 @@ Mısır'daki eski rahipler, Babil'deki yıldız kâtipleri, Pers ateş tapınakl
 
 Bugün biz oraya Japonya diyoruz. Ama o dönemin gizli kayıtlarında adı farklıydı: **Güneşin Arkasındaki Kapı.** Ve oraya götürülen şey, insan değildi. Tam olarak insan değildi.
 
-Onu oraya götürmek için yedi yıl, yedi mühür ve sayısız ölü gerekti. Ama onu oraya götürenlerin hiçbiri, asıl soruyu sormadı: Bir şey neden, bu kadar kolay yakalanır?
+Onu oraya götürmek için yedi yıl, yedi mühür ve sayısız ölü gerekti. Ama onu oraya götürenlerin hiçbiri, asıl soruyu sormadı: Bir şey neden bu kadar kolay yakalanır?
 
 ---
 
@@ -42,7 +42,7 @@ O, savaş alanlarından gelmiş bir hekimdi. Adı Eirene'ydi; Ege'den, Kos'tan. 
 
 Eirene konuşmadı. Sadece izledi. İyi bir hekim önce izler.
 
-Yabancı kralın yanındaki taş tahtta oturuyordu artık. Konuşmuyordu. Sadece gülümsüyordu. Ve etrafındaki herkes, onun sustuğu yerde, kendi en karanlık fikrinin sesini duymaya başladı.
+Yabancı artık kralın yanında, taş bir tahtta oturuyordu. Konuşmuyordu. Sadece gülümsüyordu. Ve etrafındaki herkes, onun sustuğu yerde, kendi en karanlık fikrinin sesini duymaya başladı.
 
 Genç bir kâtip yabancının yanına oturdu. Yabancı ona eski bir tabletin nasıl okunacağını gösterdi — sadece gösterdi, başka bir şey söylemedi. Kâtip o gece tableti kendi lehine çevirdi; efendisinin adını kazıdı, yerine kendi adını yazdı. Ertesi hafta sarayın en yüksek görevine yükseldi. Efendisi, kendi mührünü taşıyan adama, "Senin sayende yaşıyoruz," dedi.
 
@@ -50,9 +50,9 @@ Dördüncü haftada ilk cesetler bulundu.
 
 Savaşın iptal edildiği köyde. Köylüler komşu ordunun gelip herkesi kılıçtan geçirdiğini sandılar. Ama kılıç izi yoktu. Sadece susuzluk. Nehir kurumuştu. Yabancının öğrettiği "temizlik" yöntemi — kaynatılan su, karıştırılan kül — köyün tek pınarını yavaş bir zehre çevirmişti. Çocukları kurtaran el, köyü öldüren eldi. Aynı el. Aynı öğüt.
 
-Kimse bunu fark etmedi. Çünkü herkes yabancıyı kurtarıcı biliyordu — ve insan, kurtarıcısından şüphe etmeyi en son öğrenir.
+Köylüler bunu yabancının öğüdüyle ilişkilendirmedi. Çünkü herkes yabancıyı kurtarıcı biliyordu — ve insan, kurtarıcısından şüphe etmeyi en son öğrenir.
 
-Bir kişi hariç.
+Ama bunu açıkça söylemeye cesaret eden biri çıktı.
 
 Kralın kılıç taşıyıcısıydı o. Adı kayıtlara geçmedi; sadece sadakatiyle anıldı. Dürüst bir adamdı — köyün ona güvenmesi boşuna değildi. Cesetleri gördü. Kuruyan pınarı gördü. Tabletteki sahte yazıyı gördü. Ve hepsinin ortasında, gülümseyen yabancıyı.
 
@@ -104,9 +104,9 @@ O gece, köyün dışında, kuru nehir yatağında oturdu. İçinden bir ses, k�
 
 O gün, dünyanın ucuna doğru ilk adım atıldı.
 
-Yola çıkmadan önce bir su tulumu doldurdu. Köyün kuyusundan. Kimse sormadı. Eirene sormadı da. Sormak, kalmak ister gibi görünürdü. Tulum omzunda, taş cebinde, sırtını köye döndü. Bir köpek uludu. Ses, adını fısıldamadı bu kez. Sadece uludu. Eirene durmadı. İlk adım, bazen, dönmemeyi seçmekti. Güneş henüz yoktu. Toz, ayakkabısına yapıştı. İyi. Yük, somuttu.
+Köyün dışında, pınardan uzak bir kuyuda su tulumunu doldurdu. Kimse sormadı. Eirene sormadı da. Sormak, kalmak ister gibi görünürdü. Tulum omzunda, taş cebinde, sırtını köye döndü. Bir köpek uludu. Ses, adını fısıldamadı bu kez. Sadece uludu. Eirene durmadı. İlk adım, bazen, dönmemeyi seçmekti. Güneş henüz yoktu. Toz, ayakkabısına yapıştı. İyi. Yük, somuttu.
 
-Üçüncü günde bir kervana rastladı. Tüccar sordu: "Nereye?" Eirene omuz silkti. "Uzağa." Tüccar güldü, sormadı. İyi bir tüccardı. Ya da tesadüf. Eirene su istedi, verdi. Konuşmadı. Taş cebinde kaldı. Adını kimse sormadı. Sormasalar iyiydi. İsim, o yolda, henüz erken geldi.
+Üçüncü günde bir kervana rastladı. Tüccar sordu: "Nereye?" Eirene omuz silkti. "Uzağa." Tüccar güldü, sormadı. İyi bir tüccardı. Ya da tesadüf. Eirene su istedi; tüccar verdi. Başka bir şey konuşmadılar. Taş cebinde kaldı. Adını kimse sormadı. Sormasalar iyiydi. İsim, o yolda, henüz erken geldi.
 
 Beşinci günde bir kuyu buldu. Su içti, taşını ıslatmadı. Islatmak, iz silmek olurdu. İz, henüz soruydu. Gece, yol kenarında yattı. İçinden ses, tüccarın sesiyle: "Adını söyle, yol kısılır." Eirene ağzını açmadı. Köpek ulumadı. Rüzgâr yoktu. Yine de saçları kımıldadı. Sabah kalktı, yürüdü. Köye dönmedi. Dönmek, cevap vermek gibiydi. Taş cebinde, soğuk, net. İlk mühür, yolda da işliyordu: susmak, bakmamak, isim koymamak.
 

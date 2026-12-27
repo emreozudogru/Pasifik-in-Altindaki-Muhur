@@ -32,7 +32,7 @@ Bakır ve gümüş karışımından zincirlerdi bunlar; demirden değil. Çünk�
 
 Bu sözleri duyan dört asker aynı gece kendini öldürdü.
 
-Eirene zincirleri vururken bir kenarda durdu. Diğerleri rahatlamıştı; en güçlü düşman yakalanmıştı, plan tutmuştu. Ama Eirene rahatlamadı. Bir hekim, fazla kolay iyileşen yarayı sever ama ona güvenmez; çünkü bazen yara değil, hastalık derine iner. Aylardır onu kovalıyorlardı. Tuzaklar kurmuş, ölülerini vermiş, en sonunda köşeye sıkıştırmışlardı. Oysa şimdi, geriye dönüp bakınca, her şey fazla pürüzsüz görünüyordu. Sanki avladıkları şey, avlanmaya razıymış gibi. Sanki tuzağa düşen değil, tuzağı seçen oydu. Eirene bunu kimseye söylemedi. Söyleyecek kelimesi yoktu daha. Sadece cebindeki taşı sıktı.
+Zincirler vurulurken Eirene bir kenarda durdu. Ötekiler rahatlamıştı; en güçlü düşman yakalanmıştı, plan tutmuştu. Ama Eirene rahatlamadı. Bir hekim, fazla kolay iyileşen yarayı sever ama ona güvenmez; çünkü bazen yara değil, hastalık derine iner. Aylardır onu kovalıyorlardı. Tuzaklar kurmuş, ölülerini vermiş, en sonunda köşeye sıkıştırmışlardı. Oysa şimdi, geriye dönüp bakınca, her şey fazla pürüzsüz görünüyordu. Sanki avladıkları şey, avlanmaya razıymış gibi. Sanki tuzağa düşen değil, tuzağı seçen oydu. Eirene bunu kimseye söylemedi. Söyleyecek kelimesi yoktu daha. Sadece cebindeki taşı sıktı.
 
 Bundan sonra onun yakınında konuşmak yasaklandı. Kulaklara balmumu tıkandı. Muhafızlar üç günde bir değiştirildi. Ama balmumu sesi kesti, fısıltıyı kesmedi. Çünkü En-Nakar'ın sesi her zaman kulaktan girmiyordu.
 
@@ -66,13 +66,13 @@ Astronom kardeşini öldürmedi. Bir an, öldürebileceğini hissetti — kendi 
 
 Astronom zincirleri bıraktı. Kardeşi yere düştü. Nefes alıyordu. Ama gözleri hâlâ boştu. Konuşmuyordu. Astronom yanına çöktü, kanlı eliyle kardeşinin yüzüne dokundu, adını söyledi. Onu küçüklüğünden tanıyordu; bu gözlerin ardındaki çocuğu bilirdi. Şimdi orada kimse yoktu. Kardeş yüzüne baktı ama tanımadı. Bir yabancıya bakar gibi baktı. Astronom, kardeşini durdurmuştu ama kurtaramamıştı. İkisi arasındaki fark, o gece onu yaşlandıran şey oldu.
 
-O gece kervana eşlik eden yardımcılardan birkaçı daha kendi karanlığında kayboldu — kimi kendi eliyle, kimi birbirine. Sessizlik andını içmemişlerdi; fısıltıya açık tek kapı onlardı. Ama yedi Mühürcü'nün hiçbirine dokunulmadı. En-Nakar yakalandı. Zincirlendi.
+O gece kervana eşlik eden yardımcılardan birkaçı daha kendi karanlığında kayboldu — kimi kendi eliyle, kimi birbirine. Sessizlik andını içmemişlerdi; fısıltıya karşı hazırlıksızdılar. Ama yedi Mühürcü'nün hiçbiri o gece fısıltıya teslim olmadı. En-Nakar zincirlenmişti. Sabah onu hazırladıkları ağır sandığa indirdiler.
 
 ---
 
 Sabah Eirene, astronomun kardeşinin yanına oturdu. Genç adam hâlâ konuşmuyordu. Eirene elini tuttu. Nabız vardı. Gözler açıktı ama içleri yoktu. Bir hekim olarak nice ölü görmüştü; ama bu farklıydı. Beden yaşıyordu, içindeki bir şey gitmişti.
 
-Eirene yerdeki tozlu taş levhayı buldu. Cebindeki taşı çıkardı — o köyde aldığı, günlerdir parmakları arasında sıktığı taş. Onu levhanın kenarına koydu. Sonra elini açtı. Beş parmak. Yavaşça, tozlu taşa bastırdı.
+Eirene yerdeki tozlu taş levhayı buldu. Cebindeki taşı çıkardı — o köyde aldığı, yıllardır parmakları arasında sıktığı taş. Onu levhanın kenarına koydu. Sonra elini açtı. Beş parmak. Yavaşça, tozlu taşa bastırdı.
 
 İz kaldı.
 
@@ -80,7 +80,7 @@ Bu, Mühürcülerin bıraktığı ilk işaretti. Parmak izi. İnce. Kadın eli. 
 
 Lu Shen ona baktı. "Ne yapıyorsun?"
 
-Eirene cevap vermedi. Cebindeki taşı geri aldı — taşın yüzeyinde artık kendi parmak izinin hafif gölgesi vardı.
+Eirene cevap vermedi. Cebindeki taşı geri aldı, tozlu yüzeyini avucuna bastırdı. Onda da kendi parmak izinin hafif gölgesi kalmıştı.
 
 O gün vadiden ayrıldılar. Yedi yıl sürecek bir yolculuğun ilk adımıydı. Kimse o vadide ne olduğunu yazmadı. Kimse "orada bir şey vardı" demedi. Sadece "kervan kayboldu" dediler.
 
@@ -90,15 +90,15 @@ Ve sessizlik, o andan itibaren Mühürcüler'in tek silahı oldu.
 
 Astronomun kardeşi yolculuğun üçüncü günü konuşmaya başladı. İlk sözü "Neredeyim?" oldu. İkinci sözü "Ben ne yaptım?" oldu. Üçüncü sözü olmadı. Çünkü üçüncü günün gecesi, uyurken sessizce öldü. Kimse uyandıramadı.
 
-Gömmeden önce Eirene kardeşin gözkapaklarını kapattı. Astronom sordu: "Adını söyleyelim mi?" Eirene başını salladı. Hayır. İsim, mezar taşına da yazılmayacaktı. Toprağa verdiler, taş yok, yazı yok. Astronom bir gece ağladı, sessiz. Sandık uzaktaydı, yine de tırnak attı gibi geldi. Kimse yaklaşmadı. Ertesi sabah kervan yürüdü. Yardımcı, balmumu kulağında, en arkada. Omzunda Eirene'nin elinin izi hâlâ sıcaktı. Söylemedi. Söylemek, o vadide kalan adı geri çağırmak olurdu.
+Gömmeden önce Eirene kardeşin gözkapaklarını kapattı. Astronom sordu: "Adını söyleyelim mi?" Eirene başını salladı. Hayır. İsim, mezar taşına da yazılmayacaktı. Toprağa verdiler, taş yok, yazı yok. Astronomun gözleri yaşlıydı. Sandık uzaktaydı, yine de tırnak attı gibi geldi. Kimse yaklaşmadı. Toprağı örttükten sonra kervan yürüdü. Yardımcı, balmumu kulağında, en arkada. Omzunda Eirene'nin elinin izi hâlâ sıcaktı. Söylemedi. Söylemek, o vadide kalan adı geri çağırmak olurdu.
 
-O öğle, vadinin çıkışında, Lu Shen yere oturdu. Kâğıda bir satır yazdı, sildi: *yakalandı.* Yerine *taşındı* yazdı. Sonra onu da sildi. Boş kâğıt, o gün, en dürüst kayıttı. Eirene yanından geçti, durmadı. Selam yok. İkisi de biliyordu: konuşmak, sandığı beslerdi. Yürüdüler.
+O öğle, yukarıdaki geçide varmadan önce, Lu Shen yere oturdu. Kâğıda bir satır yazdı, sildi: *yakalandı.* Yerine *taşındı* yazdı. Sonra onu da sildi. Boş kâğıt, o gün, en dürüst kayıttı. Eirene yanından geçti, durmadı. Selam yok. İkisi de biliyordu: konuşmak, sandığı beslerdi. Yürüdüler.
 
-Vadinin sırtında Eirene bir kez döndü. Geriye baktı. Mezar yoktu. İyi. Mezar, isim isterdi. Astronom yanında yürüyordu, gözleri kuru. "Kardeşim," demedi. Demek, geri çağırmak olurdu. Yardımcı balmumunu sıkı tuttu. Sandık omuzlarda, ağır. İçeriden tıkırtı. Kimse cevap vermedi. Tıkırtı kesildi. Ya da dinledi. Fark etmedi. Kervan tozda kayboldu. Vadi, arkada, isimsiz kaldı.
+Son sırtı aşarken Eirene bir kez döndü. Geriye baktı. Mezarın yerini gösteren bir taş yoktu. İyi. Mezar, isim isterdi. Astronom yanında yürüyordu, gözleri kuru. "Kardeşim," demedi. Demek, geri çağırmak olurdu. Yardımcı balmumunu sıkı tuttu. Sandık omuzlarda, ağır. İçeriden tıkırtı. Kimse cevap vermedi. Tıkırtı kesildi. Ya da dinledi. Fark etmedi. Kervan tozda kayboldu. Vadi, arkada, isimsiz kaldı.
 
 Lu Shen boş kâğıdı yırtmadı. Yırtmak da iz bırakırdı. Katladı, cebine koydu. Ağırlığı yoktu. Yine de taşıdı.
 
-Üçüncü günün gecesi sandık tırnak attı. Yardımcı balmumunu bastırdı. Eirene omzuna dokunmadı; dünkü el, dünkü ölüye aitti. Sadece baktı. Yardımcı sustu. Astronom "kardeşim" demedi yine. Demek, mezar açmak olurdu. Lu Shen boş kâğıdı yokladı, açmadı. Açmak, *yakalandı* yazmak isterdi. Yazmadı. Kervan uyudu, yarım. Sabah vadi geride, isimsiz. Sandık ağır. İçeride bir şey dinliyordu. Dışarıda kimse cevap vermedi. Küçük zafer. İsimsiz. Tutuyordu.
+Kardeşi toprağa verdikleri günün gecesi sandık tırnak attı. Yardımcı balmumunu bastırdı. Eirene omzuna dokunmadı; eli hâlâ mezarın başındaki vedayı hatırlıyordu. Sadece baktı. Yardımcı sustu. Astronom "kardeşim" demedi yine. Demek, mezar açmak olurdu. Lu Shen boş kâğıdı yokladı, açmadı. Açmak, *yakalandı* yazmak isterdi. Yazmadı. Kervan uyudu, yarım. Sabah vadi geride, isimsiz. Sandık ağır. İçeride bir şey dinliyordu. Dışarıda kimse cevap vermedi. Küçük zafer. İsimsiz. Tutuyordu.
 
 Yardımcı sabah balmumunu yeniledi. Teşekkür yok. Teşekkür sesti. Yürüdüler.
 

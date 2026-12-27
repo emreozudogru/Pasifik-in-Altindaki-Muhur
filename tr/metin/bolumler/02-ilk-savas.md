@@ -6,7 +6,7 @@ Onu ilk görenler Sümerli değildi. Sümerliler sadece onun adını kil tabletl
 
 Mısırlılar ona **Kha-Sedjem** dediler. Adı, kabaca, “işiten yüz” demekti — çünkü onunla konuşan, kendi içindeki sesin dışarıdan da duyulduğunu sanırdı. Persler **Druj’un Bedeni** diye andı; yalanın eti, yalanın yürüyen hâli. Hint metinlerinde doğrudan adı geçmedi; yalnızca “konuşan açlık” diye tarif edildi — doymayan, ama hiç bağırmayan bir açlık. Çin kayıtlarında ise adı yoktu. Sadece bir uyarı vardı: “Ona isim vermeyin. İsim, kapıdır.”
 
-Beş ayrı dil, beş ayrı isim. Ama hepsinin altında aynı şey yatıyordu. Hiçbiri onu tarif etmiyordu aslında. Hepsi, ona bakan halkı tarif ediyordu. Mısırlı işitmekten korkuyordu, o yüzden ona “işiten” dedi. Pers yalandan korkuyordu, o yüzden ona “yalanın bedeni” dedi. Hintli kendi doymak bilmez arzusundan korkuyordu, o yüzden ona “açlık” dedi. İsimler onu değil, korkanı gösteriyordu. Belki de onun gerçek adı buydu: her insanın kendi korkusuna verdiği ad.
+Beş ayrı dil; adlar, tarifler, bir de ad vermeme buyruğu. Ama hepsinin altında aynı şey yatıyordu. Hiçbiri onu tarif etmiyordu aslında. Hepsi, ona bakan halkı tarif ediyordu. Mısırlı işitmekten korkuyordu, o yüzden ona “işiten” dedi. Pers yalandan korkuyordu, o yüzden ona “yalanın bedeni” dedi. Hintli kendi doymak bilmez arzusundan korkuyordu, o yüzden ona “açlık” dedi. İsimler onu değil, korkanı gösteriyordu. Belki de onun gerçek adı buydu: her insanın kendi korkusuna verdiği ad.
 
 Onun gerçekten ne olduğu hiçbir zaman kesin bilinmedi. Bazıları onu çok eski bir varlık sanıyordu. Bazıları, tufandan önce yaşamış ve insanlığın unuttuğu başka bir türün son kalıntısı olduğunu söylüyordu. Bazıları ise onun bir kişi değil, bir fikir olduğunu; beden değiştirerek çağlar boyunca hayatta kaldığını iddia ediyordu. Ama onu görenlerin anlattıkları birbirine benzerdi.
 
@@ -38,11 +38,11 @@ En-Nakar’ın gücü buydu. O, ayna gibiydi. Ama aynaların aksine, insana en k
 
 İlk gerçek direniş sessizlikle başladı. Kılıçla, orduyla, tanrı buyruğuyla değil. Sessizlikle.
 
-O sessizlik bir gecede doğmadı. Bir tapınakta, adı unutulmuş bir şehirde, gece nöbetindeki genç bir rahip, taş duvara kulağını dayadı. İçeriden bir ses, kendi hocasının sesiyle sordu: "Adımı yaz. Kil tablete. Kurtulursun." Rahip tableti eline aldı. Kalemi ıslattı. Sonra durdu. Çünkü hocası, hayattayken, bir kez demişti: "İsim kapıdır. Kapıyı çizme." Rahip kalemi indirdi. Tableti kırdı. Parçaları avluya gömdü. Sabah hocası ölü bulundu; yabancının gölgesi çoktan gitmişti. Rahip o günden sonra isim söylemedi. Ne tanrının, ne yabancının, ne kendi korkusunun. Köy onu "dilsiz" sandı. Dilsiz değildi. Cevap vermiyordu. Yıllar sonra, başka bir hekim, başka bir taşla, aynı seçimi hatırlayacaktı. Ama o gece, tapınakta, mühür henüz yedi değildi. Tek bir ağızdı.
+O sessizlik bir gecede doğmadı. Bir tapınakta, adı unutulmuş bir şehirde, gece nöbetindeki genç bir rahip, taş duvara kulağını dayadı. İçeriden bir ses, kendi hocasının sesiyle sordu: "Adımı yaz. Kil tablete. Kurtulursun." Rahip kil tableti eline aldı. Yazı çubuğuna uzandı. Sonra durdu. Çünkü hocası, hayattayken, bir kez demişti: "İsim kapıdır. Kapıyı çizme." Rahip yazı çubuğunu bıraktı. Tableti kırdı. Parçaları avluya gömdü. Sabah hocası ölü bulundu; yabancının gölgesi çoktan gitmişti. Rahip o günden sonra isim söylemedi. Ne tanrının, ne yabancının, ne kendi korkusunun. Köy onu "dilsiz" sandı. Dilsiz değildi. Cevap vermiyordu. Yıllar sonra, başka bir hekim, başka bir taşla, aynı seçimi hatırlayacaktı. Ama o gece, tapınakta, mühür henüz yedi değildi. Tek bir ağızdı.
 
 
 
-Eirene, o kervansaraya vardığında hâlâ köydeki cesetlerin kokusunu taşıyordu. Parmakları cebindeki taşı sıkıyordu. Karşılaştığı ilk kişi, o köyden sağ çıkan kâtipti — tahtı ele geçiren, sonra her şeyini kaybeden adam. Şimdi bir kervansarayda, titreyerek oturuyordu. "O sadece doğruyu söyledi," diyordu kendi kendine. "Biz de zaten biliyorduk."
+Eirene, o kervansaraya vardığında hâlâ köydeki cesetlerin kokusunu taşıyordu. Parmakları cebindeki taşı sıkıyordu. Karşılaştığı ilk kişi, o köyden sağ çıkan kâtipti — sarayda yükselen, sonra her şeyini kaybeden adam. Şimdi bir kervansarayda, titreyerek oturuyordu. "O sadece doğruyu söyledi," diyordu kendi kendine. "Biz de zaten biliyorduk."
 
 Eirene adamın gözlerine baktı. Bir an, çok kısa bir an, orada gri bir yorgunluk gördü — köyde gülümseyen yüzdeki aynı yorgunluk. Sonra geçti. Adam yine sadece korkmuş, kırılmış bir insandı. Eirene anladı: o şey bir bedende durmuyordu. İnsandan insana, ağızdan kulağa, sudan zehire geçiyordu. Bir yüzü yoktu. Herkesin yüzü olabilirdi.
 
@@ -50,13 +50,13 @@ Eirene cebindeki taşı bir kez daha sıktı. Soğuktu. Bir kelime kadar ağırd
 
 Eirene ona su uzattı. Adam içmedi. "Konuşursam," dedi, "daha fazla insan ölecek." Eirene başını salladı. Suskunluk, o andan itibaren silah haline geldi.
 
-O gece taş masanın başında beş kişi buluştu. Mısırlı astronom, Pers ateş rahibi, Hint matematikçi, Çinli kâtip Lu Shen ve Eirene. Beşi beş ayrı uçtan gelmişti. Beşi beş ayrı tanrıya inanıyordu. Birbirlerinin dilini doğru dürüst bilmiyorlardı. Ama hepsi aynı yüzü görmüştü — kendi krallarında, kendi tapınaklarında, kendi köylerinde. Masaya her biri kendi dilinde aynı cümleyi yazdı: *Sessizlik bir silahtır.* Beş ayrı yazı. Tek bir cümle.
+Kervan yolları boyunca birbirine benzeyen haberler yayılmıştı. Eirene'nin gördüğü yüzü başka diyarlarda da görenler, aynı izleri takip ederek kervansaraya ulaşmıştı. O gece taş masanın başında beş kişi buluştu. Mısırlı astronom, Pers ateş rahibi, Hint matematikçi, Çinli kâtip Lu Shen ve Eirene. Beşi beş ayrı uçtan gelmişti. Beşi beş ayrı tanrıya inanıyordu. Birbirlerinin dilini doğru dürüst bilmiyorlardı. Ama hepsi aynı yüzü görmüştü — kendi krallarında, kendi tapınaklarında, kendi köylerinde. Masaya her biri kendi dilinde aynı cümleyi yazdı: *Sessizlik bir silahtır.* Beş ayrı yazı. Tek bir cümle.
 
-Eirene kaseyi ortaya koydu. “Bunu içerseniz,” dedi, “bir daha kolay konuşamazsınız. Çünkü suskunluk, onun dilinin tersidir.” Hepsi içti. O andan sonra söz tehlikeli hale geldi.
+Eirene kâseyi ortaya koydu. “Bunu içerseniz,” dedi, “bir daha kolay konuşamazsınız. Çünkü suskunluk, onun dilinin tersidir.” Hepsi içti. O andan sonra söz tehlikeli hale geldi.
 
 Roma bunu bilmedi. Kartaca bunu bilmedi. Halklar bunu savaş, ticaret ve salgın sanıyordu. Ama imparatorlukların ardında, birbirinden nefret eden devletlerin bile ortak tuttuğu bir sır vardı. **Mühürcüler.** Ve o sır, çok uzaklara, dünyanın ucuna kadar uzanacaktı.
 
-Kaseleri boşaltan gece, kervansarayın avlusunda bir köpek uludu. Beş kişi masada kaldı. Kimse isim söylemedi. Lu Shen kâğıda *sessizlik* yazdı, sonra sildi. Yazmak da sesti, o gece. Eirene taşı masaya koydu. "Bunu unutmayın," demedi. Sadece bıraktı. Pers rahibi ateşe bakmadı; ateş yoktu. Matematikçi parmaklarıyla bir denklem çizdi, toza, sabah silinecek. Astronom kardeşini düşündü, söylemedi. Sabah yollar ayrıldı. Aynı yöne değil. Aynı yasağa. İsim yok. Cevap yok. Besleme yok. Küçük bir mühür, henüz yedi değildi. Beş ağızda.
+Kâseyi boşalttıkları gece, kervansarayın avlusunda bir köpek uludu. Beş kişi masada kaldı. Kimse isim söylemedi. Lu Shen kâğıda *sessizlik* yazdı, sonra sildi. Yazmak da sesti, o gece. Eirene taşı masaya koydu. "Bunu unutmayın," demedi. Sadece bıraktı. Pers rahibi ateşe bakmadı; ateş yoktu. Matematikçi parmaklarıyla bir denklem çizdi, toza, sabah silinecek. Astronom kardeşini düşündü, söylemedi. Sabah yollar ayrıldı. Aynı yöne değil. Aynı yasağa. İsim yok. Cevap yok. Besleme yok. Küçük bir mühür, henüz yedi değildi. Beş ağızda.
 
 Kâtip, avluda, hâlâ titriyordu. Eirene ona bakmadı uzun. Bakmak, sormak olurdu. Adam suyu sonunda içti. Teşekkür etmedi. Teşekkür sesti. Gitti. Nereye, bilinmedi. İyi. Bilinmeyen, o sabah, bir tür korumaydı.
 

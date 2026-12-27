@@ -2,7 +2,7 @@
 
 🌑 **Pasifik’in Altındaki Mühür**
 
-Mühürcüler bir krallık değildi. Bir din değildi. Bir tarikat da değildi. Onlar sadece aynı gerçeği öğrenmiş insanların oluşturduğu kırılgan bir zincirdi.
+Mühürcüler bir krallık değildi. Bir din değildi. Bir tarikat da değildi. Onlar sadece aynı gerçeği öğrenmiş insanların oluşturduğu kırılgan bir zincirdi. Kervansarayda yemin eden ilk beş kişiye zamanla bir taş ustası ve bir tüccar katıldı. Böylece yedi Mühürcü oldular.
 
 Mısır’dan bir astronom. Persya’dan bir ateş rahibi. Hindistan’dan bir matematikçi. Çin’den bir saray kâtibi. Anadolu’dan bir taş ustası. Arabistan’dan bir tüccar. Ve Ege’den, adı daha sonra hiçbir kayıtta geçmeyecek bir kadın hekim.
 
@@ -14,7 +14,7 @@ Bu insanlar birbirlerinin dilini tam bilmezdi. İnançları farklıydı. Hatta b
 
 Birkaç kez öldürdüklerini sandılar. Bir kez Nil kıyısında parçalandı. Bir kez Zagros Dağları’nda yakıldı. Bir kez Hindistan’da bir kuyuya atılıp üzerine taş yığıldı. Her seferinde başka biri ortaya çıktı. Bazen yıllar sonra. Bazen aylar sonra. Bazen de onu öldüren kişinin yüzüyle. Her ölüm, onu bir sonraki bedene taşıyordu; ve her yeni beden, bir öncekinden daha keskin oluyordu. Sanki onu öldürmek, ona insanı öğretiyordu.
 
-Sonunda Çinli kâtip Lu Shen şunu yazdı: “Bedenini öldürmek, gölgesine kılıç sallamaktır. Gölge kesilmez. Sadece ışığın yolu değiştirilir.” İlk gerçek fikir orada doğdu. Onu öldürmeyeceklerdi. Onu dünyadan ayıracaklardı. Ve ayırırken, ona en az dikkati vereceklerdi — çünkü Hindistan’daki o gömülü kuyunun başında öğrendikleri tek şey buydu: beslenmeyen karanlık küçülür.
+Hindistan'daki kuyuda öğrendiklerini Çinli kâtip Lu Shen sonradan şöyle özetleyecekti: “Bedenini öldürmek, gölgesine kılıç sallamaktır. Gölge kesilmez. Sadece ışığın yolu değiştirilir.” Kararları buydu: onu öldürmeyeceklerdi. Onu dünyadan ayıracaklardı. Ve ayırırken, ona en az dikkati vereceklerdi — çünkü Hindistan’daki o gömülü kuyunun başında öğrendikleri tek şey buydu: beslenmeyen karanlık küçülür.
 
 Mühürcüler’in asıl gücü, birbirlerini sevmemelerinden geliyordu. Mısırlı astronom, Pers rahibine tapınağının ateşi için “sadece duman” demişti. Hint matematikçi, Çinli kâtibin sayılarını “çocuk oyuncağı” diye alaya almıştı. Anadolu’lu taş ustası, Arabistanlı tüccara “kan parası ödeyen” demişti. Ama hepsi, aynı hastayı aynı gözbebeğinde görmüştü.
 
@@ -24,9 +24,9 @@ Her biri farklı bir kapıdan gelmişti bu gerçeğe. Mısırlı, bir firavunun 
 
 Eirene, toplantılarda en az konuşan kişiydi. Ama en çok dinleyen oydu. Parmakları cebindeki taşa değiyordu — o köyde, kuru nehir yatağından aldığı ilk taş. Bir keresinde, Mısırlı astronom “onu parçalarsak biter” dediğinde, Eirene sadece başını iki yana sallamıştı. Taşın üzerine tek kelime kazımıştı: **Bedel.**
 
-O kelime, yıllar sonra Kerem’in eline geçecekti. Ve Kerem, o kelimenin ne kadar ağır olduğunu anlayacaktı. Mühürcüler, En-Nakar’ı yok etmeye çalışırken kendi karanlıklarını da gördüler. Bir Mısırlı rahip, En-Nakar’ın parçalandığı gece kendi oğlunu kıskandığını fark etti. Bir Pers muhafızı, yangından sonra tapınağın hazinesini düşündüğünü itiraf etti. Hepsi, o şeyin onları “daha iyi” yapmadığını, sadece daha dürüst yaptığını anladı. Ve dürüst olmak, en tehlikeli şeydi. Çünkü dürüst bir insan, kendi karanlığını inkâr edemezdi.
+O kelimenin bir kopyası, iki bin yılı aşkın bir süre sonra Kerem’in eline geçecekti. Ve Kerem, o kelimenin ne kadar ağır olduğunu anlayacaktı. Mühürcüler, En-Nakar’ı yok etmeye çalışırken kendi karanlıklarını da gördüler. Bir Mısırlı rahip, En-Nakar’ın parçalandığı gece kendi oğlunu kıskandığını fark etti. Bir Pers muhafızı, yangından sonra tapınağın hazinesini düşündüğünü itiraf etti. Hepsi, o şeyin onları “daha iyi” yapmadığını, sadece daha dürüst yaptığını anladı. Ve dürüst olmak, en tehlikeli şeydi. Çünkü dürüst bir insan, kendi karanlığını inkâr edemezdi.
 
-O gece dağıldıktan sonra Eirene çadırın dışında oturdu. Taş cebindeydi. Uzakta bir köpek uludu. Bir an, içinden bir ses adını fısıldadı. Cevap vermedi. Sadece taşı sıktı. Soğuktu. Lu Shen uzaktan geçti, elinde kâğıt. Durmadı. Selam vermedi. Selam da sesti, o gece. Sabah kervan yollara düşecekti. Eirene cevapsız bir geceyi geride bırakmıştı. Bu da bir mühürdü: küçük, isimsiz, ve kendi. Yıllar sonra, başka bir kadın, başka bir koridorda, aynı seçimi yapacaktı.
+Yıllar sonra, onu yakalamak için yeniden toplandıkları gece, Eirene çadırın dışında oturdu. Taş cebindeydi. Uzakta bir köpek uludu. Bir an, içinden bir ses adını fısıldadı. Cevap vermedi. Sadece taşı sıktı. Soğuktu. Lu Shen uzaktan geçti, elinde kâğıt. Durmadı. Selam vermedi. Selam da sesti, o gece. Sabah kervan yollara düşecekti. Eirene cevapsız bir geceyi geride bırakmıştı. Bu da bir mühürdü: küçük, isimsiz, ve kendi. Yıllar sonra, başka bir kadın, başka bir koridorda, aynı seçimi yapacaktı.
 
 Aynı gece, çadırın öbür ucunda, Anadolu'lu usta uyanık yattı. Elleri hâlâ taş tozundaydı. İçinden bir ses, kendi oğlunun sesiyle sordu: "Neden buradasın? Evine dön. Adını söyle, yol açılır." Usta kalktı, çadırın direğine dayandı. Ağzını araladı. Sonra Eirene'nin taşa bastırdığını hatırladı: bedel. İsim değil. Usta sustu. Sabaha kadar direğe yaslandı. Konuşmadı. Sabah kervan hareket ederken, Eirene ona baktı. Usta başını salladı. Anlaşılan bir şey yoktu. Sadece iki insan, aynı gece, aynı kapıyı kapatmıştı. Biri hekim. Biri taş ustası. İkisi de isimsiz bir seçim.
 
