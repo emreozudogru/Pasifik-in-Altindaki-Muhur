@@ -80,9 +80,9 @@ Tüccar kızdı. "Yedi kişi bir sandığı dünyanın öbür ucuna taşıyamaz.
 
 Pers rahibi araya girdi. Bu kez bir inançtan söz etmiyordu. "Giden bilsin. Dönmek isteyen dönsün."
 
-Astronom ağzını açtı, kapadı. Kardeşini düşünüyordu. Bu yolun gereğini bir gün ona anlatması gerekecekti. Kendi oğlu zaten yeterince küçüktü; bir de kardeşini kaybetmek istemiyordu.
+Astronom ağzını açtı, kapadı. Kardeşini düşünüyordu. Bu yolun gereğini bir gün ona anlatması gerekecekti. Evde bırakacağı oğlu küçüktü; kardeşinin de kendisiyle yola çıkmasını istemiyordu.
 
-Lu Shen yazı şeridini masaya serdi. Gidilecek yolları, bütün ayrıntılarıyla bir yazı tomarına geçirmeyi önerdi. Yolculukta ona bir şey olursa öteki beşi, altısı, kaç kişi kalırsa, devam edebilmeliydi. Eirene papirüsü üç boş parçaya ayırdı. Birinde çıkış, birinde yol, birinde varış yazılabileceğini gösterdi. Bütün yolun tek bir elde durması gerekmiyordu. Lu Shen bir an parçalarını birleştirmek istedi. Sonra, ayrı ayrı katladı.
+Lu Shen yazı şeridini masaya serdi. Gidilecek yolları, bütün ayrıntılarıyla bir yazı tomarına geçirmeyi önerdi. Yolculukta ona bir şey olursa kalanlar devam edebilmeliydi. Eirene papirüsü üç boş parçaya ayırdı. Birinde çıkış, birinde yol, birinde varış yazılabileceğini gösterdi. Bütün yolun tek bir elde durması gerekmiyordu. Lu Shen bir an parçalarını birleştirmek istedi. Sonra, ayrı ayrı katladı.
 
 Yıllar sürecek bir yol vardı önlerinde. Evlerinden, dillerinden, belki birbirlerinden vazgeçeceklerdi. Hiçbiri masadan bir zafer umuduyla kalkmadı. Yalnızca ödeyecekleri şeylerin hesabını değiştirmişlerdi: kendilerinin ödeyecekleri, bir de başkalarına ödetmeyecekleri.
 
@@ -100,7 +100,7 @@ Ulak, "Neden?" dedi.
 
 Astronom elini salladı. "Biraz uzun bir iş."
 
-Eirene onun bu sözünü duydu. Masada, gidenin neye gittiğini bilmesine karar vermişlerdi. Astronomun kardeşi onlarla gitmeyecekti, kendini böyle ikna etmiş olmalıydı. Sormaya vakit kalmadı. Kervan sonunda toz kaldırdı. Güneş henüz doğmamıştı.
+Eirene onun bu sözünü duydu. Masada, gidenin ne için gittiğini bilmesi gerektiğine karar vermişlerdi. Astronomun kardeşi onlarla gitmeyecekti, kendini böyle ikna etmiş olmalıydı. Sormaya vakit kalmadı. Kervan sonunda toz kaldırdı. Güneş henüz doğmamıştı.
 
 Pers rahibi, kervanın ortasında, ateş çubuğunu yere bıraktı. "Burada ateş yok," dedi kimseye. Lu Shen duydu, yazmadı. Hintli matematikçi denklem taşını cebine koydu, sonra çıkardı, yere bıraktı. Taş yol kenarında kaldı. Bir çoban buldu, anlamadı, duvar ördü. Denklem kayboldu. Fikir kaldı: besleme. Kervan ilerledi. Eirene en önde değildi. En arkada da. Ortada, taş cebinde, isimsiz.
 

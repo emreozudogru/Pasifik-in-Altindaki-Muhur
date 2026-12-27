@@ -12,7 +12,7 @@ Pusula işe yaramıyordu. İğne dönüyor, bir yön seçip sonra vazgeçiyordu 
 
 Mühürcüler burayı seçmek istediler. Ama ada, dünyanın ucunda olsa da boş bir ülke değildi. Tüccar, balıkçıların önüne toprakta çizdiği bir ada resmi koydu. Sandığın yerini bir taşla işaretledi. Taşın üstünü avucuyla örttü. Sonra evleri işaret edip, onlardan uzak bir yer istediğini anlattı. Yerlilerin bazıları yabancılara güvenmedi. Bir balıkçı sandığı görünce çocuklarını da alıp başka bir koya gitti. Kimse onun gitmesine engel olmadı.
 
-Kulübedeki genç adam kaldı. Bir süredir karanlıkta deniz tarafından insan sesi duyduklarını anlattı. Eirene onun bütün sözlerini anlamadı; ama genç kendi göğsünü, sonra karısını, annesini ve evini gösteriyordu. Onlara zarar gelmesinden korkuyordu. Usta, işaretle, kıyıdan uzak kayalarda çalışacaklarını anlattı. Genç adam yolu gösterdi. Bir karşılık beklemiyordu. Fakat tüccar iş için alınacak insanların ve yiyeceğin karşılığını vereceklerini anlatana kadar işçi istemediler.
+Kulübedeki genç adam kaldı. Bir süredir karanlıkta deniz tarafından insan sesi duyduklarını anlattı. Eirene onun bütün sözlerini anlamadı; ama genç kendi göğsünü, sonra karısını, annesini ve evini gösteriyordu. Onlara zarar gelmesinden korkuyordu. Usta, işaretle, kıyıdan uzak kayalarda çalışacaklarını anlattı. Genç adam yolu gösterdi. Bir karşılık beklemiyordu. Tüccar, çalışmaya gelecek insanların emeğini ve alınacak yiyeceği ödeyeceğini anlatmadan köyden yardım istemedi.
 
 Adanın ortasında eski bir lav tüneli vardı. Tünel yerin altına doğru kıvrılıyor, sonra geniş bir doğal odaya açılıyordu. O odanın duvarları cam gibi parlak siyah obsidyendi. Çinli kâtip burayı görünce diz çöktü. “Toprak burada eski bir yarayı kapatmış,” dedi. Kimse ne demek istediğini sormadı.
 
@@ -29,6 +29,14 @@ Yedi ay, bir cümleye sığar. Ama yaşayan için yedi ay, yedi yüz gündü.
 İşe taşla başladılar. Kıyıda, denizin bin yılda yonttuğu kara bloklar vardı; Anadolulu usta hangisinin yük taşıyacağını, hangisinin çatlayacağını eliyle dokunarak ayırdı. Taşları halatla, kütükle, insan sırtıyla tünelin ağzına taşıdılar. Yol dikti, zemin keskindi; her taş, birkaç avuç kan istedi. Usta blokları kesti, yonttu, birbirine geçirdi — harç kullanmadan, taşı taşa kilitleyerek. “Harç çürür,” diyordu. “Ağırlık çürümez.” Geceleri elleri o kadar şişerdi ki parmaklarını açamazdı; sabah, parmaklarını teker teker zorlayarak açar, sonra yeniden çekice sarılırdı.
 
 Gümüş levhalar denizin öte yanından gelmişti — yolculuğun en ağır, en gizli yüklerinden biriydi. Onları duvara gömmek, taş döşemekten zordu. Usta obsidyenin yüzeyini oyuyor, Pers ateş rahibi her levhayı dumana tutup arındırıyor, sonra levha yuvasına yerleştiriliyordu. Gümüş, meşale ışığında bir an parlıyor, sonra siyah taşın içinde kayboluyordu — bir göz gibi, kapanmadan önceki son bakış. Rahip her levhanın önünde durup tek bir söz söylemedi; sadece baktı. “Gümüş yalanı göstermez,” demişti bir kez. “Gümüş, bakanı gösterir.”
+
+Bir akşam yerli işçilerden biri tünelin dışında soğuktan titriyordu. Pers rahibi küçük bir ateş yakıp adamı yanına oturttu. Lu Shen bunu görünce şaşırdı. Rahibin yıllardır ateşten uzak durduğunu sanıyordu.
+
+“Ateşi bıraktığını düşünmüştüm,” dedi.
+
+Rahip, üşüyen adama bir örtü uzattı. “İnsanları ateşin önünde yargılamayı bıraktım.”
+
+Bir süre ikisi de konuşmadı. Adamın elleri ısındı. Rahip, kendi ellerine baktı. Bir zamanlar kutsal saydığı ateşe insanların kötülüğünü yüklemişti. O gün yeniden, bir ateşin yalnızca bir insanı ısıtabileceğini gördü.
 
 Kurşun halkaları zemine çakmak en sessiz, en ağır işti. Arabistanlı tüccar, ömrü boyunca yük taşımış adam, kurşunun ne demek olduğunu herkesten iyi biliyordu. Halkaları o döktü, o soğuttu, o yerleştirdi. Kurşun zincir olmazdı — bunu biliyordu — ama bastırırdı. Her halkayı zemine çakarken, sanki bir yükü yere indiriyormuş gibi derin bir nefes verirdi. “Ben deve çöktürdüm,” dedi bir gece. “Çöken devenin yükü hafiflemez. Sadece yere yakınlaşır. Biz de bunu yapıyoruz. Onu öldürmüyoruz. Yere yakınlaştırıyoruz.”
 

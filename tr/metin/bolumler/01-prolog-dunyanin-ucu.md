@@ -112,7 +112,7 @@ Bunu tek bir kişi gördü.
 
 Eirene, meydanın kıyısında, hareketsiz durdu. Ağlamadı. Bağırmadı. Bir insanın daha öldürülmesi için kalabalığa isim vermedi. Çünkü o an öfkenin, kahramanlığın, hatta adalet duygusunun onun yemeğine dönüşebileceğini anladı. Ona karşı atılan o adımların hepsi, ona doğru atılıyordu.
 
-Eirene hasta çocuğun kaldığı eve döndüğünde annesini bulamadı. Çocuk sedirin altında, dizlerini göğsüne çekmiş oturuyordu. Eirene onu kaldırdı. Kız annesini sordu. Eirene bilmediğini söyledi. Suyu getiren askeri sordu. Onu da çağırmadı. Köyün dışındaki kuyunun yanına vardıklarında çocuk sığınanlar arasındaki bir kadını görünce ona koştu. "Anneanne!" Yaşlı kadın kızın titremesini görünce onu kucağına aldı. Eirene o titremeyi kesmek istemedi; çocuk doğru şeyden korkuyordu. Sonra kuyunun başından ayrıldı. Meydanda bir düşmanı bekleyenler vardı, burada ise bir çocuğu.
+Eirene hasta çocuğun kaldığı eve döndüğünde annesini bulamadı. Çocuk sedirin altında, dizlerini göğsüne çekmiş oturuyordu. Eirene onu kaldırdı. Kız annesini sordu. Eirene bilmediğini söyledi. Kız, kendisine su getiren askeri de sordu. Eirene onu çağırmadı. Köyün dışındaki kuyunun yanına vardıklarında çocuk sığınanlar arasındaki bir kadını görünce ona koştu. "Anneanne!" Yaşlı kadın kızın titremesini görünce onu kucağına aldı. Eirene o titremeyi bir hastalık sanmadı; çocuk doğru şeyden korkuyordu. Sonra kuyunun başından ayrıldı. Meydanda bir düşmanı bekleyenler vardı, burada ise bir çocuğu.
 
 O şey öldürülemezdi. Öldürmek, onun en sevdiği şeydi.
 

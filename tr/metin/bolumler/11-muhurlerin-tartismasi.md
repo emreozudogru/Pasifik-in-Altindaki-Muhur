@@ -46,7 +46,7 @@ Herkes onu bekliyordu. Çünkü sessizlik bir kişi için bile zordu; bir toplul
 
 "Belki," dedi rahip. "Ama bütünü söylemeden."
 
-Usta, tüneldeki işçiyi hatırladı. "Bir taş üstüne geliyorsa, birinin bağırması gerekir."
+Usta, tüneldeki işçiyi hatırladı. "Birinin üzerine taş düşmek üzereyse, bir başkasının bağırması gerekir."
 
 Lu Shen kalemini bıraktı. "Sandık konuşulmasın."
 
@@ -84,7 +84,7 @@ Anadolulu usta, kanayan ellerini açtı. “Taş ve kurşun da bedel ister,” d
 
 Eirene ona baktı. "O bedeli, ölenler ödedi. Bizim hesabımıza yazamayız."
 
-Tüccar eliyle ateşe doğru koyduğu bir taşın yerini değiştirdi. Ölen işçilerden birine borçlu olduğu karşılığı, adamın ailesine vermişti. Ne kadar verirse versin adam dönmeyecekti. Kendi harcadığı gümüşü o adamın yaşamıyla aynı şey sanmak istemedi. "Doğru," dedi, ötekilere değil, kendi hesabına.
+Tüccar başını öne eğdi. Ölen işçilerden birine borçlu olduğu karşılığı, adamın ailesine vermişti. Ne kadar verirse versin adam dönmeyecekti. Kendi harcadığı gümüşü o adamın yaşamıyla aynı şey sanmak istemedi. "Doğru," dedi, ötekilere değil, kendi hesabına.
 
 Kimse hemen itiraz etmedi.
 

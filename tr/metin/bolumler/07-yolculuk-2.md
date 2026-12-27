@@ -14,7 +14,7 @@ Fırtınalar başladığında, sandığın içinden bir ses gelirdi. Kahkaha de�
 
 "Batmamızı istemiyor," dedi Eirene. Sesi alçaktı ama kürekçi duydu. "Bizi denize değil, birbirimize karşı kullanmak istiyor. Küreği bırakma."
 
-Kürekçi küreği bırakmadı. Ama yanındaki bıraktı. Arabistanlı tüccar karanlıkta yerini aldı. Fırtınadan korkuyordu; küreği tutarken bunu gizleyemedi. Bir dalga içeri girdiğinde, korkusu ona ayağını nereye basacağını bir an önce düşündürdü. Ötekinin korkusuna benzemiyordu bu. Öteki, ne yaparsa yapsın geminin batacağını sanmıştı.
+Kürekçi küreği bırakmadı. Ama yanındaki bıraktı. Arabistanlı tüccar karanlıkta yerini aldı. Fırtınadan korkuyordu; küreği tutarken bunu gizleyemedi. Bir dalga içeri girdiğinde, korkusu ayağını bastığı yeri yeniden yoklamasına yol açtı. Ötekinin korkusuna benzemiyordu bu. Öteki, ne yaparsa yapsın geminin batacağını sanmıştı.
 
 Bir süre sonra küreği bırakan adam yeniden yerine döndü. Tüccar ona yer açtı. Kimse ötekini korkak ilan etmedi. Gemi o gece batmadı; onu yüzdüren şey, korkusuz adamlar değildi.
 
@@ -72,9 +72,9 @@ Sonra durdu. Çünkü Eirene'nin ona öğrettiği şeyi hatırladı: *Sana en ç
 
 "Sandığı açmak istemiyorum," dedi. "Sadece eve gitmek istiyorum."
 
-Eirene onu bir sonraki nöbetten çıkardı. Tüccar, karaya vardıklarında ona bir başka gemide yer bulmaya çalışacaktı. O sırada denizin ortasında bir kararın hemen yerine getirilememesi, onu yanlış karar yapmıyordu. Muhafız ilk kez, sandığın içindeki sesin söylediği doğruyla kendisinden istediği şeyi ayırmıştı.
+Eirene onu bir sonraki nöbetten çıkardı. Tüccar, karaya vardıklarında ona bir başka gemide yer bulmaya çalışacaktı. Bir kararın denizin ortasında hemen yerine getirilememesi, yanlış olduğu anlamına gelmiyordu. Muhafız ilk kez, sandığın içindeki sesin söylediği doğruyla kendisinden istediği şeyi ayırmıştı.
 
-Ama herkes o kadar güçlü değildi. Aynı gece, başka bir muhafız uykusunda aynı sesi duydu, aynı vaadi aldı — ve durmadı. Sabah onu ölü buldular; duyduğu sese boyun eğerek kendi yaşamına son vermişti. Geç ödenen bedel, diye düşündü Eirene, cesedi denize verirken. Geç vurulan mühür tutmuyordu.
+Ama herkes o kadar güçlü değildi. Aynı gece, başka bir muhafız uykusunda aynı sesi duydu, aynı vaadi aldı — ve durmadı. Sabah onu ölü buldular; duyduğu sese boyun eğerek kendi yaşamına son vermişti. Eirene cesedi denize verirken adamı yalnız bırakmamakta geç kaldıklarını düşündü. Geç vurulan mühür tutmuyordu.
 
 O gece En-Nakar, Eirene'ye döndü. İki bin yıl boyunca soracağı soruyu ilk kez sordu:
 
@@ -92,7 +92,7 @@ Bu, soruya verdiği tek cevaptı: *Bedeli ben ödeyeceğim. Ama hemen değil. Ve
 
 O iz, yolculuğun geri kalanında kimse tarafından görülmedi. Ama taş, adaya ulaştı.
 
-Ertesi sabah, ölen muhafızın yerine genç biri nöbete geldi. Balmumu taze. Elleri titriyordu. Eirene omzuna dokunmadı; dünkü el, dünkü ölüye aitti. Sadece balmumu bastırdı, yavaş. Genç sordu işaretle: *Ben de mi?* Eirene başını salladı. Hayır. Soru, herkese aynı değildi. Genç anladı ya da anlamadı. O gece sandık fısıldadı: "Annen." Genç ağzını açmadı. Ağladı, sessiz. Sandık sustu. Geç ödenen bedel dün geceydi; bu gece, erken vurulan bir mühür gibiydi. Küçük. İsimsiz. Tutuyordu.
+Ertesi sabah, ölen muhafızın yerine genç biri nöbete geldi. Balmumu taze. Elleri titriyordu. Eirene omzuna dokunmadı; dünkü el, dünkü ölüye aitti. Sadece balmumu bastırdı, yavaş. Genç sordu işaretle: *Ben de mi?* Eirene başını salladı. Hayır. Soru, herkese aynı değildi. Genç anladı ya da anlamadı. O gece sandık fısıldadı: "Annen." Genç ağzını açmadı. Ağladı, sessiz. Sandık sustu. Dün gecenin yükü hâlâ üzerlerindeydi; bu gece bir mühür erken vurulmuştu sanki. Küçük. İsimsiz. Tutuyordu.
 
 Lu Shen o sabah papirüse baktı. Matematikçinin kelimesi: *isim.* Yanına bir çizgi çekti, kurumadan sildi. “Bugün kimse adını söylemedi,” diye not düşmek istedi. Yazmadı. Not, övünç olurdu. Övünç, besindi.
 

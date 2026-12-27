@@ -16,7 +16,7 @@ Pers rahibi, ihtiyarın ayaklarına baktı. Bilekleri şişmişti. "Bırakırsak
 
 "Öyleyse tedavi ederiz, sonra gider," dedi Eirene.
 
-Ama rahip onlardan bir şey istemiyor, yürümek istediğini söylüyordu. Kervandakiler kendisini dışarı atmakla onu seçmek arasında üçüncü bir yol göremediler. Yol boyunca yanında nöbetçi bulunmasına karar verdiler. İlk gece nöbetçi onu uzaktan izledi. Dudakları kıpırdıyor, ama ses çıkmıyordu. Dua ediyordu. O dua kervana zarar vermiyor gibiydi. Nöbetçi başka bir ses işitmekten korkup uzaklaştığında rahip sandığa iyice yaklaştı.
+Ama rahip onlardan bir şey istemiyor, yürümek istediğini söylüyordu. Kervandakiler onu zorla uzaklaştırmakla yanında taşımak arasında üçüncü bir yol göremediler. Yol boyunca yanında nöbetçi bulunmasına karar verdiler. İlk gece nöbetçi onu uzaktan izledi. Dudakları kıpırdıyor, ama ses çıkmıyordu. Dua ediyordu. O dua kervana zarar vermiyor gibiydi. Nöbetçi başka bir ses işitmekten korkup uzaklaştığında rahip sandığa iyice yaklaştı.
 
 ---
 

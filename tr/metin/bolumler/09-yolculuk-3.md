@@ -92,7 +92,7 @@ Gemi kıyıya yaklaştı.
 
 İskele yoktu. Kayalara demir attılar. Anadolulu usta ilk indi, eli kanayan, taş arıyordu. Yerli bir çocuk, uzaktan, panolu bir kulübeyi işaret etti. Konuşmadı. Usta anladı: burası da pencereleri kapatıyordu. Ardından kulübeden bir genç çıktı. Yabancılara yaklaşmadan önce küçük çocuğu geri çağırdı. Gövdesini çocukla ağır sandığın arasına koydu.
 
-Eirene bu hareketi anlayabiliyordu. Pınarın kenarında bir zamanlar bir çocuğu korumak için bırakılan kılıcı düşündü. Genci rahatlatmak için işaretle geminin yükünü gösterdi, sonra taşların durduğu yeri. Genç adam başını iki yana salladı. Sandığı önce kıyıda istemiyordu; evlerin arka tarafındaki boş kayalığı gösterdi. Tüccar, anlaşmaya vardıklarını sandı. Usta yabancıların o kayalığa kadar yolu bile bilmediğini hatırlatınca, genç adam öne düştü. Önce sandık değil, insanlar inecekti.
+Eirene bu hareketi anlayabiliyordu. Pınarın kenarında bir zamanlar bir çocuğu korumak için bırakılan kılıcı düşündü. Genci rahatlatmak için işaretle geminin yükünü gösterdi, sonra taşların durduğu yeri. Genç adam başını iki yana salladı. Sandığı evlerin bulunduğu kıyıya indirmelerini istemiyordu; uzaktaki boş kayalığı gösterdi. Tüccar, anlaşmaya vardıklarını sandı. Usta yabancıların o kayalığa kadar yolu bile bilmediğini hatırlatınca, genç adam öne düştü. Önce sandık değil, insanlar inecekti.
 
 Yükü evlerin arasından geçirmediler. Sis, kayaların arasından tuz getirirken sandığı gösterilen uzak kayalığa indirdiler.
 
