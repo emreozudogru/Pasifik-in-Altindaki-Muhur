@@ -68,24 +68,10 @@ Lu Shen cevap vermedi. Bir süre sandığa baktı, sonra gitti. Eirene kalktı, 
 
 O öğleden sonra, kervan mola verdiğinde, genç bir muhafız (balmumu hâlâ kulağında) Eirene'ye yaklaştı. İşaretle sordu: *Rahip mutlu muydu?* Eirene bir an baktı. Sonra başını salladı. Evet. Muhafız elini boğazına götürdü, sonra indirdi. *Ben de...* Eirene elini onun bileğine koydu. Sıkı. Hayır. Muhafız titredi. İçinden ses, rahibin sesiyle, fısıldıyordu: "Gel. Huzur." Muhafız ağzını açmadı. Balmumunu bastırdı. O gece nöbette uyumadı. Sandığa bakmadı. Sabah Eirene ona su uzattı. İçti. Teşekkür etmedi. Teşekkür sesti. Yola çıktıklarında muhafız en arkada yürüdü. Kimseye sormadı. Sormak, kapıyı aralamak olurdu. Rahibin huzuru, kervanda bir gölge gibi kaldı; kimse ona isim koymadı.
 
-O gölge, sonraki gece, başka bir nöbetçinin rüyasına girdi. Rüyada rahip gülümsüyordu, dilsiz, ve eliyle "gel" diyordu. Nöbetçi uyandı, sandığa doğru üç adım attı. Sonra durdu. Eirene'nin balmumunu hatırladı. Geri döndü. Rüyayı anlatmadı. Anlatmak, rüyayı büyütürdü.
+Ertesi gece başka bir nöbetçi rüyasında rahibi gördü. Dilsiz adam, sandığın yanında gülümsüyor, eliyle gel diyordu. Nöbetçi uyandı, sandığa doğru üç adım attı. Sonra Eirene'nin uzattığı balmumunu hatırladı, geri döndü. Rüyayı kimseye anlatmadı.
 
-Şafakta Eirene o nöbetçinin yanına oturdu. Su uzattı. İçti. "Rahip," demedi. İsim yok. Sadece baktı. Nöbetçi balmumunu sıkı tuttu. O gün kervan yürürken, Anadolu'lu usta sandığın iplerini iki kez kontrol etti. Elleri kan. Kimse sormadı. İyi. Rahibin gölgesi öğlene kadar inceldi. Akşama kalmadı. Ya da kaldı, isimsiz. Fark etmedi. Yola devam. Deniz tuz getirdi. Kimse dilini kesmedi. Kimse de "huzur" demedi. O kelime, o günden sonra, kervanda yasaktı.
+Şafakta Anadolu'lu usta sandığın iplerini yokladı. Elleri kan içindeydi. Lu Shen, yasaklar listesine "huzur" kelimesini eklemek için kâğıdını açtı. Kalemi uzun süre elinde kaldı. Sonunda yazmadı; o kelimenin de bir isme dönüşmesinden korktu.
 
-Lu Shen "huzur"u kâğıda yazmayı düşündü, yasaklar listesine. Yazmadı. Liste de isim gibi işlerdi. Boş kâğıt, o öğle, yeterdi.
+Kervan yola çıktığında genç muhafız arkadan yetişti. Bu kez Eirene’nin yanında yürüdü. Bir kürekçi rahibin sözünü tekrarlamaya yeltendi, yuttu. Denizin tuzu rüzgârda hissediliyordu.
 
-Akşam, kervan suskun yürürken, bir kürekçi "huzur" demeye yeltendi, yuttu. Eirene duydu, dönmedi. Dönmek, kelimeyi büyütürdü. Nöbetçi balmumunu kontrol etti. Taze. Rahibin kayalığa gidişi, hâlâ omuzlarda bir gölge gibiydi; isimsiz. Lu Shen o gece uyumadı. Kâğıda bakmadı. Bakmak, liste yazmak isterdi. Liste yok. Sabah deniz daha yakındı. Tuz. Kimse dilini kesmedi. Kimse de mutlu olmadığını söylemedi. Söylemek, rahibin kapısına benziyordu. Sustular. Yeterli.
-
-Usta ipleri üçüncü kez yokladı. Gerek yoktu. Eller, gerek duymadan biliyordu.
-
-O gece kervan sessiz uyudu. Rahibin kayalığa gidişi, omuzlarda incelmiş bir gölgeydi; isimsiz. Nöbetçi balmumunu bastırdı, sandığa bakmadı. Bakmak, "gel" rüyasını çağırmak olurdu. Eirene su tulumunu doldurdu, konuşmadı. Lu Shen "huzur"u kâğıda yazmadı yine. Liste yok. Sabah denize daha yakındılar. Tuz, dilde. Bir kürekçi mırıldandı, yuttu. Yutmak, mühürdü. Kimse dilini kesmedi. Kimse de mutlu olmadığını ilan etmedi. İlan, kapı. Sustular. Yola devam. Rahibin sorusu, iki bin yıl sonra bir çay evinde yeniden sorulacaktı; o sabah henüz sorulmuyordu. Sadece taş, cebinde, soğuk.
-
-Yola devam. İpler yerinde. İsim yok. Yeterli.
-
-
-
-
-
-
-
-
+Eirene elini cebine soktu. Taşı hâlâ soğuktu.

@@ -9,18 +9,31 @@ Kullanım:
 
 from ebooklib import epub
 from pathlib import Path
+from html import escape
 import re
 
-def clean_text(text):
-    lines = []
-    for line in text.splitlines():
+SCRIPT_DIR = Path(__file__).resolve().parent
+
+def inline_markup(text):
+    """Render the simple emphasis used by the manuscript, escaping HTML."""
+    text = escape(text.replace("🌑", "").strip())
+    text = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", text)
+    return re.sub(r"\*([^*]+)\*", r"<em>\1</em>", text)
+
+def render_chapter(raw):
+    """Preserve section headings, separators, paragraphs and emphasis."""
+    blocks = []
+    for line in raw.splitlines():
         line = line.strip()
-        if line.startswith("#") or line.startswith("---") or not line:
+        if not line or line.startswith("# "):
             continue
-        line = re.sub(r'[🌑]', '', line)
-        line = ' '.join(line.split())
-        lines.append(line)
-    return '\n'.join(lines)
+        if line == "---":
+            blocks.append("<hr />")
+        elif line.startswith("## "):
+            blocks.append(f"<h2>{inline_markup(line[3:])}</h2>")
+        else:
+            blocks.append(f"<p>{inline_markup(line)}</p>")
+    return "\n".join(blocks)
 
 LICENSE_URL = 'https://creativecommons.org/licenses/by/4.0/'
 
@@ -64,7 +77,7 @@ def create_epub():
     book.add_item(license_page)
 
     chapters = []
-    bolumler_dir = Path('../metin/bolumler')
+    bolumler_dir = SCRIPT_DIR.parent / 'metin' / 'bolumler'
 
     # Tüm NN-*.md bölümlerini sırayla, dinamik olarak oku (bölüm sayısı sabit değil).
     md_files = sorted(bolumler_dir.glob('[0-9][0-9]-*.md'))
@@ -75,14 +88,14 @@ def create_epub():
         raw = md_path.read_text(encoding='utf-8')
         # Başlığı dosyanın ilk satırından çek ("# 14 — Başlık" -> "14 — Başlık")
         first_line = raw.splitlines()[0].lstrip('#').strip() if raw.strip() else f'Bölüm {num}'
-        clean = clean_text(raw)
+        body = render_chapter(raw)
 
         chapter = epub.EpubHtml(
             title=first_line,
             file_name=f'bolum_{num:02d}.xhtml',
             lang='tr'
         )
-        chapter.content = f'<h1>{first_line}</h1><p>{clean.replace(chr(10), "</p><p>")}</p>'
+        chapter.content = f'<h1>{escape(first_line)}</h1>{body}'
 
         book.add_item(chapter)
         chapters.append(chapter)
@@ -92,7 +105,7 @@ def create_epub():
     book.add_item(epub.EpubNav())
     book.spine = ['nav', license_page] + chapters
 
-    output_path = Path('pasifik_muhur.epub')
+    output_path = SCRIPT_DIR / 'pasifik_muhur.epub'
     epub.write_epub(output_path, book, {})
     print(f'EPUB oluşturuldu: {output_path}')
 

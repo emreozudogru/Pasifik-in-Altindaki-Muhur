@@ -62,7 +62,7 @@ Doğru sonuca vardı.
 
 Kimse itiraz etmedi. Çünkü bu doğruydu. Yabancı gerçekten de her felaketin ortasındaydı. Kılıç taşıyıcısı haklıydı. Ve işte bu yüzden tehlikeliydi — çünkü adam, doğru olduğundan emindi.
 
-Eirene kalabalığın arkasından bir adım öne çıktı. Tek kelime etti: "Durma."
+Eirene kalabalığın arkasından bir adım öne çıktı. Tek kelime etti: "Dur."
 
 Ama meydan onu duymadı. Doğru bir öfkenin sesi, yaşlı bir kadının fısıltısından her zaman daha yüksektir.
 

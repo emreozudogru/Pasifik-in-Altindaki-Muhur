@@ -44,9 +44,10 @@ EPUB oluşturmak için:
 cd tr/ebook
 pip install ebooklib
 python generate_ebook.py
+python verify_edition.py
 ```
 
-Çıktı: `pasifik_muhur.epub`
+Çıktı: [pasifik_muhur.epub](tr/ebook/pasifik_muhur.epub). Kaynak metin değiştiğinde EPUB yeniden üretilmeli, seslendirme TXT’leri güncellenmeli ve `verify_edition.py` çalıştırılmalıdır. Bu kontrol ses dosyalarını üretmez veya doğrulamaz.
 
 ---
 

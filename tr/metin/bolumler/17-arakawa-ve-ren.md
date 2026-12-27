@@ -10,7 +10,7 @@ Bir gün Kagoshima’daki yaşlı bir aileden kendisine eski bir sandık gönder
 
 İçindekileri tek tek masaya dizdi, sanki bir ameliyat hazırlığıydı. Kırık pusulanın iğnesi kuzeyi tutmuyor, hafifçe güneybatıya kayıyordu; Arakawa bunu mekanik bir arıza sandı ve bir kenara koydu. Paslı bıçağın ağzı körelmişti, ama sapındaki oyma hâlâ okunuyordu — bir balıkçı eşyası değildi bu, fazla incelikliydi. Parmak izine eğildiğinde tüyleri ürperdi: beş parmak, ince, bir kadın eli kadar küçük. Kan değildi. İsim değildi. Sadece bir bası. Sanki birisi binlerce yıl önce taşa dokunup geri çekilmiş ve "burada", dememiş, "ben buradaydım", dememiş, yalnızca bir soru bırakmıştı. Arakawa o gece izi büyüteçle saatlerce inceledi. Sonra büyüteci bıraktı, çünkü baktıkça izin ona baktığı hissine kapıldı.
 
-Sandığı gönderen aile, neden Arakawa'yı seçtiğini açıklamadı. Mektupta sadece şu vardı: "Bunu saklayacak birine ihtiyacımız var. Biz artık yorulduk." İmza yerine bir soyadı vardı — Kagoshima'nın eski balıkçı ailelerinden biri. Arakawa o soyadını yıllar sonra, çok beklenmedik bir yerde yeniden görecekti: en sessiz, en güvendiği öğrencisinin dosyasında. O an bir öğrenci kabul formuydu sadece; sıradan bir hane, sıradan bir memleket bilgisi. Arakawa gözünü o satırda hafifçe takacak, tanıdık bir şey hissedecek, ama yorgunluğuna verip geçecekti. Bağlantı orada, iki kâğıdın arasında, sessizce bekleyecekti. Ama o gün gelmeden çok önce ölecekti. Ve bağlantıyı kuramadan gidecekti.
+Sandığı gönderen aile, neden Arakawa'yı seçtiğini açıklamadı. Mektupta sadece şu vardı: "Bunu saklayacak birine ihtiyacımız var. Biz artık yorulduk." İmza yerine bir soyadı vardı — Kagoshima'nın eski balıkçı ailelerinden biri. Arakawa o soyadını yıllar sonra, çok beklenmedik bir yerde yeniden görecekti: en sessiz, en güvendiği öğrencisinin dosyasında. O an bir öğrenci kabul formuydu sadece; sıradan bir hane, sıradan bir memleket bilgisi. Arakawa gözünü o satırda hafifçe takacak, tanıdık bir şey hissedecek, ama yorgunluğuna verip geçecekti. Bağlantı orada, iki kâğıdın arasında, sessizce bekleyecekti. Arakawa, iki kaydı birleştiremeden ölecekti.
 
 Arakawa ilk başta bunları yerel folklor sandı. Ama taş kopyalardaki işaretler onu rahatsız etti. Çünkü aynı yüzeyde hem eski Çin karakterleri, hem Sanskrit benzeri işaretler, hem de Mısır hiyerogliflerine benzeyen şekiller vardı. Bu imkânsızdı. Üç ayrı uygarlık, birbirinden binlerce kilometre ve yüzyıl uzakta, aynı taşı paylaşmış olamazdı. Ya sahteydi. Ya da tarih yanlıştı. Arakawa üçüncü bir ihtimali aklının kenarına itti, çünkü o ihtimal akademik değildi: ya bunları yazan el, tarihin kendisinden eskiyse.
 
@@ -34,20 +34,14 @@ Ertesi akşam Ren, ofiste, Arakawa'nın masasına bir soru notu bırakmıştı: 
 
 O hafta Arakawa bir gece sandığı açtı, kapattı. Parmak izine bakmadı uzun. Bakmak, sormak olurdu. Sormak, cevap isterdi. Cevap, o dairede, henüz erken geldi. Perde kapalı kaldı. Komşu bir daha sormadı. İyi. Arakawa deftere yazdı: *Ren sormasın. Ben de cevap vermeyeyim.* Üstünü çizmedi bu kez. Çizmek, silmek, bazen iz bırakırdı. Sabah ofiste Ren'e baktı, selam vermedi. Selam da sesti, o sabah. Ren anladı, ya da anlamadı. Sormadı.
 
-Aynı gün Arakawa e-posta taslağı açtı: "Ren, sandığı..." Sildi. Konu satırı boş kaldı. Boş, bazen, en temiz uyarıydı.
+2006'da, reddedilen başvurulardan sonra Arakawa, özel bir tekneyle adaya gizlice gitmeye karar verdi. Tekneye hangi gün bineceğini Ren’e söylememişti. Ona neyi söyleyip neyi saklayacağına artık karar veremiyordu. Bir e-posta taslağı açtı: "Ren, sandığı..." Sildi. Sandığı anlatmak, onu koştururdu.
 
-Ölümünden bir gece önce Arakawa perdeyi aralamadı. Telefon çaldı. Bilinmeyen. Açmadı. Deftere baktı: *Cevap verme.* Üstü çizili değildi artık. Ren'e yazmadı. Yazmak, onu koştururdu. Koşmak, kapıydı. Sandığı dolaba koydu, kilitledi. Anahtar, cebinde. Sabah ölü bulundu. Anahtar hâlâ cebindeydi. Sandık yoktu. Kimse sormadı fazla. Ren sordu, içinden. Cevap gelmedi. İyi. Cevap, o dairede, çoktan gitmişti.
+Yola çıkmasına iki gün kala, o gece, yine bilinmeyen numaradan telefon çaldı. Açmadı. Saat gecenin üçünü geçiyordu. Ren’e sonunda bir e-posta gönderdi. Tek cümle yazmıştı: “O şey ölmedi; sadece modern olmayı öğrendi.” Sandığı dolaba koydu, kilitledi.
 
-Ren son e-postayı üç kez okudu, dördüncüde kapattı. Yanıt yazmadı. Yazmak, hocayı geri çağırmak gibiydi. Çağırmak, kapıydı.
+Sabah evinde ölü bulundu. Resmî kayıtlara göre kalp kriziydi. Kalbinde bir sorun olduğuna dair hiçbir geçmiş kayıt yoktu, ama yaş, yorgunluk ve yalnızlık her şeyi açıklayabilirdi. Hesabındaki taslaklar, e-posta gönderildikten birkaç saat sonra boşaltılmıştı. Dolabın anahtarı hâlâ cebindeydi. Sandık yoktu.
 
-Cenaze sade oldu. Kimse "ada" demedi. Ren sandığı sormadı yüksek sesle. Sormak, koştururdu. Ofiste masa boş. Çekmece kilitli, anahtar yok. Ren not defterini almadı. Almak, miras ilan etmek olurdu. Miras, isim. Bir hafta e-postaya bakmadı. Baktığında tek cümle duruyordu: modern olmayı öğrendi. Ren sildi bildirimi, metni değil. Silmek, unutmak değildi; beslememekti. Perde, kendi dairesinde, kapalı. Komşu sormadı. İyi. Telefon çaldı. Bilinmeyen. Açmadı. *Cevap verme.* Hocanın çizgisi, artık kendi elindeydi. Kahraman olmadı. Sadece, kapıyı bir gün daha aralamadı.
+Ren son e-postayı üç kez okudu, dördüncüde kapattı. Yanıt yazmadı. Yazmak, hocayı geri çağırmak gibiydi.
 
-Ofiste ışık kapalı. Ren kilitledi. Anahtar cebinde. Sandık yok. Soru yok.
+Cenaze sade oldu. Kimse "ada" demedi. Ren sandığı sormadı yüksek sesle. Bölümde hocasının masası boştu; çekmecesi kilitliydi. Bir hafta e-postaya yeniden bakmadı. Sonra metnin bir çıktısını aldı, bildirimi sildi. Silmek, unutmak değildi.
 
-
-
-
-
-
-
-2006’da özel bir tekneyle adaya gizlice gitmeyi planladı. Gitmeden iki gün önce evinde ölü bulundu. Resmî kayıtlara göre kalp krizi. Kalbinde bir sorun olduğuna dair hiçbir geçmiş kayıt yoktu, ama yaş, yorgunluk ve yalnızlık her şeyi açıklayabilirdi; kimse fazla sormadı. Ama öğrencisi Sato Ren, hocasının ölümünden önce ona gönderdiği son e-postayı sakladı. Saat gecenin üçünü geçiyordu; gönderildikten birkaç saat sonra hesabın taslakları boşaltılmış, sandık ise dairesinde bulunamamıştı. E-postada tek cümle vardı: “O şey ölmedi; sadece modern olmayı öğrendi.”
+O akşam telefon çaldı. Bilinmeyen numara. Ren kendi dairesinde perdenin önünde duruyordu. Açmadı. *Cevap verme.* Hocanın çizgisi artık kendi elindeydi.

@@ -1,11 +1,11 @@
 # Sesli Kitap Durumu
 
-**Son guncelleme:** 2026-07-08 (loop t1: bolum 25–27 metinler senkron; MP3 host'ta yeniden uretilmeli)
+**Son guncelleme:** 2026-12-26 (edebi düzeltme: 01, 08, 17, 25, 26, 27 kaynak ve TXT eşitlendi; MP3 üretilmedi)
 
 ## Roman yapisi degisti: 22 -> 27 bolum
 
 Roman, novella uzunlugundan (~13k kelime) tam roman uzunluguna (~26.5k kelime)
-genisletildi. Bolum sayisi 22'den 27'ye cikti, bolumler yeniden numaralandirildi.
+genisletildi. Bu sayı tarihsel genişletme sürümüne aittir; güncel metin sayımı için `tr/ebook/verify_edition.py` kullanılabilir. Bolum sayisi 22'den 27'ye cikti, bolumler yeniden numaralandirildi.
 `metinler/bolum_01.txt` ... `metinler/bolum_27.txt` guncel metinle yeniden uretildi.
 
 ## MP3 durumu
