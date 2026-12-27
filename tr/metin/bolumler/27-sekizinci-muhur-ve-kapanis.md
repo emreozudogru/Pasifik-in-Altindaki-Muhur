@@ -30,7 +30,13 @@ Ren o gün Voss’u düşünmedi. En-Nakar’ı düşünmedi. Masasının üzeri
 
 Bedel, o sonbaharda Ren'i buldu.
 
-Annesi öldü. Kalbi bu kez dayanmadı. Ren cenazeye gitmedi. Sevdiği her yüz ona açılabilecek bir kapı gibi geliyordu; annesini korumak için kurduğu uzaklığı ölüm bile çözemedi. Annesi, kızının neden gelmediğini hiç anlamadan, yalnız öldü. Ren bunu bir otel odasında, kısa bir telefon mesajından öğrendi. Eirene'nin kederle fısıltıyı birbirinden ayırdığını biliyordu. O gece kendisi aradaki çizgiyi bulamadı. Ağlamadı.
+Annesi öldü. Kalbi bu kez dayanmadı. Ren bunu bir otel odasında, komşusunun kısa telefon mesajından öğrendi. Mesajın sonunda bir cümle daha vardı: nota kitabını saklayacaklarını, sonbahar dinletisinden kalma kaydı isterse ona gönderebileceklerini yazmışlardı. Annesi o dinletiye gitmişti. Ren'i göremeden, evinde tek başına öldü; ama bekleyerek yaşamamıştı.
+
+Ren annesinin aylar önce gönderdiği açılmamış ses kaydını buldu. Küçük bir simge vardı ekranda, altında süresi. Bu, bir koridorun ucundan gelmiyordu. Annesinin kendi telefonundan, kendi isteğiyle göndermiş olduğu bir şeydi. Onu dinlemekle bir yabancıya cevap vermek arasındaki farkı bilmesi gerekirdi.
+
+Parmağı oynat tuşuna değmeden durdu. Sonra geri çekildi. Eirene'nin kederle fısıltıyı birbirinden ayırdığını biliyordu. O gece kendisi aradaki çizgiyi bulamadı.
+
+Ren cenazeye gitmedi. Sevdiği her yüz ona açılabilecek bir kapı gibi geliyordu; annesini korumak için kurduğu uzaklığı ölüm bile çözemedi. Annesi kızının neden gelmediğini anlayamamıştı. Ren ağlamadı.
 
 Oda loştu. Pencere perdesi otelin deniz manzarasını kesiyordu. Ren perdeyi aralamadı. Anneannesinin cümlesi, Morita evindeki pano, on beşinci yüzyıl keşişinin örtüsü, gemideki muhafızın kapalı ağzı: aynı hareket, farklı yüzyıl. Bakmamak. Cevap vermemek. Çekmecede Warren'ın kâğıdı duruyordu. *Do not answer.* Hastane koridorunda zaten cevap vermemişti. Şimdi de vermedi. Telefonu kapalı tuttu. Kimseye yazmadı. Dışarıda bir siren geçti. Ren pencereden bakmadı.
 

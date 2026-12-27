@@ -50,7 +50,13 @@ Arşiv'in parçalanışı böyle sessiz ve düzenli oldu. O sırada Arşiv üyel
 
 Kerem, fotoğraflarını çektikten sonra söz verdiği gibi defteri sahafa geri bırakmıştı. Sahaf, bir gün dükkânında yangın çıktığını söyledi. Yangın küçük çaplıydı ama defterin aslı yok olmuştu — özellikle ilk sayfadaki parmak izi ve kurşun lekesi olan yaprak tamamen yanmıştı. Kül, defterin geri kalanından daha siyahtı. Sanki ateş, neyi yakacağını biliyordu.
 
-Ve en ağır uyarı Ren'e geldi. Annesi — yalnız yaşayan, yetmiş üç yaşında bir kadın — merdivende ayağı kayıp düştü, bileğini incitti. Ciddi bir şey değildi; bir gün hastanede kalıp eve döndü. Doktorlar "yaşına göre şanslı" dedi.
+Ve Ren, kendi ailesinde de bir tehdit olduğunu düşündü. Annesi — yalnız yaşayan, yetmiş üç yaşında bir kadın — koro çalışmasından dönerken merdivende ayağı kayıp düştü, bileğini incitti. Ciddi bir şey değildi; bir gün hastanede kalıp eve döndü. Doktorlar "yaşına göre şanslı" dedi.
+
+Ren hastaneden çıkarken taşıdığı nota kitabını gördü. Annesine bir süre provaya gitmemesini söyledi. Kadın, doktorun tavsiyesine uyacağını ama korodan ayrılmayacağını anlattı.
+
+“Bir süre oturarak söylerim,” dedi. “Zaten sahnede ayakta durmaktan hoşlanmıyorum.”
+
+Ren bu cevaba gülmedi. Annesi ona yüzünü buruşturarak baktı. "Kızım, ıslak merdivene bastım. Hepsi bu." Sonra kadının kırık değil, yalnız incinmiş bileğini nasıl dinlendireceğini konuştular. Ren, bir sonraki provaya komşunun onu götürüp götüremeyeceğini sordu. Annesi komşusunu kendisi aradı.
 
 Ren bunun sıradan bir kaza olabileceğini biliyordu. Islak bir basamak, bir anlık dengesizlik. Yine de ardında hiçbir iz bulunmayan bir dokunuştan korkuyordu. O düşüşü, kanıtlayamasa da, bir mesaj gibi okudu. En-Nakar artık zincirleri kıran bir mahkûm değildi. Modern dünyanın dilini öğrenmişti. Tehdit etmek için kılıca gerek yoktu. Bir telefon görüşmesi, bir kayıt, bir basamak yeterdi.
 

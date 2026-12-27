@@ -80,9 +80,29 @@ Ren o gece hastaneden ayrılmadı. Bekleme salonunda oturdu. Sabaha karşı anne
 
 Ren elini tuttu. "Tamam," dedi.
 
-Ama gitmedi.
+Ama gitmedi. Bir süre sonra annesi gözlerini yine açtı. Mutfak masasındaki nota kitabını sordu. Ren, hastaneye gelirken onu getirmeyi akıl etmemişti.
+
+"Komşuma söyle, gruba haber versin," dedi kadın. "Sonbahar dinletisine kadar toparlarım belki."
+
+Ren bir an, annesinin bu kadar hasta hâlde hâlâ bir konser düşünmesine kızdığını fark etti. “Şimdi bunları düşünme,” dedi.
+
+Annesi boşta kalan elini hafifçe oynattı. “Ne yapacağımı doktorlarla konuşacağım. Ama iyileşince yapacak bir işim olsun istiyorum. Bütün gün seni beklemek zorunda değilim ya.”
+
+Ren cevap vermedi. Bu cümlenin kendisini rahatlatması gerekiyordu.
 
 Üç gün bekledi. Annesi her gün biraz daha iyiye gidiyordu. Doktorlar "şanslı" diyordu. "Zamanında müdahale." Ama Ren'in kulağında yalnızca zamanında görmediği o arama vardı. O üç saat boyunca telefonunu görmemişti. Annesi yerde yatarken o bir şifreyi çözmeye çalışıyordu.
+
+Üçüncü akşam annesinin nota kitabını getirdi. Kadın birkaç sayfa çevirdi, sonra kitabı kapatıp Ren'in yüzüne baktı. “Çok korktun,” dedi.
+
+Ren bunu inkâr edemedi.
+
+“Ben de,” dedi annesi. “Ama buna sen sebep olmadın.”
+
+Ren “Bilemezsin,” diye düşündü. O sırada bunu söylemediği için annesi rahatladı sanmıştı. Oysa kadın kızının ne kadar zamandır kendi kendine taşıdığı bir şey olduğunu görüyordu. Ren'in elini tuttu.
+
+“Her aradığımda telefonu açamazsın. İşin çoksa söylersin. Ben de komşuya giderim, arkadaşlarımla şarkı söylerim. Ama bana ne yapacağımı söylemeden önce benimle konuş, olur mu?”
+
+Ren başını salladı. Bu isteğin ne kadar basit olduğunu biliyordu.
 
 Dördüncü gün kararını verdi.
 
@@ -94,7 +114,11 @@ Annesi uyanmadı.
 
 "Beni arama," diye devam etti Ren, çok alçak sesle, uyuyan bir kadına. "Ben de seni aramayacağım. Bir şey olduğunu sanma. Kızgın olduğumu sanma. Sadece... seni sevdiğimi göstermenin tek yolu bu artık. Uzak durmak. Anlamayacaksın. Anlamana da gerek yok." Durdu. Boğazı yandı. "Bana kızabilirsin. Kız. Daha kolay olur senin için."
 
-Çünkü Ren bir şey anlamıştı: En-Nakar sevgiyi silah yapıyordu. Ren annesini ne kadar çok ararsa, annesi o kadar büyük bir hedef olurdu. Ren'e sevgi artık bir zincir gibi görünüyordu; onun elinde kalan özgürlüğün o zinciri kendi eliyle koparmak olduğuna inanıyordu. Onu korumak için ondan uzaklaşması gerektiğini düşünüyordu. Bu, hiçbir kahramanlık kitabında yazmayan türden bir fedakârlıktı: görünmeyen, takdir edilmeyen, açıklanamayan. Annesi ölene kadar, kızının onu neden terk ettiğini bilmeyecekti. Ren'in taşıyacağı bedel buydu — yalnızca ayrılık değil, yanlış anlaşılmanın sonsuzluğu.
+Çünkü Ren, En-Nakar'ın sevgiyi silah yapabileceğini anlamıştı. Annesini ne kadar çok ararsa onu o kadar büyük bir hedef hâline getireceğine inanmaya başlamıştı. Ren'e sevgi artık bir zincir gibi görünüyordu; onun elinde kalan özgürlüğün o zinciri kendi eliyle koparmak olduğunu düşünüyordu.
+
+Annesi bunu sormamıştı ondan. Tam tersini istemişti: konuşmasını, kararı birlikte tartışmalarını. Ren uyumasını bekledi; şimdi cevap veremeyecek bir kadına bir daha görüşmeyeceklerini söylüyordu. Bu seçimi korumak adına yaptığını kendine tekrar etti. Belki haklıydı. Belki de Voss'un gösterdiği iki kapının önüne kendi eliyle bir duvar daha örüyordu.
+
+Annesi ölene kadar kızının onu neden terk ettiğini bilemeyecekti. Ren'in taşıyacağı bedel buydu — yalnızca ayrılık değil, yanlış anlaşılmanın sonsuzluğu.
 
 Ren elini bıraktı. Yavaşça. Parmakları ayrılırken, bir an için annesinin parmakları kıpırdadı — uykuda, refleksle. Ama tutmadı. Ren ayağa kalktı. Odadan çıktı. Kapıyı kapattı. Arkasına bakmadı.
 
@@ -142,6 +166,8 @@ Bu düşünce onu korkuttu. Annesinin ölümünü istemek başka, korkutan bir v
 
 Otel odasında perdeyi çekti. Telefonu sessizdeydi. Ekranda annesinin mesajının önizlemesi belirdi: "İyiyim. Merak etme." Ren mesajı açmadı. Cevap yazmak, o gece, bedeli ertelemek gibi geldi. Ya da hızlandırmak. Bilmedi. Deftere baktı. *Cevap verme.* Warren. Kerem. Arakawa. Aynı satır, farklı el. Ren ışığı kapattı. Uyumadı. Ekranda iki iz ve aralarında bir boşluk kaldı.
 
-Ertesi öğle annesinin mesajı hâlâ açılmamıştı. Kırmızı nokta. Küçük bir panjur. Annesi nefes alıyordu. İyi ki. Yine de Ren aramadı. Bildirime tıklamamak, o öğle, sekizinci mührün provasıydı. Yarım saniye. Yeterli sandı. Yeterli değildi belki.
+Ertesi öğle annesinin mesajı hâlâ açılmamıştı. Kırmızı nokta. Küçük bir panjur. Annesi nefes alıyordu. İyi ki. Yine de Ren aramadı. Bildirime tıklamamak, o öğle, sekizinci mührün provası gibiydi. Yarım saniye. Yeterli sandı. Yeterli değildi belki.
 
 Akşam bildirimi sildi, mesajı değil. Perde kapalı. İki iz, boşluk. Boşluk durdu. Ren de.
+
+Daha sonra, haftalar geçip annesi doktorlarının izin verdiği kadar koroya döndüğünde başka bir bildirim gelecekti: küçük bir ses kaydı. Ren ekrana dokunmadan önce duracak, annesinin yirmi bir yıl önce salonda şaşırıp yeniden şarkıya katıldığı anı düşünecekti. O kaydı dinlememek, Voss'a bir cevap vermemekle aynı şey miydi? Ren bu soruyu da kendisine sormayacak, küçük panjuru kapalı tutacaktı.
