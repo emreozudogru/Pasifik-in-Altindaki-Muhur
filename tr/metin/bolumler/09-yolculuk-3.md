@@ -6,7 +6,7 @@ Son yılda, En-Nakar sustu.
 
 Ama sessizliği daha korkunçtu.
 
-Artık rüyalar gelmiyordu. Tırnak sesleri gelmiyordu. Çocuk ağlaması gelmiyordu. Sandığın içinden hiçbir ses çıkmıyordu. Bu, bir huzurun değil, bir hesaplamanın sessizliğiydi.
+Aylar boyunca rüyalar gelmedi. Tırnak sesleri gelmedi. Çocuk ağlaması gelmedi. Sandığın içinden hiçbir ses çıkmadı. Bu, bir huzurun değil, bir hesaplamanın sessizliğiydi.
 
 Mühürcüler bunu biliyordu.
 
@@ -30,7 +30,7 @@ Mısırlı astronom güneş gözlemi yaparak yollarını doğruluyordu. Ama bu e
 
 ---
 
-Son haftada, muhafızlardan biri uyurken konuşmaya başladı.
+Son haftada sessizlik ilk kez bozuldu: muhafızlardan biri uyurken konuşmaya başladı.
 
 Sağırdı.
 
@@ -72,7 +72,7 @@ Kimse konuşmadı.
 
 Sandıktan ses gelmiyordu.
 
-Eirene, parmak izini taşa bastırdığı anı hatırladı — yolculuğun ikinci yılında, fırtınanın ardından. O iz hâlâ oradaydı. Kendi eli. Kendi kanı. Beş parmak, ince. Sanki taşa bir soru sormuştu.
+Eirene, parmak izini taşa bastırdığı anı hatırladı — yolculuğun üçüncü yılında, sandığın uzun susuşunu izleyen gecelerden birinde. O iz hâlâ oradaydı. Kendi eli. Kendi kanı. Beş parmak, ince. Sanki taşa bir soru sormuştu.
 
 Şimdi cevap önündeydi.
 
@@ -94,17 +94,17 @@ Gemi kıyıya yaklaştı.
 
 Sis yeniden kapandı.
 
-Ve aşağıda, sandığın içinde, iki bin yıl sürecek bir bekleme sessizce başladı.
+Ve aşağıda, sandığın içinde, iki bin yıla uzanacak bekleyişin son hazırlığı başladı.
 
 İlk gece karada, muhafız panolu kulübenin önünde nöbet tuttu. Balmumu hâlâ kulağında. İçeriden ses gelmedi. Dışarıdan rüzgâr. Genç yerli, uzaktan, bir lamba getirdi, bıraktı, gitti. Konuşmadı. Muhafız teşekkür etmedi. Teşekkür sesti. Eirene çadırda taşını tuttu. Ada toprağı, ayakkabısında. Yabancı. Yine de tanıdık: pencereler kapalı, ağızlar kapalı, isim yok. Sabah sis. Sandık tırnak atmadı. Bekleme, o sabah, başlamıştı bile.
 
 Mısırlı astronom kayalara tırmandı, geri indi. "Ada küçük," dedi. Eirene başını salladı. Küçük, iyiydi. Büyük yerler, daha çok isim isterdi.
 
-İkinci gece karada, Lu Shen kâğıda *ada* yazmayı düşündü. Yazmadı. Ada, isimdi. Yerine boş satır. Eirene çadırdan çıktı, muhafıza baktı. Balmumu yerinde. Sandık tırnak atmadı. Yerli çocuk, uzaktan, panoyu işaret etti, gitti. Usta panoya dokunmadı. Dokunmak, sormak olurdu. Sis sabaha kadar kaldı. Beş kişi, isimsiz, adanın kıyısında uyudu. Uyku yarım. Yeterli. Bekleme, sandığın içinde ve dışında birden işliyordu.
+İkinci gece karada, Lu Shen kâğıda *ada* yazmayı düşündü. Yazmadı. Ada, isimdi. Yerine boş satır. Eirene çadırdan çıktı, muhafıza baktı. Balmumu yerinde. Sandık tırnak atmadı. Yerli çocuk, uzaktan, panoyu işaret etti, gitti. Usta panoya dokunmadı. Dokunmak, sormak olurdu. Sis sabaha kadar kaldı. Altı Mühürcü, isimsiz, adanın kıyısında uyudu. Uyku yarım. Yeterli. Bekleme, sandığın içinde ve dışında birden işliyordu.
 
 Pers rahibi ateş yakmadı. "Ada ateş istemez," dedi kimseye. Kimse sormadı. Tuz, dilde. Yeterli.
 
-Üçüncü sabah karada Eirene sandığın yanına oturdu. Açmadı. Açmak, isim istemekti. Muhafız balmumu tazeledi. Yerli genç balık getirdi, bıraktı, gitti. Teşekkür yok. Teşekkür sesti. Lu Shen boş satıra baktı, *ada* yazmadı. Usta kayalarda taş aradı, tünel için. Konuşmadı. Astronom "küçük" dedi bir kez daha, sustu. Sis kalktı, kısa. Ada göründü, kara, sıradan. İçeride bekleme. Dışarıda pano. İkisi de işliyordu. Eirene taşını sıktı. Yarın mühürler. Bugün, ağızlar kapalı. Yeterli.
+Üçüncü sabah karada Eirene sandığın yanına oturdu. Açmadı. Açmak, isim istemekti. Muhafız balmumu tazeledi. Yerli genç balık getirdi, bıraktı, gitti. Teşekkür yok. Teşekkür sesti. Lu Shen boş satıra baktı, *ada* yazmadı. Usta kayalarda taş aradı, tünel için. Konuşmadı. Astronom "küçük" dedi bir kez daha, sustu. Sis kalktı, kısa. Ada göründü, kara, sıradan. İçeride bekleme. Dışarıda pano. İkisi de işliyordu. Eirene taşını sıktı. Yarın tünelin işi başlayacaktı. Bugün, ağızlar kapalı. Yeterli.
 
 
 

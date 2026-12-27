@@ -2,7 +2,7 @@
 
 🌑 **Pasifik'in Altındaki Mühür**
 
-İkinci yılın ortasında, kervana bir rahip katıldı.
+Üçüncü yılın uzun sessizliğinden önce, ikinci yılın ortasında, Mühürcüler yolun bir bölümünü yeniden karadan geçmişlerdi. O günlerde kervana bir rahip katıldı.
 
 Mühürcüler onu çağırmadı. Kendiliğinden geldi — bir nehir geçidinde, sandığı taşıyan kafileyi bekliyordu, sanki geleceklerini biliyormuş gibi. Yaşlıydı, zayıftı, gözleri çukura kaçmıştı. Hangi tanrıya hizmet ettiğini söylemedi; yalnızca, "İçinizde taşıdığınız şeyi tanıyorum," dedi. "Ona hizmet etmek için ömrümü verdim. Şimdi onu görmeye geldim."
 
@@ -30,13 +30,13 @@ Rahip, sandığın içindeki sesin, tanrısı olduğuna inandı. Kendi tanrısı
 
 Beşinci gece, rahip bir sunu hazırladı.
 
-Tanrılara en değerli şey sunulurdu — kan, ilk hasat, ilk doğan. Ama rahip, bunların yeterince değerli olmadığını düşündü. Sandığın içindeki ses ona, gerçek bir sununun, insanın en çok korktuğu şeyden vazgeçmesi olduğunu fısıldamıştı. Rahip, bir ömür boyu konuşmaktan, dua etmekten, vaaz vermekten korkmuştu — sözcüklerin yetersizliğinden. Öyleyse en değerli sunu, sözün kendisiydi.
+Tanrılara en değerli şey sunulurdu — kan, ilk hasat, ilk doğan. Ama rahip, bunların yeterince değerli olmadığını düşündü. Sandığın içindeki ses ona, gerçek bir sununun, insanın en çok kaybetmekten korktuğu şeyden vazgeçmesi olduğunu fısıldamıştı. Rahip, bir ömür boyu konuşmaktan, dua etmekten, vaaz vermekten korkmuştu — sözcüklerin yetersizliğinden. Öyleyse en değerli sunu, sözün kendisiydi.
 
 Dilini kesti.
 
 Kendi bıçağıyla, kendi eliyle, sandığın önünde. Kan, kurşun halkaların üzerine damladı. Acı içinde, ama gözlerinde o korkunç huzurla, kesik dilini sandığın eşiğine bıraktı.
 
-En-Nakar kanı yalamadı. Hiçbir şey yapmadı. Çünkü sunuya ihtiyacı yoktu — sununun kendisi zaten zaferdi. Bir insan, ona, konuşma yetisini vermişti. Sözü öldürmüştü, gönüllü olarak. Ve söz, En-Nakar'a karşı insanın elindeki tek silahlardan biriydi: anlatmak, uyarmak, "dikkat et" demek.
+Sandıktan hiçbir tepki gelmedi. Çünkü sunuya ihtiyacı yoktu — sununun kendisi zaten zaferdi. Bir insan, ona, konuşma yetisini vermişti. Sözü öldürmüştü, gönüllü olarak. Oysa söz, gerektiği yerde, En-Nakar'a karşı bir silah da olabilirdi: birini uyarmak, "dikkat et" demek.
 
 Eirene, rahibi sabaha kadar yaşatmaya çalıştı. Kanı durdurdu, yarayı dağladı. Ama kurtarılabilecek bir yara değildi — çünkü asıl yara dilde değildi.
 
@@ -44,7 +44,7 @@ Eirene, rahibi sabaha kadar yaşatmaya çalıştı. Kanı durdurdu, yarayı dağ
 
 Sonra döndü, kıyıdaki kayalığa yürüdü, ve kendini boşluğa bıraktı.
 
-Aşağıda deniz onu aldı. Ses çıkmadı — çünkü çıkaracak dili yoktu.
+Aşağıda deniz onu aldı. Rahip bağırmadı.
 
 ---
 

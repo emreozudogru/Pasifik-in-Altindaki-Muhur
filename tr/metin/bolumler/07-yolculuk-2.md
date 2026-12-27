@@ -2,13 +2,13 @@
 
 🌑 **Pasifik'in Altındaki Mühür**
 
-İkinci yılda deniz değişti.
+İkinci yılda deniz yolculuğu başladı.
 
 Kara biterdi, deniz başlardı; ama bu deniz, Mühürcülerin bildiği hiçbir denize benzemiyordu. Sular önce kurşun rengine döndü, sonra yağ gibi ağırlaştı. Rüzgâr, yönünü bir saat içinde üç kez değiştiriyordu. Yaşlı denizciler bunu "boğan deniz" diye adlandırdı ve dua etmeye başladı. Dua, sessizlik andına aykırıydı; ama korku, yeminden eskidir.
 
 Sanki deniz, taşıdığı yükü tanıyordu.
 
-Fırtınalar başladığında, sandığın içinden bir ses gelirdi. Kahkaha değildi tam olarak — kahkahanın denizin altından, taşın içinden duyulan hâliydi. Sağır muhafızlar onu duymadı; yüzlerinde hiçbir şey değişmedi. Ama kürekçiler duydu, dümenci duydu, yelken çekenler duydu. Ve o ses dalgaların gürültüsünden her zaman bir tını yüksekti, çünkü dışarıdan değil, dinleyenin kendi göğsünden geliyor gibiydi.
+Fırtınalar başladığında, sandığın içinden bir ses gelirdi. Kahkaha değildi tam olarak — kahkahanın denizin altından, taşın içinden duyulan hâliydi. Dışarıdaki sesi işitmeyen muhafızların yüzlerinde o anda hiçbir şey değişmedi. Ama kürekçiler duydu, dümenci duydu, yelken çekenler duydu. Ve o ses dalgaların gürültüsünden her zaman bir tını yüksekti, çünkü dışarıdan değil, dinleyenin kendi göğsünden geliyor gibiydi.
 
 "Gülüyor," dedi bir kürekçi, üçüncü fırtına gecesinde. "Batacağız diye gülüyor."
 
@@ -38,13 +38,13 @@ Sonra karanlık onu aldı.
 
 Lu Shen, boş eliyle küpeşteye tutundu. Bağırmadı. Bağırmak da bir sesti, ve ses tehlikeliydi. Ama o gece, fırtına dindikten sonra, kimsenin görmediğini sandığı bir köşede, yıllardır ilk kez ağladı. Sayıları severdi. Sayılar kesindi, dürüsttü, asla aldatmazdı. Ve bu yolculukta sayılar bile yalancı çıkmıştı: saydığı her can, ertesi sabah bir eksik oluyordu.
 
-Eirene onu buldu. Kırık direğe tutunmuş, ıslak, titriyordu. Konuşmadı. Sadece yanına oturdu ve eliyle bir işaret yaptı.
+Eirene onu buldu. Kırılan direğin güvertede kalan parçasına yaslanmış, ıslak ve titriyordu. Konuşmadı. Sadece yanına oturdu ve eliyle bir işaret yaptı.
 
 *Ağla.*
 
-Lu Shen ona baktı. *Yasak,* dedi gözleriyle. *Ses, ona yem.*
+Lu Shen ona baktı. Matematikçinin ölümünden sonra öğrendikleri kuralı hatırlıyordu, ama yine de korkuyordu. *Ya ses ona yem olursa?* dedi gözleriyle.
 
-Eirene başını iki yana salladı. Sonra, çok yavaş, işaretle anlattı: *Fısıltı yasak. Gözyaşı değil. Fısıltı, karanlığı dışarı taşır. Gözyaşı, içeride tutar. Ağla — ama sessizce.*
+Eirene başını iki yana salladı. Matematikçiyi toprağa verdikleri geceyi hatırlatır gibi, çok yavaş, işaretle anlattı: *Fısıltı yasak. Gözyaşı değil. Fısıltı, karanlığı dışarı taşır. Gözyaşı, içeride tutar. Ağla — ama sessizce.*
 
 Lu Shen ağladı. Sessizce. Ve o gece, En-Nakar'ın sesi ilk kez biraz kısıldı — çünkü beslenecek bir öfke, bir suçlama, bir çığlık bulamadı. Sadece sessiz bir keder buldu, ve keder onun yiyebileceği bir şey değildi.
 
@@ -56,7 +56,7 @@ Aylarca ses gelmedi. Bu, fırtınalardan daha çok korkuttu Mühürcüleri; çü
 
 O sessizlik aylarında, bir gece, dümenci Eirene'ye işaretle sordu: *Belki öldü?* Eirene başını salladı. Hayır. Ölen şey susmazdı böyle. Ölen şey kokardı, ya da unutulurdu. Bu susku, dinliyordu. Kürekçilerden biri rüyasında sandığın kapağını açtığını gördü; sabah küreği eline alamadı. Elleri titriyordu. Eirene ona su verdi, balmumu bastırdı, omzuna dokunmadı. O gece kimse sandığa yaklaşmadı. Yaklaşmak, bir tür soru sormak olurdu. Soru, cevap isterdi. Cevap, kapıydı.
 
-Sonra bir gece En-Nakar, sağır olmayan tek nöbetçiye döndü — yorgunluktan kulaklarındaki balmumunu çıkarmış genç bir muhafıza. Açıkça konuştu. Fısıltı değil; bir dostun sesiyle, sakin.
+Sonra bir gece En-Nakar, o anda kulakları açık olan nöbetçiye döndü — yorgunluktan balmumunu çıkarmış genç bir muhafıza. Açıkça konuştu. Fısıltı değil; bir dostun sesiyle, sakin.
 
 "Annen seni bekliyor," dedi. "Eve dön. Bu zincirler senin değil. Bu yük senin değil. Bırak, git."
 
@@ -64,7 +64,7 @@ Muhafız zincirlerin halkasına uzandı. Parmakları kilidi buldu.
 
 Sonra durdu. Çünkü Eirene'nin ona öğrettiği şeyi hatırladı: *Sana en çok istediğin şeyi vaat ettiğinde, en çok o an dur.* Muhafız durdu. Nefes aldı. Bir, iki, üç saydı. Ve elini geri çekti.
 
-Ama herkes o kadar güçlü değildi. Aynı gece, başka bir muhafız aynı sesi duydu, aynı vaadi aldı — ve durmadı. Sabah, bileklerinde kendi açtığı yaralarla bulundu. Geç ödenen bedel, diye düşündü Eirene, cesedi denize verirken. Geç vurulan mühür tutmuyordu.
+Ama herkes o kadar güçlü değildi. Aynı gece, başka bir muhafız uykusunda aynı sesi duydu, aynı vaadi aldı — ve durmadı. Sabah, bileklerinde kendi açtığı yaralarla bulundu. Geç ödenen bedel, diye düşündü Eirene, cesedi denize verirken. Geç vurulan mühür tutmuyordu.
 
 O gece En-Nakar, Eirene'ye döndü. İki bin yıl boyunca soracağı soruyu ilk kez sordu:
 
@@ -86,13 +86,13 @@ Ertesi sabah, ölen muhafızın yerine genç biri nöbete geldi. Balmumu taze. E
 
 Lu Shen o sabah kâğıda baktı. Matematikçinin kelimesi: isim. Yanına bir çizgi çekti, sildi. "Bugün kimse adını söylemedi," diye not düşmek istedi. Yazmadı. Not, övünç olurdu. Övünç, besindi. Kâğıdı katladı. Deniz tuz getirdi. Eirene taşını avucunda tuttu, iz hâlâ orada, kuru kan. Kimse sormadı. İyi ki sormadı.
 
-Öğle molasında genç muhafız Eirene'ye su uzattı. Eirene içti. Teşekkür etmedi. Genç, sandığa bakmadan oturdu. "Annen," fısıltısı hâlâ kulaktaydı; balmumu bastırılmıştı. Anadolu'lu usta ipleri yokladı. Gevşek yok. İyi. Lu Shen denize baktı, kâğıdı açmadı. O öğle, kervanda kimse isim söylemedi. Fırtına uzaktaydı. Yine de tuz, dilde. Yola devam. Bedel, taşa basılmış, henüz görünmüyordu. Görünmemek, bazen, mührün parçasıydı.
+Öğle vakti genç muhafız Eirene'ye su uzattı. Eirene içti. Teşekkür etmedi. Genç, sandığa bakmadan oturdu. "Annen," fısıltısı hâlâ kulaktaydı; balmumu bastırılmıştı. Anadolu'lu usta ipleri yokladı. Gevşek yok. İyi. Lu Shen denize baktı, kâğıdı açmadı. O öğle, gemide kimse isim söylemedi. Fırtına uzaktaydı. Yine de tuz, dilde. Yola devam. Bedel, taşa basılmış, henüz görünmüyordu. Görünmemek, bazen, mührün parçasıydı.
 
 Pers rahibi ateş yakmadı. "Yok," dedi kimseye. Kimse sormadı. İyi.
 
 Eirene taşını cebine koydu. İz gizli. Gizli, iyi.
 
-Akşam fırtına uzaktan gürledi. Sandık sustu. Genç muhafız balmumunu yokladı. Yerinde. Eirene omzuna dokunmadı. Dokunmak, dünkü ölüyü çağırmak gibi gelirdi. Usta kurşun halkaları sıkılaştırdı, elleri kan. Kimse sormadı. Lu Shen denize baktı, *isim* kâğıdını açmadı. Açmak, fırtınaya yem atmak olurdu. Eirene taşı avucunda tuttu, iz gizli. "Bedel," demedi. Demek, En-Nakar'a cevap vermekti. Fırtına yaklaştı. Kervan küçüldü, isimsiz. Bir kürekçi ağladı, sessiz. Ağlamak serbestti. Fısıltı değil. Sabaha kadar sandık tırnak atmadı. Erken mühür, bir gece daha tuttu.
+Akşam fırtına uzaktan gürledi. Sandık sustu. Genç muhafız balmumunu yokladı. Yerinde. Eirene omzuna dokunmadı. Dokunmak, dünkü ölüyü çağırmak gibi gelirdi. Usta kurşun halkaları sıkılaştırdı, elleri kan. Kimse sormadı. Lu Shen denize baktı, *isim* kâğıdını açmadı. Açmak, fırtınaya yem atmak olurdu. Eirene taşı avucunda tuttu, iz gizli. "Bedel," demedi. Demek, En-Nakar'a cevap vermekti. Fırtına yaklaştı. Gemi karanlığın içinde küçüldü, isimsiz. Bir kürekçi ağladı, sessiz. Ağlamak serbestti. Fısıltı değil. Sabaha kadar sandık tırnak atmadı. Erken mühür, bir gece daha tuttu.
 
 Sabah deniz gri. Kimse isim söylemedi. İyi.
 
