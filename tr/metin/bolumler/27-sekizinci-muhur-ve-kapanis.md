@@ -82,6 +82,6 @@ Adam oğlunu akşama kadar aradı. Ertesi sabah kıyıya yalnız döndü. Komşu
 
 En-Nakar iki bin yıl önce bir köy meydanında fısıldamıştı: *"Bunlar sen değilsin sanıyorsun. Ama sensin."* Onu yendiler. Ve haklı çıkardılar. Belki de yenilmek, onun ilk hamlesiydi — ve kazanmak, son.
 
-O sonbaharda Tokyo'daki kadın, kapının önünde yarım saniye durmuştu. Bir gün çocuklar o yarım saniyeyi de unuttular. Mühür tutmuştu. Fazla tutmuştu.
+O yaz Tokyo'daki kadın, kapının önünde yarım saniye durmuştu. Bir gün çocuklar o yarım saniyeyi de unuttular. Mühür tutmuştu. Fazla tutmuştu.
 
 Pasifik sakin. Fısıltı yok. Korku yok. Bekçi yok. Gri.

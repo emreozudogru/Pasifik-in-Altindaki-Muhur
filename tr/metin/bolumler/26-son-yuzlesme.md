@@ -85,7 +85,7 @@ Beş kuralı yazdıktan sonra Ren bir süre oturdu. Kalemi hâlâ elindeydi. Alt
 
 O gece kapı yine çalındı. Bir kez. Ren gözetleme deliğinden baktı; koridor boştu. Bu kez eli kapı koluna kadar gitti. Durdu. Warren'ın kâğıdı, Kerem'in videosu, Arakawa'nın açmadığı telefon: aynı işaret. Ren kolu bıraktı. "Kim o?" demedi. Demek, cevap vermek olurdu. Koridor sustu. Sabah peçete altında bir kart yoktu. Hiçbir şey yoktu. Belki rüzgâr. Belki deneme. Ren perdeyi çekti. Beton manzara. Yeterli.
 
-O gece, kapının önünde geçen o bir saniyeyi düşündü: önce durmak, sonra seçmek. Voss kazanmadı. Ren de kazanmadı. Kapı açılmadı.
+O gece, kapının önünde geçen o yarım saniyeyi düşündü: önce durmak, sonra seçmek. Voss kazanmadı. Ren de kazanmadı. Kapı açılmadı.
 
 ---
 
