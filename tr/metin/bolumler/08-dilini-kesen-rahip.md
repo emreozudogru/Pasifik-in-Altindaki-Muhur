@@ -10,7 +10,13 @@ Eirene onu geri çevirmek istedi. "O senin tanrın değil," dedi. "O, tanrı olm
 
 Rahip gülümsedi. Yorgun, kesin bir gülümseme. "Bütün tanrılar öyle başlamaz mı?"
 
-Onu kovamadılar. Çünkü kovmak, konuşmak, tartışmak — hepsi sandığın içindekini besliyordu. Sessizlik andı, dışarıdakini içeri almamayı emrediyordu; ama bir kez içeri girmiş birini dışarı atmanın yolunu kimse bilmiyordu. Rahip kervanla yürüdü. Geceleri sandığın yanında oturdu. Dudakları kıpırdıyor, ama ses çıkmıyordu. Dua ediyordu.
+Eirene onu nehrin öte yakasında bırakmak istedi. Tüccar çekindi. Adamın sandığı bildiği belliydi; tek başına bir köye giderse orada bin kişiye anlatabilirdi. Onu gözlerinin önünde tutmak daha güvenli görünüyordu.
+
+Pers rahibi, ihtiyarın ayaklarına baktı. Bilekleri şişmişti. "Bırakırsak ilk köye canlı varamaz," dedi.
+
+"Öyleyse tedavi ederiz, sonra gider," dedi Eirene.
+
+Ama rahip onlardan bir şey istemiyor, yürümek istediğini söylüyordu. Kervandakiler kendisini dışarı atmakla onu seçmek arasında üçüncü bir yol göremediler. Yol boyunca yanında nöbetçi bulunmasına karar verdiler. İlk gece nöbetçi onu uzaktan izledi. Dudakları kıpırdıyor, ama ses çıkmıyordu. Dua ediyordu. O dua kervana zarar vermiyor gibiydi. Nöbetçi başka bir ses işitmekten korkup uzaklaştığında rahip sandığa iyice yaklaştı.
 
 ---
 
@@ -34,17 +40,15 @@ Tanrılara en değerli şey sunulurdu — kan, ilk hasat, ilk doğan. Ama rahip,
 
 Dilini kesti.
 
-Kendi bıçağıyla, kendi eliyle, sandığın önünde. Kan, kurşun halkaların üzerine damladı. Acı içinde, ama gözlerinde o korkunç huzurla, kesik dilini sandığın eşiğine bıraktı.
+Sabah onu sandığın önünde ağır yaralı buldular. Acı içindeydi; yine de yüzünde, bu acının kendisine vaat edilen huzurun bedeli olduğuna inanmış birinin ifadesi vardı.
 
 Sandıktan hiçbir tepki gelmedi. Çünkü sunuya ihtiyacı yoktu — sununun kendisi zaten zaferdi. Bir insan, ona, konuşma yetisini vermişti. Sözü öldürmüştü, gönüllü olarak. Oysa söz, gerektiği yerde, En-Nakar'a karşı bir silah da olabilirdi: birini uyarmak, "dikkat et" demek.
 
-Eirene, rahibi sabaha kadar yaşatmaya çalıştı. Kanı durdurdu, yarayı dağladı. Ama kurtarılabilecek bir yara değildi — çünkü asıl yara dilde değildi.
+Eirene, rahibi yaşatmaya çalıştı. Kanamayı durdurdu. Ama yarası iyileşse bile, yaşamak istemesi için ona söz veremeyeceği bir gelecek gerekiyordu.
 
-Şafakta rahip ayağa kalktı. Eirene'ye baktı. Konuşamıyordu artık; ama gözleriyle bir şey söyledi. Bir özür değildi. Bir veda da değildi. Bir davetti: *Gel. Bu huzur, sana da var.*
+Daha sonra rahip, nöbetçilerden biri Eirene'yi çağırmaya gittiğinde ayağa kalktı. Eirene'ye baktı. Konuşamıyordu artık; ama gözleriyle bir şey söyledi. Bir özür değildi. Bir veda da değildi. Bir davetti: *Gel. Bu huzur, sana da var.*
 
-Sonra döndü, kıyıdaki kayalığa yürüdü ve kendini boşluğa bıraktı.
-
-Aşağıda deniz onu aldı. Rahip bağırmadı.
+Sonra nöbetçilerin gözden kaybettiği bir anda kıyıya gitti. Dönmedi. Onu denizin aldığı haberi kervana ulaştığında Eirene hâlâ yaralıyı beklediği yeri boş tutuyordu.
 
 ---
 
@@ -52,7 +56,7 @@ O gün Eirene, taşına bir çizik daha attı. Ölenleri saymak için değil; ke
 
 Lu Shen yanına geldi. "Onu durduramazdık," dedi. "Kendi geldi. Kendi gitti."
 
-"Biliyorum," dedi Eirene. "Beni korkutan bu değil." Taşı avucunda çevirdi. "Beni korkutan şu: o rahip, hayatının en mutlu beş gününü, bize katıldıktan sonra yaşadı. Ölürken huzurluydu. Biz ise her gün biraz daha korkuyoruz, biraz daha susuyoruz, biraz daha yalnızlaşıyoruz." Durdu. "Ya doğru olan oysa? Ya teslim olmak, gerçekten daha kolaysa?"
+"Kendi geldi," dedi Eirene. "Ama burada kalmasını biz de istedik." Taşı avucunda çevirdi. "Beni korkutan şu: o rahip, hayatının en mutlu beş gününü geçirdiğine inanıyordu. Son gördüğümde huzurlu görünüyordu. Biz ise her gün biraz daha korkuyoruz, biraz daha susuyoruz, biraz daha yalnızlaşıyoruz." Durdu. "Ya doğru olan oysa? Ya teslim olmak, gerçekten daha kolaysa?"
 
 Lu Shen cevap veremedi.
 
@@ -66,7 +70,13 @@ Eirene taşını çevirdi. "Mutluluk da yem olabilir. Susmak da. Fark, kimin sof
 
 Lu Shen cevap vermedi. Bir süre sandığa baktı, sonra gitti. Eirene kalktı, sandığın yanındaki nöbetçiye balmumu uzattı. Nöbetçi aldı, kulağına bastırdı, teşekkür etmedi. Teşekkür de sesti. O sabah kervan sessiz yürüdü. Deniz uzağa kaldı; yine de tuz, rüzgârda geliyordu. Kimse isim söylemedi. İsim, o sabah, yasaktı.
 
-O öğleden sonra, kervan mola verdiğinde, genç bir muhafız (balmumu hâlâ kulağında) Eirene'ye yaklaştı. İşaretle sordu: *Rahip mutlu muydu?* Eirene bir an baktı. Sonra başını salladı. Evet. Muhafız elini boğazına götürdü, sonra indirdi. *Ben de...* Eirene elini onun bileğine koydu. Sıkı. Hayır. Muhafız titredi. İçinden ses, rahibin sesiyle, fısıldıyordu: "Gel. Huzur." Muhafız ağzını açmadı. Balmumunu bastırdı. O gece nöbette uyumadı. Sandığa bakmadı. Sabah Eirene ona su uzattı. İçti. Teşekkür etmedi. Teşekkür sesti. Yola çıktıklarında muhafız en arkada yürüdü. Kimseye sormadı. Sormak, kapıyı aralamak olurdu. Rahibin huzuru, kervanda bir gölge gibi kaldı; kimse ona isim koymadı.
+O öğleden sonra, kervan mola verdiğinde, genç bir muhafız Eirene'ye yaklaştı. İşaretle sordu: *Rahip mutlu muydu?*
+
+Eirene önce başını sallayacaktı. Sonra durdu. "Mutlu olduğuna inanıyordu," dedi, genç balmumunu çıkardığında. "Ama acı çektiğini de gördüm." Genç muhafız elini indirdi. “İnsan hiç korkmayınca iyi olmaz mı?”
+
+Eirene ona o öğle nöbet tutmamasını söyledi. Korkusuz olmakla kurtulmuş olmanın aynı şey olmadığını kelimelerle anlatmak zordu. İkisi bir süre kervanın biraz uzağında, yemek taşıyanları izlediler. Genç adam kendi payını bitirene kadar yanından ayrılmadı. Akşam sandığın yanındaki nöbeti başkası tuttu.
+
+Rahibin huzuru, kervanda bir gölge gibi kaldı. Ama o gün, birinin korktuğunu söylemesi onu sandığın önüne mahkûm etmiyordu.
 
 Ertesi gece başka bir nöbetçi rüyasında rahibi gördü. Dilsiz adam, sandığın yanında gülümsüyor, eliyle gel diyordu. Nöbetçi uyandı, sandığa doğru üç adım attı. Sonra Eirene'nin uzattığı balmumunu hatırladı, geri döndü. Rüyayı kimseye anlatmadı.
 

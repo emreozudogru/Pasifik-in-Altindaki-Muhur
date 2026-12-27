@@ -14,7 +14,9 @@ Fırtınalar başladığında, sandığın içinden bir ses gelirdi. Kahkaha de�
 
 "Batmamızı istemiyor," dedi Eirene. Sesi alçaktı ama kürekçi duydu. "Bizi denize değil, birbirimize karşı kullanmak istiyor. Küreği bırakma."
 
-Kürekçi küreği bırakmadı. Ama yanındaki bıraktı.
+Kürekçi küreği bırakmadı. Ama yanındaki bıraktı. Arabistanlı tüccar karanlıkta yerini aldı. Fırtınadan korkuyordu; küreği tutarken bunu gizleyemedi. Bir dalga içeri girdiğinde, korkusu ona ayağını nereye basacağını bir an önce düşündürdü. Ötekinin korkusuna benzemiyordu bu. Öteki, ne yaparsa yapsın geminin batacağını sanmıştı.
+
+Bir süre sonra küreği bırakan adam yeniden yerine döndü. Tüccar ona yer açtı. Kimse ötekini korkak ilan etmedi. Gemi o gece batmadı; onu yüzdüren şey, korkusuz adamlar değildi.
 
 ---
 
@@ -24,7 +26,11 @@ Gök, şimşeğin altında bir an gündüz gibi açıldı, sonra yine kapandı. 
 
 Lu Shen'in çırağı o an güvertedeydi.
 
-Genç bir adamdı; Çin'den, kâtibin yanında sayı saymayı, yıldız okumayı öğrenmek için yola çıkmıştı. Yedi yıllık yolculuğun ne olduğunu bilmeden binmişti gemiye. Şimdi, kırık direğin halatlarına dolanmış, sular onu küpeşteye doğru çekiyordu. Lu Shen ona ulaşmaya çalıştı. Parmak uçları, çırağın bileğine değdi.
+Genç bir adamdı; Çin'den, kâtibin yanında sayı saymayı, yıldız okumayı öğrenmek için yola çıkmıştı. Matematikçinin ölümünün ardından Lu Shen ona ilk limanda ülkesine dönebileceğini söylemişti. Çırak bir akşam buna karar vermek için yazı şeritlerini topladı, sonra ayrı bir şerit çıkardı. Çin'e dönmek için ne kadar gümüş gerekeceğini hesaplamıştı. Yediğin, içtiğin, ulaştığın yerin bedeli hesaplanabiliyordu; ama oraya döndüğünde kimin yanında çalışacağını bilmiyordu.
+
+"Bana sonuna kadar yıldız okumayı öğret," dedi Lu Shen'e. "Gelecek limanda yine karar veririm."
+
+Lu Shen kabul etti. Şimdi, kırık direğin halatlarına dolanmış, sular çırağı küpeşteye doğru çekiyordu. Lu Shen ona ulaşmaya çalıştı. Parmak uçları, çırağın bileğine değdi.
 
 Bir an, birbirlerini tuttular.
 
@@ -36,7 +42,7 @@ Bilerek. Lu Shen bunu gördü — çocuğun gözlerinde panik değil, garip bir 
 
 Sonra karanlık onu aldı.
 
-Lu Shen, boş eliyle küpeşteye tutundu. Bağırmadı. Bağırmak da bir sesti ve ses tehlikeliydi. Ama o gece, fırtına dindikten sonra, kimsenin görmediğini sandığı bir köşede, yıllardır ilk kez ağladı. Sayıları severdi. Sayılar kesindi, dürüsttü, asla aldatmazdı. Ve bu yolculukta sayılar bile yalancı çıkmıştı: saydığı her can, ertesi sabah bir eksik oluyordu.
+Lu Shen, boş eliyle küpeşteye tutundu. Başını çevirip yardım istedi. Ama çırağının tuttuğu yerde artık yalnızca su vardı. O gece, fırtına dindikten sonra, kimsenin görmediğini sandığı bir köşede, yıllardır ilk kez ağladı. Sayıları severdi. Sayılar kesindi, dürüsttü sanırdı. Çırağının hesap şeridinde, dönüş yolunun ücreti yazıyordu. Sağ yanında ise limanın adı için bir boşluk vardı. Lu Shen, o yeni limana vardıklarında ona verdiği sözü bir daha tutamayacağını biliyordu.
 
 Eirene onu buldu. Kırılan direğin güvertede kalan parçasına yaslanmış, ıslak ve titriyordu. Konuşmadı. Sadece yanına oturdu ve eliyle bir işaret yaptı.
 
@@ -62,7 +68,11 @@ Sonra bir gece En-Nakar, o anda kulakları açık olan nöbetçiye döndü — y
 
 Muhafız zincirlerin halkasına uzandı. Parmakları kilidi buldu.
 
-Sonra durdu. Çünkü Eirene'nin ona öğrettiği şeyi hatırladı: *Sana en çok istediğin şeyi vaat ettiğinde, en çok o an dur.* Muhafız durdu. Nefes aldı. Bir, iki, üç saydı. Ve elini geri çekti.
+Sonra durdu. Çünkü Eirene'nin ona öğrettiği şeyi hatırladı: *Sana en çok istediğin şeyi vaat ettiğinde, en çok o an dur.* Muhafız durdu. Nefes aldı. Bir, iki, üç saydı. Ve elini geri çekti. Sabah olduğunda Eirene'ye evine dönmek istediğini söyledi.
+
+"Sandığı açmak istemiyorum," dedi. "Sadece eve gitmek istiyorum."
+
+Eirene onu bir sonraki nöbetten çıkardı. Tüccar, karaya vardıklarında ona bir başka gemide yer bulmaya çalışacaktı. O sırada denizin ortasında bir kararın hemen yerine getirilememesi, onu yanlış karar yapmıyordu. Muhafız ilk kez, sandığın içindeki sesin söylediği doğruyla kendisinden istediği şeyi ayırmıştı.
 
 Ama herkes o kadar güçlü değildi. Aynı gece, başka bir muhafız uykusunda aynı sesi duydu, aynı vaadi aldı — ve durmadı. Sabah, bileklerinde kendi açtığı yaralarla bulundu. Geç ödenen bedel, diye düşündü Eirene, cesedi denize verirken. Geç vurulan mühür tutmuyordu.
 

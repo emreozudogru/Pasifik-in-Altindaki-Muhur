@@ -12,6 +12,20 @@ Kara ile başladı.
 
 Sandık, üç katlı bir tabuttu ve onu sırayla taşıdılar: sedir ağacı dıştan, kurşun ortada, cilalı siyah taş içeride. Ağırdı — omuzlarda iz bırakan, dizleri büken bir ağırlık. Sedir, terden ve yağmurdan sonra küflü bir koku almıştı; kurşun, dokununca tuhaf bir soğukluk veriyordu, yaz güneşinin altında bile. Ama asıl tuhaf olan şuydu: taşıdıkça hafiflemiyor, ağırlaşıyordu — sanki içindeki şey, her gün biraz daha çok şey biliyordu onlar hakkında ve bildikçe ağırlaşıyordu.
 
+Bir dağ köyünün dışında ilk kez yiyeceğin yetmeyeceğini düşündüler. Kar yüzünden yollar kapanmıştı. Astronom yol haritasında bir geçit gösterip üç günlük yol kaldığını söyledi. Tüccar üç günlük ekmek ayırdı. Hintli matematikçi, haritaya bakınca gülmedi bu kez. Geçidin kışın açık olduğuna dair bir işaret yoktu. Lu Shen'in yanında yetişen genç çırak, hesap şeridinde üçüncü günün altına yeni bir çizgi çekti.
+
+"Kaç gün daha?" diye sordu.
+
+"Bilmiyorum," dedi matematikçi.
+
+Çırak kalemi havada tuttu. "Peki ne yazayım?"
+
+"Hiçbir şey yazma. Boş bırak."
+
+Astronom buna kızdı. Adamların boş bir hesaba göre yola çıkarılamayacağını söyledi. Matematikçi, "Öyleyse bu gece burada kalırız," dedi. Onu durduran sayılar değildi; elindeki sayının yetmediğini bilmesiydi.
+
+O gece geçidin açık olduğunu sanarak giden küçük bir kervanın geri döndüğünü gördüler. Bir atını kaybetmişti. Tüccar, ertesi sabah erzağı yeniden böldü. Çırak, hesap şeridindeki boş çizgiyi silmedi. Sayılardan öğrendiği en değerli şeyin bir sayı olmayabileceğini düşünüyordu.
+
 Geçtikleri köyler onları hatırlamadı. Çünkü Mühürcüler iz bırakmıyordu: ne isim söylüyor, ne hikâye anlatıyor, ne de yüzlerinin hatırlanacağı kadar uzun kalıyorlardı. Bir kervan gibi geldiler, bir kervan gibi gittiler. Geride yalnızca bir tedirginlik kaldı; köylüler, neden o gece çocuklarını içeri çağırdıklarını ertesi gün hatırlamadı.
 
 En-Nakar sustu.
@@ -22,7 +36,15 @@ Vadiden ayrıldıktan sonra uzun süre sesi duyulmadı. Ama susması, yokluğu d
 
 Genç bir adamdı, kuzeyden. Her gece annesini gördü — ölmüş annesini, onu adıyla çağıran, "Acıktım, oğlum, beni doyur," diyen. Üçüncü gece, uykusunda kalktı; uyanık değildi ama gözleri açıktı. Sandığın zincirlerine yürüdü ve onları çözmeye başladı. Parmakları kendi başına çalışıyordu. Gözlerinden yaş akıyordu.
 
-Onu yakaladıklarında direnmedi. Sadece, "Annem aç," dedi. "Onu doyurmam lazım." Kimse onu cezalandırmadı. Çünkü herkes biliyordu: o zinciri açan el, onun eli değildi tam olarak. Ertesi gün muhafızı geri gönderdiler — sağ, ama bir daha asla aynı olmayan biri olarak. Bu da bir bedeldi. İlk bedellerden biri.
+Onu yakaladıklarında direnmedi. Sadece, "Annem aç," dedi. "Onu doyurmam lazım." Kimse onu cezalandırmadı. Muhafız uyandığında, gördüğü şeyin bir rüya olduğunu unutmuş gibiydi.
+
+Sabah muhafız kendisinin hain sayılacağından korkuyordu. Tüccar ona ertesi köye kadar yol azığı verdi.
+
+"Borç haneme mi yazacaksın?" diye sordu genç adam.
+
+"Yolda bırakılanın fiyatı olmaz," dedi tüccar. "Git."
+
+Genç adam gitmeyi seçti. Uzaklaşırken iki kez döndü; sandığa değil, arkadaşlarına baktı. Sonra geçidin ardında kayboldu. Mühürcüler bir muhafız eksilmişti. Onun nöbetini sırayla tutacaklardı. Bedel, bu sefer bir başkasının kanı değildi; kendilerine kalmış bir saat daha uykusuzluktu.
 
 Balmumunu her nöbet değişiminde yenilemeye başladılar. İşitmeyen birkaç muhafız da yol boyunca onlara katıldı. Ama dışarıdaki sesi duymamak yetmiyordu. Çünkü En-Nakar'ın sesi çoğu kez kulaktan değil, içeriden geliyordu.
 
@@ -44,13 +66,13 @@ Matematikçi ona baktı. Gözlerinde, sayıların hiç barındırmadığı bir �
 
 O gün, ölmeden önce, Lu Shen'e küçük bir papirüs parçası uzattı. Üzerinde tek bir kelime yazılıydı — kendi dilinde, ama altına başka dillerde de yazmıştı, sanki bu kelimenin her dilde söylenmesi gerektiğini biliyormuş gibi. Lu Shen sordu: "Bu ne?"
 
-Matematikçi cevap vermedi. Sadece gülümsedi — yolculuk boyunca ilk ve son kez. Sonra, o gece, zincirleri tutan iplerden birini kendi boğazına doladı.
+Matematikçi cevap vermedi. Sadece gülümsedi — yolculuk boyunca ilk ve son kez. O akşam yemek yemedi. Gece öldü; kendi yaşamına son vermişti. Ertesi sabah çırak, onun önünde boş duran hesap satırını buldu. Ne olduğunu anladı ama sayıyı oraya yazamadı.
 
 Lu Shen papirüsü katladı, cebine koydu. Kelimeyi okudu, ama matematikçinin neden onu bıraktığını o an anlayamadı. Yıllar sonra, dünyanın öbür ucunda, obsidyen bir odanın önünde, o papirüsü açıp masaya koyacaktı. Kelime şuydu: **isim.** Matematikçi, ölmeden önce, dördüncü mührü bırakmıştı — onlara değil, geleceğe.
 
 Eirene, cesedi toprağa vermeden önce adamın ellerine son kez baktı. Donmuş, açık parmaklara. İçinden, *Hesabın tuttu mu sonunda?* diye sordu. Cevap yoktu. Sadece on parmak vardı ve hiçbir denklem onları geri getiremezdi.
 
-O gece, Mühürcülerden biri yüksek sesle ağladı.
+Matematikçiyi gömdükleri gece Lu Shen'in çırağı yüksek sesle ağladı. Elinde, geçitte yazmayıp boş bıraktığı o eski şerit vardı. Bir parmakla işaret etti; matematikçi buraya hiçbir şey yazmamasını söylemişti. Şimdi bu boşluğa bakınca ustasını hatırlıyordu.
 
 Lu Shen, refleksle, "Ağlama," dedi. "Ağlarsan o kazanır."
 
@@ -58,7 +80,9 @@ Eirene karşı çıktı. İlk kez net, yüksek bir sesle konuştu:
 
 "Hayır. Ağlamak, onun dışında kalmaktır. Bizi yiyen gözyaşı değil — gözyaşını yutup öfkeye çevirmek. Ağla. Ama kimseyi suçlama. İşte o zaman dışarıda kalırsın."
 
-O geceden sonra, ağlamak serbest oldu.
+Lu Shen cevap vermedi. Eirene, astronomun kardeşini gömdükleri günü düşündü; adamın adını söyletmemişti. O gün buna bir kural demişti. Şimdi, o kuralın kimin acısını koruduğundan emin değildi.
+
+Çırak sustuğunda değil, ağlaması bittiğinde rahatladı. Lu Shen onun yanında oturdu. O geceden sonra, ağlamak serbest oldu.
 
 Yalnızca fısıltı yasaktı.
 
