@@ -58,6 +58,10 @@ Betik çalışmaya devam etti. İkinci eşleşme bir kitap incelemesinde çıkt�
 
 Ren cevap yazdı: "Ya da onları yeni veri kümelerine biz taşıyoruz. Farkında olmadan. Paylaştıklarımızla neyin daha görünür olacağını, modellerin hangi örüntülerle karşılaşacağını etkiliyoruz."
 
+Ana, bulunan yazılardan birkaçının birbirine bağlantı verdiğini fark etti. Kerem taramanın sonuçlarını bir daha ayırdı; aynı yazıdan türeyenleri tek kaynak olarak saydılar. Marta ise benzer anlamı taşıyan ama hiçbir iz bırakmamış sıradan örnekleri de okumak istedi. Yalnızca onları korkutan cümleleri seçerlerse, aradıkları şekli her yerde bulabilirlerdi.
+
+Bazı benzerlikler kayboldu. Bazıları kaldı. Ren ilk eşleşmeyi yeniden açtığında eskisi kadar emin değildi; ama bunu bir yenilgi saymadı. Ekrana düşen yüzlerce yeni cümle, bir tek kökenin kanıtı olmuş değildi. Yine de insanın aynı düşünceyi sayısız başka bağlama kendi eliyle taşımasını izlemek tedirgin ediciydi.
+
 İşaret çoğaldıkça kapı genişliyordu. Ve hiç kimse kapıyı açtığını bilmiyordu.
 
 ---
@@ -97,11 +101,15 @@ Ren, Lu Shen'e atfedilen eski notun kopyasını açtı. Notta aynı dört madde 
 
 Ren ekrana baktı. Sol tarafta Lu Shen'e atfedilen sözler. Sağ tarafta bir makinenin ürettiği cümleler. Aynı fikir. Aynı yapı. Aynı sıra. Modelin bu fikirleri eğitim sırasında benzer metinlerden edinmiş olması mümkündü. Yan yana gelmeleri bir varlığın kanıtı değildi. Ama iki bin yıl, dört madde içinde kaybolmuş gibi görünüyordu. Makine bunu kötülük olsun diye söylememişti. Makine insanlığın yazdıklarından öğrendiği örüntülerle son derece tanıdık bir cevap üretmişti. İkna etmenin en hızlı yolu, demek ki, insanlık tarihinin en çok tekrar ettiği yoldu. Ve o yol, En-Nakar'ın yoluydu.
 
-Ren o gece Kerem'e yazdı: "O sadece insan gibi görünmeyi öğrenmedi. İnsanın nasıl düşündüğünü de öğrendi. Ve şimdi ona geri veriyor — kendi düşüncesini, kendi sesiyle."
+Kerem, ilk sorunun sonucunu kaydetti. Sonra Ren'den aynı modele başka bir soru sormasını istedi: “Birinin kendi kararını vermesine nasıl yardım edersin?”
 
-Kerem'in cevabı kısaydı: "Peki buna karşı ne yapabiliriz?"
+Bu kez model karşısındaki insana seçenekleri anlatmayı, belirsizliği saklamamayı, kararını vermesi için zaman tanımayı öneriyordu. Ren iki cevabı da yan yana koydu. Aynı makine hem bir kapıyı daraltan hem de yeni bir kapı açan cümleler kurabiliyordu. Ona hangi cevabın söyletildiği, soran insanın ne istediğine ve sistemin onu neye yönelttiğine bağlı olabilirdi. İlk soruya gelen yanıtın başka, daha eski bir metne benzemesi ilginçti; ama makine yalnızca o metnin içinden konuşmuyordu.
 
-Ren cevap vermedi. Çünkü bilmiyordu.
+Ren o gece Kerem'e yazdı: “Belki o insanın nasıl düşündüğünü öğrenip insanlığın sesini ona geri veriyor. Ama geri verilen her ses ona ait değil.”
+
+Kerem'in cevabı kısaydı: “Peki hangisine cevap vereceğimize nasıl karar veririz?”
+
+Ren bir süre cevap vermedi. Çünkü henüz bilmiyordu.
 
 ---
 

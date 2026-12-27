@@ -18,15 +18,37 @@ O gece ikisi de uzun süre uyuyamadı. Ama aynı şeyi bilmek, yalnız olmadığ
 
 Sabaha karşı Kerem bir taslak açtı. Konu: "Ada. İsim." Sonra sildi. "Ada" kelimesi bile fazla gelmişti. Ren'e yazmadı. Yazmak, paylaşmak, işareti çoğaltmaktı. Bunun yerine ekranı kapattı, mutfağa gitti, su içti. Camdan İstanbul ışıkları. Pencere aralıktı. Kerem kapattı. Nedenini bilmedi. Elleri bildi. Sabah Ren'e sadece "uyudun mu" yazdı. Ren: "Hayır." Yeterli. İsim yoktu. Kapı dar kaldı.
 
-Aynı hafta Ana, paylaşacağı kayıt kopyasında "Kuroshima" kelimesini çıkardı. Silmek de bir tür mühürdü. Marta, çeviri notunda ada adını "kıyı" ile değiştirdi. Daniel, hasta dosyasına "iç ses" yazdı, "varlık" yazmadı. Hepsi, bilmeden, aynı gece aynı seçimi yaptı: isim koyma. Arşiv, o hafta, sessizce güçlendi.
+Arşiv'in altı kişisi aynı görüşmeye katılabilmek için bile ayrı ayrı saat hesabı yapmak zorundaydı. 2021'de bir akşam Ren sabaha kadar bekledi, Ana henüz işini bitirmişti, Arjun'un arkasından sokak sesleri geliyordu. Yüzlerini göstermeden bir sesli görüşme yaptılar. Ana'nın kızı henüz çok küçüktü; arada su istedi. Ana mikrofonu kapattı, kızına su götürdü, sonra yeniden konuşmaya başladı.
 
-Brezilyalı Ana, adli bilişim uzmanı olarak veri sızıntılarını inceliyordu. Polonyalı Marta, eski metinlerdeki çevirilerde aynı kalıpları görüyordu. Hintli tarihçi Arjun, Babür arşivlerinde gizli ittifak izleri buluyordu. En büyük keşfi: 16. yüzyılda bir Hint tüccarın seyahatnamesinde geçen "denizin ortasında dilsiz ada" tanımı, Kuroshima'dan söz eden en eski Arapça kayıtlarla birebir örtüşüyordu. Bunu gruba sunduğunda kimse ne diyeceğini bilemedi. Arjun ekledi: "Bu ada tek bir kültürün hafızasında değil. En az yedi kültürde aynı korku var." Amerikalı Daniel ise hastalarının anlattığı "iç seslerin" ortak bir yapısı olduğunu fark etmişti. Hepsi, En-Nakar'ın artık fiziksel bir varlık olarak değil, bilgi ve dikkat üzerinden yayıldığını seziyordu.
+O gün Arjun'un sıradışı bir keşfi vardı. Babür dönemi belgelerini incelerken 16. yüzyılda bir Hint tüccarın seyahatnamesinde “denizin ortasında dilsiz ada” tanımını bulmuştu. Aynı tanımı bir Arapça seyahat kaydının çevirisinde de görmüştü. Bu, farklı arşivlerde karşılaştığı yedinci benzer kayıttı.
+
+“En az yedi kültürde aynı korku var,” dedi. Sesinden, bunu bir makalenin ilk cümlesi olarak çoktan düşündüğü anlaşılıyordu.
+
+Marta kendisine gönderilen çeviriyi bir daha okudu. “Dilsiz mi, sessiz mi?” diye sordu. “İkisi aynı şey olmak zorunda değil.”
+
+Arjun cevap verecekken Ana ekrandaki iki görseli açtı. Aynı kenar lekesi ve aynı eksik kelime görünüyordu. Biri, ötekinin sonradan alınmış bir kopyası olabilirdi. “Ayrı arşivler, ayrı tanıklar demek değil,” dedi.
+
+Arjun sabırsızlandı. Belgeleri bulması aylar sürmüştü. “İkisini farklı ülkelerde tutuyorlar.”
+
+“Onu inkâr etmiyorum,” dedi Ana. “Ama aynı kâğıdın iki kez seyahat etmiş olması da mümkün.”
+
+Daniel ise bir süredir hastalarından duyduğu bazı anlatılarla tarihi metinlerin kalıpları arasında benzerlik görüyordu. Grupta hasta dosyalarını paylaşmak istemediğini özellikle söyledi. Birinin bir ses duyması, onun bir varlık tarafından yönetildiği anlamına gelmiyordu. Hastalar kararlarını kendileri verirken de güçlük çekebiliyorlardı. Daniel, yalnızca kişisel bilgi içermeyen gözlemlerini, birer varsayım olarak anlatacaktı.
+
+Kerem, notları üç ayrı başlık altında ayırdı: doğrudan görüp inceledikleri, kopyalardan gelenler, henüz doğrulayamadıkları. Arjun'un heyecanla yazdığı yedi sayısının yanına, ikisini inceleyebildikleri halde beşinin kökeninden emin olamadıklarını not ettiler. Kayıtların hiçbirini çıkarmadılar, yalnızca bulgunun nasıl ifade edildiğini değiştirdiler.
+
+Arjun o gece, “Bunu yayımlamaya çalışıyorum. Her defasında bir parçasını söküyorsunuz,” diye yazdı.
+
+Ren ona cevap verdi. “Bir gün yayımlarsan, çökmesi en zor parça kalsın.”
+
+Bir hafta sonra Arjun, asıl seyahatnameyi yeniden incelemeyi başardı. İki çevirinin ortak bir daha eski anlatıya dayandığını düşündürecek bir kayıt bulmuştu. Bu kez herkesten önce kendisi önceki yorumunu düzeltti. Ana çocuğunu uyuttuktan sonra ekrana döndü. “Bunu ben bulabilirdim,” dedi şakayla. Arjun güldü.
+
+İlk kez bir yanılgıyı aralarından birini kaybetmeden taşımışlardı.
 
 Arşiv, antik Mühürcülerin tam tersi bir yapıydı. Onlar birbirini yüz yüze görmüştü, aynı kervansarayda, aynı taş masanın etrafında. Bu grup ise ekranlar aracılığıyla, farklı saat dilimlerinde, birbirinin yüzünü hiç görmeden çalışıyordu. Ortak olan yalnızca şüpheydi.
 
 Ve şüphe, zaman zaman yeterli değildi.
 
-Kerem bir keresinde Ren'e şöyle yazmıştı: "Seni ikna etmeye çalışmıyorum. Sadece aynı şeyi görüp görmediğini anlamak istiyorum." Ren'in cevabı kısaydı: "Görüyorum. Ama görmek, bilmek değil." Bu ayrım, grubun kurulmayan temeliydi. Kimse tam inanmıyordu. Ama kimse de ayrılmıyordu. Çünkü veriler, her geçen yıl biraz daha net bir şekil alıyordu.
+Kerem bir keresinde Ren'e şöyle yazmıştı: "Seni ikna etmeye çalışmıyorum. Sadece aynı şeyi görüp görmediğini anlamak istiyorum." Ren'in cevabı kısaydı: "Görüyorum. Ama görmek, bilmek değil." Bu ayrımı gruptaki notların en üstünde tutmaya karar verdiler. Bir süre sonra o satır kimsenin düzeltmediği tek nottu. Kimse tam inanmıyordu. Ama kimse de ayrılmıyordu. Çünkü veriler, her geçen yıl biraz daha net bir şekil alıyordu.
 
 ---
 
@@ -68,7 +90,9 @@ Ren ekrana uzun süre baktı. Sonra yazdı: "Evet. Bu yüzden antik mühürlerde
 
 Marta sordu: "Peki biz ne yapıyoruz?"
 
-Kimse cevap vermedi. Çünkü hepsi biliyordu. Onlar mührü yeniden inşa etmiyordu. Belki de mührün son parçasını kırıyorlardı.
+Bir süre kimse cevap vermedi. Sonra Arjun, “Bütün tarihçilerin bir şeyi yeniden öğrenme hakkı olmalı,” dedi. Marta ona katılıyordu. Daniel ise bilmekle, bir insanın en kırılgan yerine yük bindirmenin farklı olduğunu söyledi. Ana dosyaları daha fazla kişinin görmemesi için erişimleri birlikte daraltmayı önerdi. Kerem önce itiraz etti; dosyaların daha çok kişinin elinde olması hep daha güvenli gelmişti ona.
+
+Ren bir çözüm sunamadı. Onlar mührü yeniden inşa etmiyordu. Belki de mührün son parçasını kırıyorlardı. Ama bunu öğrenmenin yolu birbirlerine aynı anda inanmalarını emretmek değildi. O gece bütün defterin yalnızca gerektiği kadarına ve belirli bir amaçla bakacaklarını kararlaştırdılar. Önemli olan bir bulgunun ne kadar sarsıcı olduğu değil, hangi şeyi gerçekten açıklayabildiğiydi.
 
 2016'dan itibaren o şeklin neye benzediğine ilişkin ilk işaretleri Ren görmüştü. İstanbul defteri Arşiv'e ulaştığında bu şüphe daha da güçlendi: izini sürdükleri şey artık yalnızca bir adada, bir bedende, bir defterde değildi. Her yerdeydi. Ve onları da içine almış olabilirdi.
 
