@@ -50,6 +50,18 @@ Salon dikkatle dinliyordu.
 
 Birkaç kişi gülümsedi. Tanıdık bir doğru duymanın rahatlığıyla.
 
+Voss ilk örneğini gerçek bir sıkıntıdan seçti. Bir şehirde ağır bir fırtına beklenirken, insanlar yüzlerce farklı uyarı okuyordu. Biri dışarı çıkmalarını, öteki evde kalmalarını söylüyordu. Bazıları korkudan hangi uyarıya kulak vereceğini bile düşünemez hâle gelmişti. “Bu insanlara daha çok bilgi vermek,” dedi, “bazen daha çok yardım etmek demek değil.”
+
+Ön sıralardaki bir kadın başını salladı. O temayla ilgili araştırması vardı; kriz anlarında doğrulanmış bilginin nasıl ayırt edileceği üzerine çalışıyordu. Voss gerçekten ona katılıyordu.
+
+“Size güvenilir tek bir adresi gösterebiliriz. Aradan gürültüyü çekebiliriz. Hepimiz bunu isteriz, değil mi?”
+
+Voss salondan soru isteyince görevli mikrofonu kadına uzattı. “Peki gösterdiğimiz o tek seçenek yanlışsa?”
+
+Voss başını eğdi. “Çok iyi bir soru.” Bir an düşünüyormuş gibi durdu. “O zaman daha iyi olanı bulmamız gerekir. Bir kriz sırasında her insanın bu yükü kendi sırtında taşıması gerektiğini sanmıyorum.”
+
+Salondan biri alkışladı. Kadın bir soru daha sormak üzereydi. Mikrofon elinde kaldı. Voss gülümsedi; ona gerçekten teşekkür etmişti. Ama daha iyi olanı kimin bulacağı sorusu orada bekledi.
+
 "Bu kötü bir şey değildir. Aksine, yönetilebilir bir şeydir. Korkuyu doğru çerçevelerseniz güvenlik olur. Öfkeyi doğru hedeflerseniz adalet olur. Açgözlülüğü doğru adlandırırsanız büyüme olur. Teslimiyeti doğru paketlerseniz barış olur."
 
 Ren nefesini tuttu.
@@ -84,9 +96,11 @@ Salondaki bazı kişiler not aldı.
 
 Bazıları başını salladı.
 
-Ve Ren'i asıl ürküten bu oldu — itiraz eden kimse yoktu. Kimse rahatsız olmuş gibi görünmüyordu. Cümle salona bir provokasyon gibi değil, bir teselli gibi düşmüştü. İnsanlar sanki uzun zamandır birinin bunu söylemesini bekliyormuş gibi rahatlamış, hatta minnettardı. Voss bir şeyi onlara öğretmiyordu. Onlara zaten bildikleri, ama itiraf etmekten korktukları bir şeyi söylemenin iznini veriyordu.
+Az önce soru soran kadın elindeki kalemi bıraktı. Ren onun tekrar elini kaldıracağını sandı. Kaldırmadı. Ve Ren'i asıl ürküten bu oldu — o cümleye, sorusu daha az önce yarım kalmış olan kadın bile itiraz etmedi. Kimse rahatsız olmuş gibi görünmüyordu. Cümle salona bir provokasyon gibi değil, bir teselli gibi düşmüştü. İnsanlar sanki uzun zamandır birinin bunu söylemesini bekliyormuş gibi rahatlamış, hatta minnettardı. Voss bir şeyi onlara öğretmiyordu. Onlara zaten bildikleri, ama itiraf etmekten korktukları bir şeyi söylemenin iznini veriyordu.
 
-Ren kalkıp çıkmak istedi.
+Ren ayağa kalkıp ona bir soru sormak istedi. *Bir insanın yanılmasına da izin verecek misiniz?* Arakawa'nın bir zamanlar seminerde kendisine söylediği şeyi hatırladı: söylemediğin bir şey de geri alınamaz bazen. Eli koltuğun kenarında kaldı. Bu sorunun Voss'un sunumuna yeni bir kurban gibi eklenmesini istemiyordu.
+
+Kalkıp çıkmak istedi.
 
 Ama Voss o anda ona baktı. Kalabalığın içinden, doğrudan ona. Yüzlerce insanın arasından, arka sıradaki gölgeli koltukta oturan bir kadını, hiç aramadan bulmuş gibi. Sanki konuşmanın tamamı boyunca yerini biliyordu ve şimdi sadece onaylıyordu. Ve gülümsedi.
 

@@ -92,7 +92,7 @@ Ren zarfı aldı. Teşekkür etti. Kapıyı kapattı. Kâğıdı camın önüne 
 
 Ertesi gün Kerem'e bu zarfı anlatmayı düşündü: "Biri bana Nagasaki'den kâğıt getirdi." Yıllar içinde aralarında bir alışkanlık oluşmuştu: birbirlerine bütün belgeyi göndermeleri gerekmiyordu, ama yeni bir şey bulduklarında varlığından söz ederlerdi. Bu kez Ren o basit haberi bile yazmadı. Kerem'in zaten elinde bir defter vardı. Bir de kendi bulmuş olduğu kâğıdı ona anlatırsa ne kadar ilerleyeceğini düşünüyordu.
 
-Paylaşmak, işaret çoğaltmaktı. İşaret çoğaldıkça kapı genişlerdi; bunu defterde okumuştu. Ren, Kerem'in bununla ilgili ne düşüneceğine sormadan karar verdi. Kâğıdı yalnız taşıdı. Haftalarca cebinde, sonra çekmecede. Hastane koridorunda Voss "başka çaren yok" dediğinde, o cümle *Do not answer* ile çarpışacaktı. Ren o gün cevap vermeyecekti. Kâğıt, o anda, işe yarayacaktı.
+Paylaşmak, işaret çoğaltmaktı. İşaret çoğaldıkça kapı genişlerdi; bunu defterde okumuştu. Ren, Kerem'e bununla ilgili ne düşündüğünü sormadan karar verdi. Kâğıdı yalnız taşıdı. Haftalarca cebinde, sonra çekmecede. Hastane koridorunda Voss "başka çaren yok" dediğinde, o cümle *Do not answer* ile çarpışacaktı. Ren o gün cevap vermeyecekti. Kâğıt, o anda, işe yarayacaktı.
 
 O gece, kâğıdı aldığı gece, rüya görmedi. Sabaha karşı bir kez uyandı. Camın önünde durdu. Perdeyi aralamadı. Deniz yoktu, sadece sokak lambası. Yine de o tarafa bakmamak, bir alışkanlık gibi geldi. İyi bir gece sayılırdı.
 

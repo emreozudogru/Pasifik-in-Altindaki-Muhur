@@ -42,6 +42,12 @@ Voss, hastane koridorunun ucunda duruyordu. Üzerinde beyaz bir gömlek vardı. 
 
 "Onu kurtarabilirim," dedi Voss. Sesi yumuşaktı. Samimi. "Bu hastanenin en iyi kardiyoloğunu tanıyorum. Onu başka bir kliniğe nakledebilirim. Özel ekip. Özel ilaç. Bekleme listesi yok."
 
+Dosyayı açıp Ren'e içinde bir kliniğin adı, bir telefon numarası ve bir kabul belgesine benzeyen bir kâğıt gösterdi. Annesinin yaşını ve yattığı odayı biliyordu. Kâğıda başka yerdeki bir yatağın ayrıldığına ilişkin bir not düşülmüştü. Ren'in eli kendiliğinden dosyaya yaklaştı. Burada bir şey yapabileceği düşüncesi, bekleme salonundaki sandalyeden kalkmış gibi iyi gelmişti.
+
+"Kim verdi sana annemin dosyasını?"
+
+Voss buna cevap vermedi. "Şimdi kimin verdiği mi daha önemli, annenin o yataktan çıkması mı?"
+
 Ren konuşmadı.
 
 "Karşılığında," dedi Voss, "sadece durmanı istiyorum."
@@ -54,9 +60,9 @@ Ren konuşmadı.
 
 "Biliyorum," dedi Voss. "Ama annen yaşayabilir."
 
-Ren ona baktı. Voss’un yüzünde o eski, tanıdık gülümseme yoktu. Bu kez gerçekten teklif ediyordu. Gerçekten bekliyordu.
+Ren ona baktı. Voss’un yüzünde o eski, tanıdık gülümseme yoktu. Bu kez Ren'e, tutulabilir bir teklif yapıyormuş gibi görünüyordu. Gerçekten bekliyordu.
 
-Ve korkunç olan şuydu: Ren ona inanmak istiyordu. Bir telefon, bir imza ve yetmiş üç yaşındaki bir kadını kurtarma ihtimali. Voss buna güvence veriyordu. Bu kadar basit. Bu kadar ucuz. Tek yapması gereken durmaktı. Bırakmaktı. Unutmaktı. Hasta annesinin başında bekleyen, normal bir hayat yaşayan bir evlat olmak istiyordu.
+Ve korkunç olan şuydu: Ren ona inanmak istiyordu. Bir telefon, bir imza ve yetmiş üç yaşındaki bir kadını kurtarma ihtimali. Voss buna güvence veriyordu. Bu kadar basit. Bu kadar ucuz. Tek yapması gereken durmaktı. Bırakmaktı. Unutmaktı. Hasta annesinin başında bekleyen, normal bir hayat yaşayan bir evlat olmak istiyordu. Bir an, annesinin mahalle salonunda şarkı söylediği eski bir günü düşündü. Voss ona yalnızca yeni bir doktor önermiyordu. O günleri geri verebileceği bir gelecek gösteriyordu.
 
 Ve bir an — Ren bunu sonradan en çok kendine itiraf etmekten korktuğu an olarak hatırlayacaktı — bir an, evet demeyi düşündü. Çünkü makuldü. Kim annesini bir defter için feda ederdi ki? Hangi ahlak bunu haklı çıkarırdı? Voss ona kötü bir şey teklif etmiyordu. İyi bir şey teklif ediyordu — bir evladın annesini kurtarması. En karanlık seçenek değildi bu; en parlak seçenekti. Tuzak da buydu zaten.
 
@@ -74,7 +80,9 @@ Yine cevap yok. Yalnızca Ren'in nefesi, bir, iki, on.
 
 Voss başını eğdi. "İnat, bazen dindarlıktan beterdir." Gitti. Ayak sesleri koridorda inceldi, bitti.
 
-Ren yerinde kaldı. Elleri titriyordu. Cebinde telefon vardı; Voss'a ulaşıp "tamam" demek bir an sürerdi. Sürmedi. Bekleme salonundaki plastik sandalye soğuktu. Televizyonda sessiz bir haber akıyordu. Ren ekrana bakmadı. Bakmamak da, o gece, bir tür cevap vermemekti.
+Ren yerinde kaldı. Elleri titriyordu. Cebinde telefon vardı; Voss'a ulaşıp "tamam" demek bir an sürerdi. Sürmedi. Onun yerine yoğun bakımın kapısındaki hemşireye yaklaştı. Annesinin durumunu ve başka bir yerde tedavi edilmesinin yararı olup olmayacağını doktoruna sormak istediğini söyledi. Hekim, o anda yürütülen tedavinin ne olduğunu anlattı. Bir naklin kendi başına iyileşme garantisi olmadığını, annesinin durumunu bilen ekiple birlikte değerlendirilmesi gerektiğini söyledi. Ren dinledi.
+
+Önüne açılan bu kapıda mucize yoktu. Yalnız, yanılabileceklerini saklamayan insanlar vardı. Ren'in aradığı kesinliğin yerine bir saat daha, bir gece daha beklemek gerekiyordu. Bekleme salonundaki plastik sandalye soğuktu. Televizyonda sessiz bir haber akıyordu. Ren ekrana bakmadı. Bakmamak da, o gece, bir tür cevap vermemekti.
 
 Ren o gece hastaneden ayrılmadı. Bekleme salonunda oturdu. Sabaha karşı annesi uyandı. Hemşire Ren'i çağırdı. Annesi gözlerini açtı, Ren'i gördü, gülümsedi. "Yorulmuşsun," dedi. Sesi kısıktı. "Git biraz dinlen."
 
