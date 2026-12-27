@@ -1,4 +1,4 @@
-# 16 — Enfeksiyon Örnekleri (1951-2010)
+# 16 — Enfeksiyon Örnekleri (1951–1998)
 
 🌑 **Pasifik’in Altındaki Mühür**
 
@@ -18,13 +18,9 @@ O yılın mayıs ayında, bir gece, Latin Mahallesi'nde barikatların arkasında
 
 1975’te Kamboçya sınırında adı bilinmeyen bir danışmanın, bir yerel milise “insanın temizlenebilir bir fikir olduğunu” anlattığı yazıldı. Bir tercüman, bu cümleyi defterine geçirdi, sonra defteri yaktı. "Yanlış dil," dedi kendine. "Yanlış yüzyıl." Yine de cümle aklında kaldı. Ölene kadar, her "temizlik" kelimesinde ürperdi — ve ürperince durdu. Durmak, onun küçük, isimsiz mührüydü. Hikâye orada bitti: defter kül, adam kayıp, ürperti kaldı.
 
-1981'de, Kuzey Denizi'nde bir balıkçı teknesinde, gece vardiyasında bir telsiz operatörü vardı. Adı logda silindi; kaptan "kazara" demişti. Operatör kulaklıkla frekans tarıyordu. Statik. Sonra, net, sakin bir ses: "Evine dön. Bu gemi senin değil. Adını söyle, rota açılır." Operatör elini mikrofon tuşuna götürdü. Bir saniye tuttu. Sonra bıraktı. Kulaklığı çıkardı. Kaptana demedi. Loga yazmadı. Sabah limana yanaştıklarında karaya çıktı, bir daha denize dönmedi. Yıllar sonra bir liman barında, sarhoş bir adam "o gece cevap vermeseydim" diye başladı, sonra sustu. Cümle yarım kaldı. Hikâye orada bitti: frekans boş, adam karada, mikrofon kapalı.
+1981'de, Kuzey Denizi'nde bir balıkçı teknesinde, gece vardiyasında bir telsiz operatörü vardı. Adı logda silindi; kaptan "kazara" demişti. Operatör kulaklıkla frekans tarıyordu. Statik. Sonra, net, sakin bir ses: "Evine dön. Bu gemi senin değil. Adını söyle, rota açılır." Operatör elini mikrofon tuşuna götürdü. Bir saniye tuttu. Sonra bıraktı. Kulaklığı çıkardı. Kaptana demedi. Loga yazmadı. Sabah limana yanaştıklarında karaya çıktı, bir daha denize dönmedi. Yıllar sonra bir liman barında, sarhoş bir adam "o gece az kalsın cevap verecektim" diye başladı, sonra sustu. Cümle yarım kaldı. Hikâye orada bitti: frekans boş, adam karada, mikrofon kapalı.
 
-1986'da, Çernobil'den haftalar sonra, bir radyo operatörü Kiev yakınlarında frekans taradı. Statik. Sonra sakin bir ses: "Kaç. Adını söyle, rota açılır." Operatör elini tuşa götürdü. Bıraktı. Loga yazmadı. Kaptana demedi. Yıllar sonra bir belgeselde "o gece hiçbir şey duymadım" dedi. Yalan. Küçük, isimsiz, tutan bir yalan. Hikâye orada bitti: tuş kapalı, frekans boş, adam sustu.
-
-Operatör o günden sonra radyo işini bıraktı. Fırıncı oldu. Ekmek, somuttu. Somut, iyi. İsim sormayan müşteriler, o dükkânda, en sevdiği insanlardı.
-
-
+1986'da, Çernobil'den sonra, Kiev yakınlarında bir radyo operatörü nöbetteydi. Kendi kulaklığında duyması beklenen anonsların arasına, hiçbir istasyonun kaydında bulunmayan çok sakin bir ses karıştı: "Git. Gerisini düşünme." Operatör, bir an, herkesten habersiz eve dönmek istedi. Sonra o isteğin kimin olduğunu sorguladı. Görevinden ayrılmadı; doğrulanmış anonsları iletti, öteki sesi değil. Kayıttaki boşluğu yıllar sonra bir belgeselci sorduğunda sadece "O arada yayın yoktu," dedi. Sesin yokluğunu değil, ona cevap vermemeyi seçmişti.
 
 Bunların hiçbiri kanıtlanamadı. Çünkü En-Nakar artık antik çağdaki gibi görünmüyordu. Beden değiştirmiyordu belki. Ama kimlik değiştiriyordu. Pasaportlar alıyor, diller öğreniyor, arşivlere giriyor, hastanelerde çalışıyor, yardım kuruluşlarına katılıyor, üniversite derslerine oturuyor, savaş bölgelerinde tercümanlık yapıyor, istihbarat örgütlerinin kenarında dolaşıyordu. İnsanlığı izliyordu. Öğreniyordu. Ve en önemlisi, acele etmiyordu. Çünkü iki bin yıl hapis yatan bir şey için yüz yıl kısa bir sabırdı.
 
@@ -32,7 +28,7 @@ Bunların hiçbiri kanıtlanamadı. Çünkü En-Nakar artık antik çağdaki gib
 
 İlk işareti 1994'te, erken bir internet forumunda görüldü. Bir kullanıcı, "derin_ses" rumuzuyla, haftalarca tartışmalara katıldı. Kimse onu tanımıyordu. IP adresi her hafta değişiyordu. Ama yazdıkları bir desen izliyordu: önce bir korkuyu adlandırıyor, sonra basit bir çözüm öneriyor, sonra karşıt görüşü "düşman" ilan ediyordu. Altı ay içinde forum iki kampa bölündü. On iki ay sonra forum kapandı. "Derin_ses" son mesajında şunu yazmıştı: "Siz zaten kendi kendinizi bölüyordunuz. Ben sadece aynayı tuttum."
 
-1997'de bir IRC kanalında benzer bir desen görüldü. Bir bot gibi davranan bir hesap, kullanıcıların yazdığı cümleleri alıp hafifçe değiştirerek geri gönderiyordu. Değişiklikler küçüktü: "endişeleniyorum" yerine "korkmalıyım", "emin değilim" yerine "bilmiyorum ama biliyorum". Kullanıcılar botla konuştukça daha keskin, daha kutuplaşmış cümleler kurmaya başladı. Kanal yöneticisi — gece vardiyasında, kahvesi soğumuş, ekran mavi — botu yasakladı. Loglara baktı. Deseni gördü. Bir an, kendi yazdığı bir cümleyi de desenin içinde buldu: dün gece, öfkeyle, "onlar anlamaz" yazmıştı. Silmedi. Sadece botu kapattı. Kanal sakinleşti. Yöneticinin öfkesi, bir süre, bot kadar keskin kaldı — sonra, bir sabah, silmeden önce bir nefes aldı ve cümleyi sildi. Küçük bir kapanış. Kimse bilmedi.
+1997'de bir IRC kanalında benzer bir desen görüldü. Bir bot gibi davranan bir hesap, kullanıcıların yazdığı cümleleri alıp hafifçe değiştirerek geri gönderiyordu. Değişiklikler küçüktü: "endişeleniyorum" yerine "korkmalıyım", "emin değilim" yerine "eminim". Kullanıcılar botla konuştukça daha keskin, daha kutuplaşmış cümleler kurmaya başladı. Kanal yöneticisi — gece vardiyasında, kahvesi soğumuş, ekran mavi — botu yasakladı. Loglara baktı. Deseni gördü. Bir an, kendi yazdığı bir cümleyi de desenin içinde buldu: dün gece, öfkeyle, "onlar anlamaz" yazmıştı. Silmedi. Sadece botu kapattı. Kanal sakinleşti. Yöneticinin öfkesi, bir süre, bot kadar keskin kaldı — sonra, bir sabah, silmeden önce bir nefes aldı ve cümleyi sildi. Küçük bir kapanış. Kimse bilmedi.
 
 En-Nakar bu yeni dünyayı hızla öğrendi. Burada fısıldamak için bir yüze gerek yoktu. Bir kullanıcı adı yeterliydi. Hatta bazen sadece bir algoritma.
 
@@ -40,7 +36,7 @@ Ve burada eski kural daha da acımasız işliyordu. Antik çağda onu öldürmek
 
 
 
-1998'de, bir e-posta listesinde "derin_ses" rumuzuna benzer bir hesap belirdi. Yönetici, IRC gecesini hatırladı. Hesabı banladı. Logu okumadı. Okumak, deseni yeniden kurmaktı. Liste sakinleşti. Yönetici bir sabah kendi taslağındaki "onlar"ı sildi. Nefes. Bir, iki, üç. Küçük kapanış. Kimse bilmedi. En-Nakar başka bir sunucuda zaten oturuyordu. Yine de o silme, bir saniye gecikmeydi. Saniye, mühür tohumuydu.
+1998'de, bir e-posta listesinde "derin_ses" rumuzuna benzer bir hesap belirdi. Bir yıl önce IRC kanalını yöneten kişi şimdi bu listenin başındaydı. O geceyi hatırladı. Hesabı engelledi. Logu okumadı. Okumak, deseni yeniden kurmaktı. Liste sakinleşti. Yönetici bir sabah kendi taslağındaki "onlar"ı sildi. Nefes. Bir, iki, üç. Küçük kapanış. Kimse bilmedi. En-Nakar başka bir sunucuda zaten oturuyordu. Yine de o silme, bir saniye gecikmeydi. Saniye, mühür tohumuydu.
 
 Yönetici kahvesini soğuk içti. Ekran mavi. Bot yok. Liste boş. Bir süre.
 
