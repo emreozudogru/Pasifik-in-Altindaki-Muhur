@@ -8,7 +8,7 @@ Bundan sonra olaylar hızlı gelişti.
 
 Ama hızlı derken, gürültülü değildi. Bir bomba gibi değil. Bir buzulun erimesi gibi. Sessiz, kaçınılmaz, parça parça. Hiçbiri aynı anda olmadı. Her biri tek tek, sırayla, sanki birileri listeyi yukarıdan aşağıya okuyormuş gibi. Ve Ren sonradan fark etti ki, hepsi farklı yollarla baskı altına alınmıştı. Yine de çekilme kararı, görünüşte kendilerine aitti. Ren'e göre her birinin haklı bir nedeni vardı. En korkutucu kısmı buydu.
 
-Ren grubun mesaj akışını günlerce izledi. Önce mesajlar seyrekleşti. Sonra biri sustu, sonra bir başkası. Kimse "ayrılıyorum" demedi; sadece bir gün cevap vermez oldular. Ren onları suçlayamadı. Çünkü her ayrılma, dışarıdan bakıldığında makul bir karardı. Bir anne çocuğunu koruyordu. Bir akademisyen kariyerini kurtarıyordu. Bir hekim mesleğini savunuyordu. Hiçbiri korkak değildi. Hepsine hayatlarının en savunmasız yerinden dokunulmuştu. Bazılarına açık bir tehdit, bazılarına kendi içinden gelen bir fısıltı yetmişti.
+Ren grubun mesaj akışını günlerce izledi. Önce mesajlar seyrekleşti. Sonra biri sustu, sonra bir başkası. Kimisi bir tek mesajla ayrıldı; kimisi bir gün cevap vermez oldu. Ren onları suçlayamadı. Çünkü her ayrılma, dışarıdan bakıldığında makul bir karardı. Bir anne çocuğunu koruyordu. Bir akademisyen kariyerini kurtarıyordu. Bir hekim mesleğini savunuyordu. Hiçbiri korkak değildi. Hepsine hayatlarının en savunmasız yerinden dokunulmuştu. Bazılarına açık bir tehdit, bazılarına kendi içinden gelen bir fısıltı yetmişti.
 
 ---
 
@@ -16,7 +16,13 @@ Ren grubun mesaj akışını günlerce izledi. Önce mesajlar seyrekleşti. Sonr
 
 Ana ve kızı dışarıdayken eve biri girdi. Hırsızlar bilgisayarları almadı. Sadece eski not defterini götürdü. Yatak odasının duvarına bir cümle yazılıydı: "Bir sonraki sefere kızın da burada olacak." Yazı el yazısıydı. Mürekkep kurumamıştı. Kapı zorlanmamıştı. Alarm çalmamıştı. Sanki ev, içeri girene direnmemişti.
 
-Ana o gece ağlamadı. Arşiv grubuna tek bir cümle yazdı: "Kızımın yatağının başucunda tanımadığım bir adamın notu var. Bunun için çocuğumu riske atamam." Grubu sessizce terk etti. Bilgisayarını biçimlendirdi. Eski notları yaktı. Ertesi hafta işinden ayrıldı ve kızıyla birlikte taşındı. Yeni adresini kimseye vermedi.
+Ana o gece ağlamadı. Kızını yatak odasına sokmadı. Birkaç oyuncağını ve okul çantasını topladı. Kızı arkadaşının evinde kalıp kalmayacaklarını sordu. Ana, bir süre güvendikleri başka bir evde kalacaklarını söyledi. Çocuğuna duvardaki cümleyi göstermeden de onun güvende olmasını sağlayabilirdi.
+
+Kendi araştırmalarında binlerce kayıttan iz çıkarmıştı. Şimdi, evindeki duvarın karşısında, her şeyin işe yaramaz olduğunu hissetti. Yine de tehdidi bildirdi, bildiği kadarını görevlilere bıraktı. Kızının odasının fotoğrafını, oradaki yazıyı gruba veya internete yaymadı.
+
+Arşiv'e tek bir cümle yazdı: "Kızımın yatağının başucunda tanımadığım birinin notu var. Bunun için çocuğumu riske atamam." Kerem hemen cevap vermek istedi. Ana, onun daha çok bilgi istemesini bekledi. Ama Kerem sadece “Güvende misiniz?” diye sordu.
+
+Ana “Olacağız,” yazdı. Kızını o evden çıkarınca grubu sessizce terk etti. Eski çalışma kopyalarını artık yanında tutmak istemiyordu; soruşturma için gerekenleri ayırdıktan sonra araştırma notlarından vazgeçti. Ertesi hafta işinden ayrıldı ve kızıyla birlikte taşındı. Yeni adresini gruba vermedi.
 
 En büyük korkusu, kızının başına bir şey gelmesiydi. En-Nakar'ın gösterdiği şey tam da buydu. Açık tehdidin gücü, Ana'nın zaten her gün taşıdığı bir olasılığı yatağının başucuna getirmesindeydi. Ana hayatı boyunca o korkuyu taşımıştı, her anne gibi. Yapılan tek şey, o korkuyu bir cümleyle görünür kılmaktı. Ama aynı zamanda — Ana bunu kendine bile itiraf etmekte zorlanıyordu — araştırmadan ayrıldığı için rahatlamıştı. Yük gitmişti. Artık her gece o defterlerin yanında uyumak zorunda değildi. O rahatlama, en çok utandığı şeydi. Çünkü ona dışarıdan dayatılmamıştı. İçinden gelmişti. Korktuğu için değil — korkmaya izin verildiği için çekilmişti.
 
@@ -30,19 +36,35 @@ Onun düşüşü en sinsisiydi. Bir sabah, üniversite hesabından gönderilmiş
 
 **Daniel** — Amerikalı psikiyatrist. Otuz yıllık deneyim. En sakin, en rasyonel Arşiv üyesi.
 
-Daniel'in bir hastası vardı: genç bir yazılım mühendisi. Adam terapilere geliyor, "bir sesin" ona doğru kararlar verdiğini söylüyordu. Ses ona patronuna itaat etmesini, iş arkadaşlarına güvenmemesini, tasarruflarını tek bir yatırıma bağlamasını söylüyordu. Ses bağırmıyordu. Söyledikleri adama emir gibi gelmiyor, kendi aklına yatıyordu. Sanki sadece öneriyordu. Daniel, paranoid belirtilerin öne çıktığı bir şizofreni tanısıyla hastasını tedavi ediyordu.
+Daniel'in bir hastası vardı: genç bir yazılım mühendisi. Adam terapilere geliyor, "bir sesin" ona doğru kararlar verdiğini söylüyordu. Ses ona patronuna itaat etmesini, iş arkadaşlarına güvenmemesini, tasarruflarını tek bir yatırıma bağlamasını söylüyordu. Ses bağırmıyordu. Söyledikleri adama emir gibi gelmiyor, kendi aklına yatıyordu. Sanki sadece öneriyordu. Daniel, paranoid belirtilerin öne çıktığı bir şizofreni tanısıyla hastasını tedavi ediyordu. Duyduğu her sesi bir kötülüğün işareti olarak görmek ne mesleğine ne de hastasına adil olurdu.
 
-Sonra o hasta bir pazartesi sabahı kendini ofisinin tavanına astı. Daniel'in verdiği ilaçlar dolabın üstünde, hiç açılmamış hâlde duruyordu. Adamın son notu, Daniel'e hitaben yazılmıştı: "Ses sustu. Ama artık onu özledim."
+Bir görüşmede Daniel ona bu sesin neyi kolaylaştırdığını sordu.
 
-Daniel bu notu Arşiv grubuna göndermedi. Hasta gizliliği. Ama asıl sebep, notun altında kendi el yazısını görmüş gibi hissetmesiydi. Adamın intiharından iki gün önce Daniel, gruba yazdığı bir mesajda En-Nakar'ı "bilişsel enfeksiyon" olarak tanımlamıştı. Notun altında ikinci bir satır vardı: "Bilişsel enfeksiyon demiştiniz." Şimdi kendi yazdığı terim, ölü bir adamın notunda karşısına çıkıyordu. Sanki yazdığı her kelime, başka bir odada okunuyordu.
+Adam cevap vermeden önce gülümsedi. "Kararsız kalmıyorum. Eskiden bir kararın yanlış çıkmasından korkardım. Şimdi biri bana doğrusunu söylüyor."
 
-Daniel'i asıl çökerten o notun bir cümlesiydi: "Ses sustu. Ama artık onu özledim." Çünkü bu, bir hastalığın değil, bir bağımlılığın itirafıydı. O ses adama hiçbir zaman zorla bir şey yaptırmamıştı. Sadece ona, kendisi olmaktan daha kolay bir yol sunmuştu. Ve adam o yolu, en sonunda, özlemişti. Daniel otuz yıllık kariyerinde yüzlerce hasta görmüştü; ama ilk kez, hastalığın insandan ne aldığını değil, insana ne verdiğini düşündü. Bir efendi. Bir gerekçe. Karar verme yükünden kurtulmak. Belki de asıl hastalık buydu — ve belki herkes, az ya da çok, ona açıktı.
+“Yanlış çıkarsa?”
 
-Hastanın ölümünden sonra Daniel'in Arşiv'le hangi hasta bilgilerini paylaştığına ilişkin bir gizlilik soruşturması açıldı. Daniel hiçbir şey söylemedi. Savunma yapmadı. Çünkü suçlu olup olmadığından emin değildi. Otuz yıl boyunca insan zihninin karanlık odalarına girmiş, her seferinde ışığı yakıp çıkmıştı. Şimdi ilk kez, çıkamadığı bir odadaydı. Gruba "Bu paranoya olabilir," diye yazdı. Aslında yaşananların yalnızca kendi kuşkularından ibaret olduğuna inanmıyordu. Ama bilmek, kabul etmekten daha kolaydı. O da çekildi — bir hekim olarak değil, teşhis koyamadığı bir hasta olarak.
+“Ben vermemiş oluyorum.”
+
+Daniel o cevabı daha sonra çok kez hatırladı. Hastasına, yanılmanın ve karar değiştirebilmenin kendisinin hâlâ bir hakkı olduğunu anlatmaya çalışmıştı. O görüşmeden bir süre sonra adam sesin azaldığını söyledi. İlk gün bunu bir rahatlama sanmıştı Daniel. İkinci görüşmede adamın rahatlamadığını gördü. Onsuz yalnız kalmış gibi hissediyordu.
+
+Tedavi sürerken hasta kendi yaşamına son verdi. Daniel'in verdiği ilaçlar dolabın üstünde, hiç açılmamış hâlde duruyordu. Adamın son notu, Daniel'e hitaben yazılmıştı: "Ses sustu. Ama artık onu özledim."
+
+Daniel bu notu Arşiv grubuna göndermedi. Hasta gizliliği. Ama asıl sebep, notun altında kendi el yazısını görmüş gibi hissetmesiydi. Adamın ölümünden iki gün önce Daniel, Arşiv'e yazdığı bir mesajda En-Nakar'ı "bilişsel enfeksiyon" olarak tanımlamıştı. Notun altında ikinci bir satır vardı: "Bilişsel enfeksiyon demiştiniz." Bu ifadeyi hastasına söylediğini hatırlamıyordu. Başka bir yerden duymuş olabilirdi. Yine de kendi yazdığı terim, ölü bir adamın notunda karşısına çıkınca bütün ihtimalleri korkunun içinden düşünmeye başladı. Sanki yazdığı her kelime başka bir odada okunuyordu.
+
+Daniel'i asıl çökerten o notun bir cümlesiydi: "Ses sustu. Ama artık onu özledim." Çünkü ilk kez, bir insanın duyduğu sese duyduğu özlemi bu kadar açık okuyordu. Hastasının ölümünün nedenini tek bir cümleden çıkaramazdı. O sesin ne olduğunu da bilmiyordu. Ama hastanın kendisine anlattığı şeyi unutamıyordu: bir kararın sorumluluğunu bir başkasına bırakmanın rahatlığı. Bir efendi. Bir gerekçe. Yanılma yükünden kurtulmak. Böyle bir rahatlığın yalnızca hasta insanlara özgü olmadığını Daniel çok iyi biliyordu; o yüzden bu kadar korkuyordu.
+
+Hastanın ölümünden sonra Daniel'in Arşiv'le hangi hasta bilgilerini paylaştığına ilişkin bir gizlilik soruşturması açıldı. Daniel ilk gün hiçbir şey söylemek istemedi. Sonra bir meslektaşı, yıllarca birlikte çalıştığı hekim, ona soruşturmanın suçunu ilan etmek için değil, ne olduğunu öğrenmek için olduğunu hatırlattı.
+
+Daniel paylaşmış olduğu genel gözlemleri ve ilgili kayıtları yetkili incelemeye bıraktı; bunları Arşiv'e ya da kamuya açmadı. Hekim olarak nerede yanlış yapmış olabileceğini bilmek istiyordu. İnceleme henüz başlamışken bir yandan da başka bir araştırmanın içinde kalmak istemedi.
+
+Otuz yıl boyunca insan zihninin karanlık odalarına girmiş, her seferinde ışığı yakıp çıkmıştı. Şimdi ilk kez, çıkamadığı bir odadaydı. Gruba "Bu paranoya olabilir. Şu an ben tek başıma karar vermemeliyim," diye yazdı. Yaşananların yalnızca kendi kuşkularından ibaret olduğundan emin değildi. Ama bunları hastalarının hayatına daha fazla taşıyamazdı. O da çekildi.
 
 ---
 
-Arjun — Hintli tarihçi — sesini en son çıkaranlardandı. Ona ulaşan mesaj farklıydı: Delhi'deki evine, Babür döneminden kalma eski bir hançer bırakılmıştı. Hançerin kabzasında küçük bir kurşun parçası vardı. Bir tarihçi olarak anlamıştı: kurşun, mühürlerden biriydi — ağırlık tutar. Ve hançer, kendi alanından, kendi geçmişinden seçilmişti; sanki ona "senin bildiğin her şeyi ben de biliyorum" deniyordu. Arjun tehdidi anlamıştı. Gruptan vedasız ayrıldı. Ren onun daha önce paylaşmış olduğu son notta tek bir satır buldu: "Sessizlik bir silahtır. Bunu bana tarih öğretti."
+Arjun — Hintli tarihçi — sesini en son çıkaranlardandı. Ona ulaşan mesaj farklıydı: Delhi'deki evine, Babür döneminden kalma eski bir hançer bırakılmıştı. Hançerin kabzasında küçük bir kurşun parçası vardı. Bir tarihçi olarak anlamıştı: kurşun, mühürlerden biriydi — ağırlık tutar. Ve hançer, kendi alanından, kendi geçmişinden seçilmişti; sanki ona "senin bildiğin her şeyi ben de biliyorum" deniyordu. Arjun bunu bir tehdit olarak okudu. Hançerin hangi döneme ait olduğunu saptamak, bırakanın kim olduğunu açıklamıyordu; kendi mesleğinin sınırını biliyordu. Yine de, yıllardır ulaşmayı istediği özel bir koleksiyondan gelmiş gibi duran bu nesnenin evinde durması onu hem korkutuyor hem de meraklandırıyordu. Bir fotoğraf çekip herkese göstermeyi düşündü. Sonra, kaynak bulunmadığı sürece o nesnenin bir tarihsel belge olmadığını kendine hatırlattı.
+
+O gece evinde yalnız kalmadı. İncelemeyi bırakmak zorunda olduğunu bir yakınına söyledi. Tarihsel kayıtları yakmadı; doğrulamadığı nesneyi de kendi çalışmasının içine sokmadı. Gruptan vedasız ayrıldı. Ren onun daha önce paylaşmış olduğu son notta tek bir satır buldu: "Sessizlik bir silahtır. Bunu bana tarih öğretti."
 
 Kerem bir süre cevap vermedi. Sonra sadece şunu yazdı: "Ben devam edeceğim."
 

@@ -42,19 +42,27 @@ Bir gece, gruba yazmadan önce, Marta bir deney yaptı.
 
 Kendi e-postalarını, sahte olanları, bir dilbilimci gözüyle analiz etti. Saatlerce. Ve sonunda, tek bir şey buldu — çok küçük bir şey. Sahte cümlelerde, bir tek hata vardı. Marta'nın asla yapmayacağı bir hata: bir bağlaç yanlış yerde kullanılmıştı. Onun kulağına çarpan, tırmalayan bir yanlışlık.
 
-O an rahatlayabilirdi. *İşte ilk ipucu,* diyebilirdi. *Ben bu hatayı yapmam.* Belki kayıtları ayrıca inceletebilirdi.
+O an rahatlayabilirdi. *İşte ilk ipucu,* diyebilirdi. *Ben bu hatayı yapmam.* Ama bir insanın dilbilgisi hatası yapmayacağından bu kadar emin olmak, başka birinin söylediği cümleyi doğru olduğu için kabul etmek kadar tehlikeliydi.
 
-Ama yapmadı.
+Ertesi gün, güvendiği bir meslektaşına gitti. Ona sahte yazıların tamamını yeniden yollamadı. Bir bağlacın kullanımını kendi eski, zararsız yazılarındaki örneklerle karşılaştırabileceğini söyledi. Meslektaşı örneklere baktı. "Benzer bir ayrım var," dedi. "Ama bu, e-postayı kimin yazdığını ispat etmez."
 
-Çünkü o hatanın inceliğini başkasına gösterebileceğinden emin değildi. Kendini temize çıkarmaya çalışırken insanların onu, "bakın, ben daha iyi bir ırkçıyım, hatasız yazarım" diyormuş gibi anlayacağından korkuyordu. Tuzak buydu. İçinden nasıl çıkarsa çıksın, o cümlelerin bir parçası olacaktı. Onları çürütmek için bile, onları tekrar etmesi gerekecekti.
+Marta üniversiteden hesap kayıtlarının ayrı bir incelemede değerlendirilmesini istedi. Kendisine ait olmadığını söylediği iletileri yeniden yayımlamayacağını, incelemenin özel yürütülmesini istediğini yazdı. Sonra bir açıklama hazırladı: “Bu ifadeleri yazmadım. Onları savunmuyorum. Kendi adıma yapılan bir işlemin incelenmesini istedim.”
+
+O kadar. Bir basın açıklaması yapması, karşıtlarını susturması, kim olduğunu ispat etmesi için öneriler geldi. Kendi adını korumak için sahte cümlelerle tekrar tekrar yan yana görünmesi gerekiyordu. Bir kez daha ekranda yanlış yerdeki bağlacı gördüğünde, insanların onu "bakın, ben daha iyi bir ırkçıyım, hatasız yazarım" diyormuş gibi anlayacağından korktu.
+
+Meslektaşı, “Yapmadığın bir şeyi kabul etmek zorunda değilsin,” dedi. Marta başını salladı. Ama kendisiyle ilgili bir iddiayı her yerde çürütmeye çalışmak zorunda da değildi. Onları çürütmek için bile sahte cümleleri tekrar etmesi gerekecekti. Bunu yapmamayı seçti.
 
 İşaret çoğaldıkça kapı genişler. Marta bunu Kerem'in mesajından biliyordu. Şimdi etinde öğreniyordu.
+
+Ren'e uzun bir mektup yazdı. Sahte cümleleri içine koymadı; yaşananları, bağlacı ve incelemeye neyi bıraktığını anlattı. Ama sonunda kendi gözleminden kuşku duyduğunu, bunun onu tükettiğini de yazdı.
 
 Gruba kısaca yazdı: "Belki biz yanlış okuduk." Sonra bilgisayarını kapattı.
 
 Bu bir teslimiyetti, evet. Ama aynı zamanda — Marta yalnızca kendine itiraf edebildi bunu — bir tür mühürdü de. Beslememeyi seçmişti. Savaşmayı değil, susmayı. Kaçmak gibi görünüyordu. Belki de öyleydi. Ama belki de, o çok eski cümlenin dediği şeydi: *onu hapsetmek isteyen önce kendini susturur.*
 
-Marta akademiyi bıraktı. Bir köye taşındı. Bir daha hiçbir şey yayımlamadı.
+İnceleme açık bir fail ortaya çıkaramamıştı. Bazı meslektaşları onun başvurusuna saygı gösterdi; bazıları verilen açıklamayı bile okumadı. Marta bir süre daha sınıfa dönmeyi denedi. Öğrencilerden birinin soru sorarken elindeki telefondan sahte iletilere baktığını görünce anlatacağı bütün ders aklından silindi. Kendi sesinin yerini savunması almıştı.
+
+Sonunda akademiyi bıraktı. Bir köye taşındı. Bir daha hiçbir şey yayımlamadı.
 
 Köyde, kiralık evin denize bakan penceresi vardı. İlk gece araladı. Rüzgâr tuz getirdi. İçinden bir cümle geldi, kendi üslubuyla, o sahte e-postaların tonunda: "Görüyorsun ya, sen de." Marta perdeyi çekti. Çivi buldu, panoyu değil, kalın bir örtüyü tutturdu. Sabah bakkal sordu: "Neden karanlık?" Marta omuz silkti. "Uyuyorum." Yalan. Her gece, o tarafa bakmamayı seçti. Bir ay sonra, köyde kimse sormaz oldu. Alışkanlık, başkasının da panosu gibi, bulaşıcı değildi; sadece onundu.
 
@@ -64,6 +72,8 @@ Yıllar sonra, kimin dağıttığını bilmediği küçük bir kâğıt eline ge
 
 Marta o kâğıdı sakladı. Örtünün yanındaki rafta, tozun altında. Ve ilk kez, uzun zamandır ilk kez, rahat bir nefes aldı. Perdeyi açmadı. Açmaya gerek yoktu. Sabah kahvesini karanlıkta içti. Dışarıda martı vardı. Sesini duydu, bakmadı. Bakmamak, o köyde, onun küçük zaferiydi.
 
-Kâğıdı raftan indirdi, okudu, geri koydu. Paylaşmadı. Paylaşmak, işaret çoğaltmaktı. Bakkal bir daha sormadı. Komşu "neden buradasın?" demedi. İyi. Marta kendini savunan kısa bir mektup yazdı ama göndermedi: "Ben yapmadım." Onu yayımlamanın bir başka tuzağa dönüşeceğinden korkuyordu. Mektubu yırttı. Parçaları sobaya attı. Kül. Örtü yerinde. Deniz sesi. Bakmadı. O köyde, isimsiz bir kadın, her sabah aynı seçimi yaptı: açmamak, cevap vermemek, adını koymamak. Zafer değildi. Mühürdü. Küçük. Tutuyordu.
+Kâğıdı raftan indirdi, okudu, geri koydu. Sonra üniversiteye sunduğu kısa itirazın kopyasını da bıraktı yanına. O cümleleri yazmamıştı. Bunu bilerek yaşamakla herkesi buna ikna etmeye çalışmak aynı şey değildi. İtirazın özel kayıtlarda kalmasına izin verdi, bir daha dünyanın önüne çıkarmadı.
 
-Kış geldi. Örtü kalınlaştı. Marta "uğursuz rüzgâr" demedi kimseye. Demek, ninni olurdu. Ninni, bazen, isimdi. Sustu. Kâğıt rafta. Toz. İyi.
+Kış geldi. Deniz tarafındaki örtü kalınlaştı. Bir sabah bakkalın okuldan dönen oğlu kapısını çaldı, ödevinde bir kelimenin nasıl kullanıldığını sordu. Marta kapıyı açtı. Çocuğun defterine baktı. Yanlış bağlaç kullanılmıştı; ilk anda elleri soğudu. Sonra ona nedenini anlattı. Çocuk kelimeyi yeniden yazdı. Bir daha sorduğunda doğruydu.
+
+Marta o gün bir makale yayımlamadı. Yalnızca bir çocuğa bir kelime öğretti. Deniz tarafındaki örtüyü açmadı, ama masayı avludan ışık alan tarafa yaklaştırdı. Zafer değildi. Bir kelimenin, eski sahibinin diline dönmesi kadar küçük bir şeydi.
