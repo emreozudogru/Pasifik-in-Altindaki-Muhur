@@ -176,7 +176,7 @@ Lu Shen öne çıktı.
 
 Kan, obsidyen kapıya sürüldü. Sıcaktı; siyah taşın üzerinde bir an parladı, sonra koyulaştı. Diğerleri sırayla kendi kanlarından iz bıraktı. Mısırlı. Pers. Arabistanlı. Anadolulu.
 
-Eirene, tünelin ağzında bekleyen genç adamı gördü. Genç ellerine baktı; yeni gelenlerin yaptığı işi tekrarlamak istiyor gibiydi. Eirene ona başını iki yana salladı. İstemediği gibi, istediğini düşündüğü o biçimde de ondan bir bedel almayacaklardı. Buraya gelirken altı kişi bir yük kabul etmişti. Genç, adasında kalan hayatı korumak için gerekli olanı zaten yapmıştı. O gün onun eli eşiğe değmedi.
+Eirene, tünelin ağzında bekleyen genç adamı gördü. Genç ellerine baktı; yeni gelenlerin yaptığı işi tekrarlamak istiyor gibiydi. Eirene ona başını iki yana salladı. Eirene, gencin kendileriyle aynı bedeli ödemesine izin vermedi. Buraya gelirken altı kişi bir yük kabul etmişti. Genç, adasında kalan hayatı korumak için gerekli olanı zaten yapmıştı. O gün onun eli eşiğe değmedi.
 
 Her biri birbirinin gözüne baktı.
 

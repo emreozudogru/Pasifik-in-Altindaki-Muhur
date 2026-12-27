@@ -10,9 +10,11 @@ Sonra hastayı fark etti.
 
 Yanık koğuşunun en uzak köşesinde yatan bir adam. Japon görünüyordu ama tam değil; yüz hatları hiçbir yere ait değildi. Yanık yoktu üzerinde. Tek bir iz bile. Oysa onu enkazdan çıkarmışlardı, herkesin yandığı bir enkazdan. Kimse adını bilmiyordu. Konuşmuyordu — ne Japonca, ne İngilizce, ne başka bir dil. Sadece dinliyordu.
 
-İlk gün Warren ona aldırmadı.
+İlk gün Warren ona aldırmadı. O sabah daha önemli bir şey vardı. Baş hemşire Nakamura, bir hasta için ayrılan temiz çarşafı küçük bir çocuğa vermişti. Warren çarşafın öteki hastaya ait olduğunu söyleyecek oldu. Nakamura çocukla yatağın arasına elini koydu; çocuk titriyordu. “Bu, şimdi,” dedi az bildiği İngilizcesiyle. Sonra Warren'a ikinci bir çarşaf bulmak için sakladığı dolabı gösterdi.
 
-İkinci gün, baş hemşire Nakamura'nın garip davrandığını fark etti. Birkaç aydır birlikte çalıştığı, sakin, dirayetli bir kadındı. O sabah, küçük bir hata için genç bir hemşireyi herkesin önünde ağlattı. Sonra köşedeki adamın yanına gitti, eğildi, bir şey dinledi — ama adam konuşmuyordu — ve uzaklaştığında yüzünde Warren'ın daha önce hiç görmediği bir ifade vardı. Bir tür rahatlama. Sanki içinde yıllardır taşıdığı bir öfkeye, sonunda biri "haklısın" demişti.
+Bir süre sonra iki yatakta da temiz çarşaf vardı. Warren hemşirenin işini nasıl yaptığını biliyordu. Ölümü engelleyemediğinde bile bir insanın son birkaç saatini iyileştirirdi. Nakamura, hastaların isimlerini yazan kâğıtları gece nöbetinde kendi eliyle düzeltir, birinin adı yanlış yazılmışsa sorup öğrenirdi. Savaşta bir insana yapılabilen en az şey buydu; onu yanlış bir isimle bırakmamak.
+
+İkinci gün, baş hemşire Nakamura'nın garip davrandığını fark etti. Birkaç aydır birlikte çalıştığı, sakin, dirayetli bir kadındı. O sabah, eksik malzeme yüzünden genç bir hemşireye çıkıştı. Genç kadın, dolaptan istenen şeyi bulamamıştı; elde olmayan bir şeyi yerine koyması mümkün değildi. Nakamura bunu herkesten iyi biliyordu, haftalardır aynı eksiklikle çalışıyordu. Ama o sabah genç kadını herkesin önünde ağlattı. Bir süre gözlerini yumdu. Sonra köşedeki hastaya gitti, eğildi, bir şey dinledi — ama adam konuşmuyordu — ve uzaklaştığında yüzünde Warren'ın daha önce hiç görmediği bir ifade vardı. Bir tür rahatlama. Sanki içinde yıllardır taşıdığı bir öfkeye, sonunda biri "haklısın" demişti.
 
 Üçüncü gün, adam Warren'ın kendi adını biliyordu.
 
@@ -24,19 +26,27 @@ O gece Warren günlüğüne titreyen bir elle yazdı: *Bu adam konuşmuyor. Ama 
 
 Dördüncü gün, koğuş dağıldı.
 
-Önce morfin kayboldu. Bütün stok. Kayıtlara göre kimse almamıştı, ama yoktu. Sonra iki asker, hiç yoktan, birbirine girdi; biri ötekini "hep böyleydin, herkes biliyor" diye suçladı — söylediği şey doğruydu, ama yıllardır söylenmemiş bir doğruydu ve söylendiği an bir dostluğu bitirdi. Baş hemşire Nakamura istifa etti. Genç bir doktor, bir hastanın fişini "zaten kurtulamazdı" diyerek çekti — kimse emir vermemişti.
+Önce morfin kayboldu. Bütün stok. Kayıtlara göre kimse almamıştı, ama yoktu. Sonra iki asker, hiç yoktan, birbirine girdi; biri ötekini "hep böyleydin, herkes biliyor" diye suçladı — söylediği şey doğruydu, ama yıllardır söylenmemiş bir doğruydu ve söylendiği an bir dostluğu bitirdi. Baş hemşire Nakamura istifa etti. Warren onu gitmeden önce yakaladı. Elinde koğuştaki çocukların adları ve aileleri için bıraktıkları notların bulunduğu bir kâğıt vardı. Kâğıdı Warren'a uzattı, bir süre bırakmadı.
+
+"Ben artık burada kalırsam herkese zarar vereceğim," dedi. O kadar uzun süredir başkalarının acısını taşıyordu ki kendi acısını dile getirmeye utanıyordu. O adam, belki, ilk kez ona utanmak zorunda olmadığını söylemişti. Warren bu düşünceye karşı çıkamadı; kadının dinlenmeye ihtiyacı olduğunu görüyordu. Ama koğuşu terk etmesinin tek yolmuş gibi görünmesi, onu korkuttu.
+
+Nakamura kâğıdı bıraktı. "Şunları atmayın."
+
+Gitti. Genç bir doktor, aynı gün, “zaten kurtulamazdı” diyerek bir hastanın bakımıyla ilgilenmeyi bıraktı — kimse emir vermemişti.
 
 Warren bunların hepsinin merkezinde o sessiz adamı gördü. Ama adam hiçbir şey yapmıyordu. Yatıyordu sadece. Tavana bakıyordu. Ara sıra gülümsüyordu — bir şey duymuş gibi, hoşuna giden bir şey.
 
-Warren, ona yaklaştı. Tıbbi bir muayene bahanesiyle. Adamın gözlerine baktı: açık renk, neredeyse gri. Ve o an, Warren kendi içinde bir ses duydu. Kendi sesiydi, ama söylediği şey onun değildi: *Bu insanların hepsi zaten ölecek. Sen de biliyorsun. Onları kurtarmaya çalışmak, acılarını uzatmaktan başka işe yaramıyor. Merhametli olan, çabuk bitirmektir. Elindeki şırıngayla, bu gece, onun acısını bitirebilirsin.*
+Warren, ona yaklaştı. Tıbbi bir muayene bahanesiyle. Adamın gözlerine baktı: açık renk, neredeyse gri. Ve o an, Warren kendi içinde bir ses duydu. Kendi sesiydi, ama bu kez o ses, aylardır cevabını aradığı bir soruya son derece sakin bir karşılık veriyordu: *Bu insanların hepsi zaten ölecek. Onları kurtarmaya çalışmak, acılarını uzatmaktan başka işe yaramıyor. Merhametli olan, çabuk bitirmektir.*
 
 Warren'ın elinde gerçekten bir şırınga vardı. Ne zaman doldurduğunu hatırlamıyordu.
 
 Adam ona bakıyordu. Bekliyordu. Yüzünde ne emir vardı ne baskı. Sadece sabır. Sanki Warren'ın ne yapacağını çoktan biliyordu ve sadece doğrulanmayı bekliyordu.
 
-Warren şırıngayı yere bıraktı.
+Warren şırıngayı tepsinin üzerine bıraktı.
 
-Elleri titriyordu. Geri çekildi. Ve hayatında ilk kez, bir hastadan korktuğu için değil, kendinden korktuğu için bir koğuştan kaçtı. Çünkü o ses — o "merhamet" sesi — bir an için, çok kısa bir an için, ona kendi sesi kadar makul gelmişti.
+Elleri titriyordu. Geri çekildi. Koridorda genç hemşireyi gördü. Nakamura'nın o sabah ağlattığı kadındı. Ona, koğuştaki hastaları bir süre devralacak bir doktor bulmasını istedi. "Bu gece yalnız karar vermemeliyim," dedi. Kadın önce anlamadı. Sonra gözlerine baktı, başını salladı.
+
+Warren hayatında ilk kez bir hastadan değil, kendi verebileceği karardan korkuyordu. O ses — o "merhamet" sesi — bir an için, çok kısa bir an için, ona kendi sesi kadar makul gelmişti. Merhametli bir doktor olmayı istiyordu. Ama az önce, merhamet adına verebileceği kararı tek başına vermemek, o güne kadar yaptığı en zor iş olmuştu.
 
 ---
 
@@ -62,7 +72,13 @@ Gemi açık denize çıkınca küpeşteye dayandı. Bir yolcu "Nagasaki'den misi
 
 Kilisede oturdu, ilahiye katılmadı. Dudakları kıpırdamadı. Komşu fısıldadı: "Ellis, iyi misin?" Warren başını salladı. Evet. Yalan. O gece çekmecede kâğıdı çevirdi. *Pain is the common language of man.* Alt satırı henüz yoktu; torunu sonradan *Do not answer* yazacaktı ya da Warren kendisi, bir gece, soluk mürekkeple. O 1952 gecesinde Warren sadece baktı. Telefona uzanmadı. Kimseyi aramadı. Cevap, o evde, kapalı bir çekmeceydi.
 
-Sabah torunu "büyükbaba" diye seslendi. Warren "efendim" demedi. Sadece el salladı. Çocuk güldü. Warren mutfakta kahve demledi, içmedi. Soğudu. Yine de demlemek, bir düzen tutmaktı. Kâğıt çekmecede kaldı. Dünya, o sabah, bir milim daha yavaştı.
+Sabah torunu “büyükbaba” diye seslendi. Warren bir an korkuyla doğruldu. Çocuk kapının önündeydi; pencerede tıkırtı olduğunu söylemeye gelmişti. Warren onunla birlikte pencereye yürüdü. Bir ağaç dalı camı çiziyordu. Çocuk rahatladı. “Korkmuş muydun?” diye sordu Warren.
+
+“Evet.”
+
+“İyi ki geldin,” dedi dedesi.
+
+Çocuk bahçeye çıktı. Warren kahvesini demledi, içmedi. Dün gece kendi korkusunu kimseye söylememişti. Torununa söylediği bu basit sözün, kendisi için ne kadar zor olduğunu o sabah anladı. Kâğıt çekmecede kaldı.
 
 Emekli olduğunda, raporlarını, günlüklerini, savaş anılarını yaktı — hepsini. Ama o kâğıdı yakmadı. Çünkü onu yakmak, ona dokunmak, onu düşünmek bile, o sesi geri çağırıyordu. En iyisi, onu bir çekmecede unutmaktı. Unuttu — ya da unuttuğunu sandı. Ölüm döşeğinde, hemşire elini tutarken, Warren bir kez fısıldadı: "Cevap verme." Hemşire "ne?" diye sordu. Warren gözlerini kapadı. Daha konuşmadı.
 
