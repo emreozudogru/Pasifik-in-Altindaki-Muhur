@@ -114,6 +114,6 @@ Ren bir çözüm sunamadı. Onlar mührü yeniden inşa etmiyordu. Belki de müh
 
 2016'dan itibaren o şeklin neye benzediğine ilişkin ilk işaretleri Ren görmüştü. İstanbul defteri Arşiv'e ulaştığında bu şüphe daha da güçlendi: izini sürdükleri şey artık yalnızca bir adada, bir bedende, bir defterde değildi. Her yerdeydi. Ve onları da içine almış olabilirdi.
 
-Defteri incelemekten yoruldukları bir gece, Kerem bir grup mesajı taslağı açtı: "Arkadaşlar, ada gerçek." Sildi. Yerine: "İyi misiniz?" Yeterli. Ana "iyiyim" dedi. Marta "uyuyorum" dedi. Daniel yazmadı. Ren "görüyorum" yazmadı bu kez. Sadece emoji yok, metin yok, okundu bilgisi kapalı. Grup, o gece, isimsiz bir şekilde güçlendi: kimse adayı adlandırmadı. Kapı dar kaldı. Sabah Kerem kahve demledi, içmedi. Soğudu. Düzen, bu kadardı.
+Defteri incelemekten yoruldukları bir gece, Kerem bir grup mesajı taslağı açtı: "Arkadaşlar, ada gerçek." Sildi. Yerine: "İyi misiniz?" yazdı. Ana "iyiyim" dedi. Marta "uyuyorum" dedi. Daniel o gece cevap vermedi.
 
-Ren aynı sabah defterine *ada* yazmadı. Yazmak, çoğaltmaktı. Boş satır bıraktı. Boş, bazen, en dürüst nottu.
+Ren aynı sabah defterine *ada* yazmadı. Boş satır bıraktı. Boş, bazen, en dürüst nottu.

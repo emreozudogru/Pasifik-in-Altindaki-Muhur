@@ -40,8 +40,6 @@ En-Nakar bu yeni dünyayı hızla öğrendi. Burada fısıldamak için bir yüze
 
 Ve burada eski kural daha da acımasız işliyordu. Antik çağda onu öldürmek isteyen, onu beslerdi; çünkü öldürmek için önce onun gibi düşünmek gerekirdi. Modern çağda ise onu *ifşa etmek* onu besliyordu. Her uyarı paylaşımı, her "dikkat edin" başlığı, her öfkeli çürütme — hepsi onun adını biraz daha büyütüyordu. İnsanlar canavarı göstererek canavarı çağırdıklarını bilmiyordu. İşaret çoğaldıkça kapı genişliyordu. Ve hiçbir çağda, kapı bu kadar çok elin altında olmamıştı.
 
-1998'de, bir e-posta listesinde "derin_ses" rumuzuna benzer bir hesap belirdi. Bir yıl önce IRC kanalını yöneten kişi şimdi bu listenin başındaydı. O geceyi hatırladı. Yeni iletiden küçük bir parçayı eski özel kayıtta tuttuğu örnekle karşılaştırdı. Benzerliği gördü, gönderenin aynı kişi olduğuna dair bir hüküm vermedi. Hesabı engelledi. İletiyi listeye yeniden yollamadı. Liste sakinleşti. Yönetici bir sabah kendi taslağındaki "onlar"ı sildi. Nefes. Bir, iki, üç. Küçük kapanış. Kimse bilmedi. En-Nakar başka bir sunucuda zaten oturuyordu. Yine de o silme, bir saniye gecikmeydi. Saniye, mühür tohumuydu.
-
-Yönetici soğumuş kahvesini içti. Ekran maviydi. Liste, bir süreliğine sakindi.
+1998'de, bir e-posta listesinde "derin_ses" rumuzuna benzer bir hesap belirdi. Bir yıl önce IRC kanalını yöneten kişi şimdi bu listenin başındaydı. O geceyi hatırladı. Yeni iletiden küçük bir parçayı eski özel kayıtta tuttuğu örnekle karşılaştırdı. Benzerliği gördü, gönderenin aynı kişi olduğuna dair bir hüküm vermedi. Hesabı engelledi. İletiyi listeye yeniden yollamadı. Liste sakinleşti. En-Nakar başka bir sunucuda zaten oturuyor olabilirdi. Ama o liste, bir süreliğine sakindi.
 
 1999'da Tokyo'da bir akademisyen eski bir sandıkla karşılaştığında, En-Nakar çoktan hazırdı.

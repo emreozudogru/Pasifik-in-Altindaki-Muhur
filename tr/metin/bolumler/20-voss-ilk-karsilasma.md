@@ -136,10 +136,8 @@ Telefon yine titredi. Aynı bilinmeyen numara. Ren bildirime baktı ama açmadı
 
 Arkasına bakmadı.
 
-Bakmak, görülmek demekti. Ve artık görülmüştü. Yine de cevap vermemişti. Küçük bir fark. O gece için yeterli. Metroya binmeden önce bir kez daha telefonuna baktı. Ekran karanlıktı. İyi.
+Bakmak, görülmek demekti. Ve artık görülmüştü. Metroya bindiğinde telefonunu kapattı.
 
-Metroda oturdu. Karşısındaki adam gazete okuyordu ya da öyle görünüyordu. Ren bakmadı uzun. Bakmak, tanışmak olurdu. İstasyon geldi. İndi. Sokakta rüzgâr. Evde çekmeceyi açtı, Warren'ın kâğıdına baktı, kapattı. *Do not answer.* Altına, bu kez, kendi eliyle tarih yazmadı. Tarih, iz. İz, bazen kapı. Çay demledi. İçmedi. Soğudu. Yine de demlemek, bir düzen. Telefonu kapattı. O gece başka bir mesaj görmedi. Yeterli.
+Evde çekmeceyi açtı. Warren'ın kâğıdına baktı. *Do not answer.* Arakawa'nın bıraktığı notlara o gece dokunmadı. Işığı kapatıp üçe kadar saydı.
 
-Yatmadan önce Arakawa'nın kendisine bıraktığı notların kutusuna baktı. Açmadı. Açmak, sormak olurdu. Sormak, cevap isterdi. Cevap, o gece, Voss'un gülümsemesine benzerdi. Ren ışığı kapattı. Koridorda ayak sesi. Durdu. Geçti. Nefes. Bir, iki, üç. Uyudu, yarım.
-
-Sabah mesaj yoktu. İyi. Ren bilerek Voss adını aramadı. Aramak, tıklamaktı. Ofise gitti. Koridorda bir meslektaş "dün birini gördüm, seni soruyordu" dedi. Ren "kim?" demedi. Demek, kapı olurdu. Omuz silkti. "Yanlış kişi." Yalan değildi. Tam da değildi. Öğleye kadar ekran karanlık. *Do not answer* çekmecede. Çay soğuk. Yarım saniye, defterde, hâlâ. Voss kazanmadı. Ren de. Sadece, isim söylemekte bir saniye gecikti.
+Ertesi sabah ofisin koridorunda bir meslektaşı ona konferansta birinin kendisini sorduğunu söyledi. Ren "kim?" demedi. Ama öğleye doğru Kerem'e bir mesaj yazmak üzere telefonu eline aldığında, o soruyu kendi kendine bir kez daha sordu.

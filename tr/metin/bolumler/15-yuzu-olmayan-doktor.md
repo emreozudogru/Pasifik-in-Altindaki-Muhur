@@ -80,7 +80,7 @@ Sabah torunu “büyükbaba” diye seslendi. Warren bir an korkuyla doğruldu. 
 
 Çocuk bahçeye çıktı. Warren kahvesini demledi, içmedi. Dün gece kendi korkusunu kimseye söylememişti. Torununa söylediği bu basit sözün, kendisi için ne kadar zor olduğunu o sabah anladı. Kâğıt çekmecede kaldı.
 
-Emekli olduğunda, raporlarını, günlüklerini, savaş anılarını yaktı — hepsini. Ama o kâğıdı yakmadı. Çünkü onu yakmak, ona dokunmak, onu düşünmek bile, o sesi geri çağırıyordu. En iyisi, onu bir çekmecede unutmaktı. Unuttu — ya da unuttuğunu sandı. Ölüm döşeğinde, hemşire elini tutarken, Warren bir kez fısıldadı: "Cevap verme." Hemşire "ne?" diye sordu. Warren gözlerini kapadı. Daha konuşmadı.
+Emekli olduğunda, savaş yıllarına ait kendi rapor kopyalarını, günlüklerini ve anılarını yaktı. Ama o kâğıdı yakmadı. Çünkü onu yakmak, ona dokunmak, onu düşünmek bile, o sesi geri çağırıyordu. En iyisi, onu bir çekmecede unutmaktı. Unuttu — ya da unuttuğunu sandı. Ölüm döşeğinde, hemşire elini tutarken, Warren bir kez fısıldadı: "Cevap verme." Hemşire "ne?" diye sordu. Warren gözlerini kapadı. Daha konuşmadı.
 
 Yıllar sonra, çok yıllar sonra, bir kadın o yakılmış günlüklerden kalma izleri arayacaktı. Adı Sato Ren olacaktı. Ve Warren'ın torunlarından biri — o masada sivrisinek yalanını duyan çocuk, artık yaşlı — ona sararmış, kenarları yanık bir kâğıt ve saklanan kurşun parçasını verecekti. "Bunları büyükbabam sakladı," diyecekti. "Nedenini bilmiyorum. Belki sen bilirsin."
 

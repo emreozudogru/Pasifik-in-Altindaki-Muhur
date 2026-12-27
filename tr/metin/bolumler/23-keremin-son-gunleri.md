@@ -78,12 +78,16 @@ Kayıt orada bitiyordu. Ren dinlerken çekmecedeki kâğıdı düşündü. Do no
 
 Kaydın yapıldığı günün ertesi günü havaalanı kayıtları, Kerem'in Bakü'ye uçtuğunu gösterdi. Bilet dijitaldi. Yüz tanıma geçmişti. Her şey tutarlıydı.
 
-Pasaportu ve kimlik kartı hâlâ evindeydi. Ve Kerem, hayatında bir kez bile uçağa binmemişti.
+Ren pasaportu ve kimlik kartını evinde görmüştü. Kerem kendisine hayatında bir kez bile uçağa binmediğini anlatmıştı.
 
-Ren o cümleyi defterine yazdı, sildi. Yazmak, kanıt biriktirmekti. Kanıt, bazen kapı olurdu. Bunun yerine pasaport fotoğrafına baktı. Kerem gülümsüyordu, eski bir gülümseme. Ren çekmeceyi kapattı. Telefon çalmadı. İyi. O gece pencereyi aralamadı. İstanbul ışıkları uzakta. Ren şifreyi çözdükten sonra kaydı yalnızca bir kez dinlemişti. Yeniden açmadı. Bir kez yetmişti. Cevap vermemek, bazen, ikinci kez basmamaktı.
+O gece tekrar kaydı dinlemeyi düşündü. Kerem'in söylediği son cümlenin başka ne anlama gelebileceğini arayacaktı. Sonra vazgeçti. Bir kez dinlemişti. En azından o sesi kendi zihninde yeniden tekrar ettirmemek, elindeki tek seçimdi.
 
-Sabah Ana yazdı: "Kerem'den haber?" Ren: "Yok." Yalan değildi. Video haber değildi; veda idi. Ana "tamam" dedi. Konu kapandı. Ren kahve demledi. İçmedi. Soğudu. Düzen, o sabah, bu kadardı.
+Sabah Ana yazdı: "Kerem'den haber?"
 
-Öğleye doğru Ren Kerem'in dairesine girmedi. Girmek, pasaportu yeniden görmek olurdu. Pasaport, evde, gülümseme. Video, bir kez dinlenmiş, yeter. Ana "polis?" yazdı. Ren: "Yeni bir şey yok." Polis, tutarlı hikâyeyi severdi; Ren sevmiyordu. Marta yazmadı. Daniel yazmadı. Grup seyreldi. Ren deftere *Bakü* yazmadı. Yazmak, yalanı çoğaltmaktı. Pencere kapalı. İstanbul tuz getirdi, uzak. Kerem'in son cümlesi: kahraman olma. Ren olmadı. Sadece, ikinci kez basmadı. Cevap vermemek, o öğle, bu kadardı. Kahve soğuk. Düzen, soğukta da işliyordu.
+Ren: "Yok." Yalan değildi, diye düşündü. Video haber değildi; veda idi.
 
-Telefon kapalı. Mesaj yok. İyi.
+Ana "tamam" dedi. Konu kapandı. Ren'in eli telefona gitti.
+
+Bir.
+
+İki yazacak kimse yoktu.

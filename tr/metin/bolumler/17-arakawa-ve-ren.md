@@ -66,7 +66,7 @@ Arakawa yüzüne baktı. Bir zamanlar ona yanılmanın o kadar tehlikeli olmadı
 
 Ren kâğıtlarını topladı. Arakawa'nın önceden anlattığı o şeyi, söylemediğin bir şeyin de bazen geri alınamadığını hatırladı. Hocası ona artık güvenmiyor muydu, yoksa onu kendisinden korumaya mı çalışıyordu? İkisi arasındaki farkı öğrenemedi. Ren sormayı bıraktı. Yıllar sonra, hastane koridorunda, o susuşun kendi ailesinin geçmişiyle bir ilgisi olabileceğini düşünecekti.
 
-O hafta Arakawa bir gece sandığı açtı, kapattı. Parmak izine bakmadı uzun. Bakmak, sormak olurdu. Sormak, cevap isterdi. Cevap, o dairede, henüz erken geldi. Perde kapalı kaldı. Komşu bir daha sormadı. İyi. Arakawa deftere yazdı: *Ren sormasın. Ben de cevap vermeyeyim.* Üstünü çizmedi bu kez. Çizmek, silmek, bazen iz bırakırdı. Sabah ofiste Ren'e baktı, selam vermedi. Selam da sesti, o sabah. Ren anladı ya da anlamadı. Sormadı.
+O hafta Arakawa sandığı açtı, kapattı. Parmak izine bir süre baktı. Ren'in sorusunu yeniden düşündü. Cevabını bilmiyor muydu, yoksa vermekten mi korkuyordu? Deftere yazdı: *Ren sormasın. Ben de cevap vermeyeyim.* Üstünü çizmedi bu kez. Ertesi sabah ofiste karşılaştıklarında Ren, hocasının yüzünde o eski “İyi”yi aradı. Bulamadı.
 
 2006'da, reddedilen başvurulardan sonra Arakawa, özel bir tekneyle adaya gizlice gitmeye karar verdi. Tekneye hangi gün bineceğini Ren’e söylememişti. Ona neyi söyleyip neyi saklayacağına artık karar veremiyordu. Bir e-posta taslağı açtı: "Ren, sandığı..." Sildi. Sandığı anlatmak, onu koştururdu.
 

@@ -153,10 +153,8 @@ Ren daha önce defalarca o mesaja "iki" diye cevap vermişti. Bu kez parmakları
 
 Kerem "tamam" dedi. Konu kapandı. Ren perdeyi çekti. Tokyo ışıkları çizgi. Forum başlığı aklında, tıklanmamış. Bir arkadaşın yalnızca sesini duymak istemesi başka bir şeydi elbette. O gece Ren iki şeyi de kapalı tuttu. Şimdilik, saat tiktak, kapı dar.
 
-Sabah Ana yine yazdı: "Sildiğimizi sandığımız şey geri gelebilir." Ren: "Belki." Sonra: "Yine de tıklama." Ana "anladım" dedi. İki kadın, ekranlar arasında, isimsiz bir kuralı tuttu. Forum boş kaldı. Bir süre.
+Sabah Ana yine yazdı: "Sildiğimizi sandığımız şey geri gelebilir." Ren: "Belki." Sonra: "Yine de tıklama." Ana “anladım” dedi.
 
-O "bir süre" içinde Ren bir arama geçmişi sildi: *Kuroshima.* Silmek, unutmak değildi; beslememekti. Kerem yazdı: "Bir şey mi var?" Ren: "Yok." Yalan değildi. Tıklanmamış başlık, yok gibiydi. Ana forumda dolaşmadı. Marta "ada" kelimesini notlarından çıkardı. Daniel hasta dosyasına "varlık" yazmadı. Hepsi, bilmeden, aynı sabah aynı seçimi tuttu. Ekranlar soğudu. Kapı dar. Ren kahve demledi. İçmedi. Soğudu. Düzen, bu kadardı. Forum bir daha açılmadı. Ya da açıldı, isimsiz, tıklanmadan öldü.
+O sabah Ren Voss'un adını aramadı. Ekran karanlık kaldı. Bir gece önce Kerem'in mesajında bıraktığı bir sayıyı düşündü. Bu kez iki yazmamıştı.
 
-Ren o gece Voss adını aramadı. Aramak, tıklamaktı. Tıklamak, kapıydı. Ekran karanlık kaldı.
-
-Sabah trafik. Saat tiktak. Kapı dar. Yeterli sandı. Yeterli değildi belki. Ama tıklamadı.
+Yeterli sandı. Yeterli değildi belki.

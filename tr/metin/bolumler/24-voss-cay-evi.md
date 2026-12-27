@@ -130,16 +130,12 @@ Kapı kapandı, ama sesini Ren duymadı. Şehir, sanki o gidince geri döndü; u
 
 Telefon titredi. Mesaj: *Düşündün mü?* Gönderen yok. Ren ekrana baktı. Parmakları klavyenin üzerinde asılı kaldı. Bir kelime yazabilirdi: Evet. Hayır. Anladım. Yazmadı. Mesajı sildi. Cihazı kapattı.
 
-Eve döndüğünde kaydı dinlediğinde sadece kendi nefesini duydu. Çay evinin sessizliğini, fincanın masaya konuluşunu, kapının kapanışını. Ve kendi nefesini, gittikçe hızlanan, sonra yavaşlayan, sonra bir yerde, iki nefes arasında, bir saniyenin yarısında, duraksayan nefesini. Voss'un sesi yoktu. Silinen mesaj da yoktu. İyi.
+Eve döndüğünde kaydı dinledi. Çay evindeki fincanın masaya konulduğu sesi, kapının kapanışını ve kendi nefesini duydu. Gittikçe hızlanan, sonra yavaşlayan, iki nefes arasında bir saniyenin yarısında duraksayan nefesini. Voss'un sesi yoktu. Silinen mesaj da yoktu.
 
-Gece, perdeyi aralamadı. Sokak lambası çizgi çizgi duvarda. Ren defterini açtı, *Do not answer* satırının altına Kerem'in Türkçe söylediği iki kelimeyi ekledi: *Cevap verme.* Yanına bir tarih yazdı. Çay evi gecesi. Sonra defteri kapattı. Uyudu. Rüyasında Voss yoktu. Sadece nefes, bir, iki, on. Sabah çay demledi. İçmedi. Soğudu. Yine de demlemek, bir tür düzen tutmaktı.
+Gece, perdeyi aralamadı. Ren defterini açtı, *Do not answer* satırının altına Kerem'le yazışmalarından tanıdığı Türkçe iki kelimeyi ekledi: *Cevap verme.* Yanına bir tarih yazdı. Çay evi gecesi.
 
-Öğleye doğru kapı çalındı. Bir kez. Ren baktı. Gözetleme deliği boş. "Kim o?" demedi. Demek, Voss'un masasına oturmak olurdu. Koridor sustu. Kart yok. Çiçek yok. Belki rüzgâr. Belki deneme. Ren perdeyi çekti. Beton. Defteri açmadı. *Do not answer* zaten yazılıydı. Tarih yetmişti. O öğle yemek yemedi. Açlık, somuttu. Somut, iyi. Voss kazanmadı. Ren de. Sadece, kapıyı açmakta bir saniye gecikti. Yarım saniye. Sekizinci mührün tohumu, bazen, bu kadar küçüktü.
+Ertesi öğle kapı çalındı. Bir kez. Ren gözetleme deliğinden baktı. Koridor boştu. “Kim o?” demedi. Bir an elini kapı koluna götürdü, sonra indirdi. Sabaha kadar sürecek bir zafer değildi bu. Yalnızca, kapıyı açmakta bir saniye gecikmişti.
 
-Akşam kendi fincanını yıkarken Voss'unkini hatırladı. Zihninde o fincan dolu kaldı.
+Akşam fincanını yıkarken Voss'unkini hatırladı; adamın içtiğini görmüş olmasına rağmen o fincan zihninde hâlâ doluydu.
 
-Ertesi gün çay evinin önünden geçmedi. Geçmek, masaya dönmek olurdu. Metroya bindi. Karşısında kimse gazete okumuyordu. İyi. Telefonu kapattı. Ren elini boş cebine götürdü. Warren'ın kâğıdı evdeydi; cümlesi ise sanki avucundaydı: *Do not answer.* Öğleye doğru bir reklam panosunda gri bir gülümseme sandı. Bakmadı uzun. Bakmak, selam olurdu. Selam, isim. İndi. Yürüdü. Kahve demledi. İçmedi. Soğudu. Voss'un fincanı zihninde hâlâ doluydu. İçtiğini görmüş olmasına rağmen o görüntüyü zihninden silemiyordu.
-
-Akşam defteri açmadı. Tarih yetmişti. Perde kapalı. Nefes. Bir, iki, üç. Uyudu, yarım.
-
-Voss yazmadı. Yazmasa da dinliyordu belki. Ren bilmedi. Bilmemek, mühürdü.
+Voss bir daha yazmadı. Yazmasa da dinliyordu belki. Ren bilmedi.

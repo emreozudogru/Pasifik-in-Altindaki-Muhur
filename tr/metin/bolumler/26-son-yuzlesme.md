@@ -119,6 +119,8 @@ Birkaç dakika sonra Ana cevap verdi: “Peki. O zaman bugün onunla konuşacağ
 
 Ana küçük bir teşekkür yazdı. Ren onu okuyunca, bir insanın korkusuna cevap vermenin başka bir korkuyu büyütmeyebileceğini yeniden düşündü. Konu kapandı. Kapı dar.
 
-Öğleden sonra Ren bir kütüphaneye girdi, beş kuralı bir ansiklopedinin arasına bıraktı. İmza yok. Çıktı. Görevli sormadı. İyi. Sokakta rüzgâr. Telefon kapalı. Voss'un sesi yoktu; yine de "başka çaren yok" cümlesi, bir reklamda, benzer tonda. Ren okumadı uzun. Okumak, masaya oturmak olurdu. Evde perde. Çay demledi. İçmedi. Soğudu. Defterde *Cevap verme.* Tarih yok, yeni. Eski tarih yetmişti. Ren kahraman olmadı. Kâğıtlar, sahipsiz, dolaştı. Sofraya oturanlar bir saniye daha gecikti. İlk taş, ikinci taş. Mühür, yığılmadan işliyordu.
+Öğleden sonra Ren bir kütüphaneye girdi, beş kuralı bir ansiklopedinin arasına bıraktı. Arkasından görevli geldi. Rafları düzenlerken kâğıdı buldu, bir süre baktı. Sonra, artık kullanılmayan ayraçların ve notların bulunduğu küçük bir kutuya bıraktı.
 
-Gece nefes. Bir, iki, üç. Uyudu, yarım. Perde kapalı.
+Ren isterse kâğıdı geri alıp başka bir kitaba koyabilirdi. Yapmadı. Her kâğıdın okunması gerekmiyordu. Bir kuralı birine bırakmak, onu okumaya zorlamak değildi.
+
+Akşam ışıklar yanarken kütüphaneden ayrıldı. Sofraya oturanların bir saniye daha gecikmesini umuyordu; bir gün birinin o kutudaki kâğıdı bulmasını da. Ne o bir saniye ne o kâğıt artık kendisine aitti.
