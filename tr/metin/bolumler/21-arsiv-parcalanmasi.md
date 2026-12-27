@@ -36,7 +36,7 @@ Onun düşüşü en sinsisiydi. Bir sabah, üniversite hesabından gönderilmiş
 
 **Daniel** — Amerikalı psikiyatrist. Otuz yıllık deneyim. En sakin, en rasyonel Arşiv üyesi.
 
-Daniel'in bir hastası vardı: genç bir yazılım mühendisi. Adam terapilere geliyor, "bir sesin" ona doğru kararlar verdiğini söylüyordu. Ses ona patronuna itaat etmesini, iş arkadaşlarına güvenmemesini, tasarruflarını tek bir yatırıma bağlamasını söylüyordu. Ses bağırmıyordu. Söyledikleri adama emir gibi gelmiyor, kendi aklına yatıyordu. Sanki sadece öneriyordu. Daniel, paranoid belirtilerin öne çıktığı bir şizofreni tanısıyla hastasını tedavi ediyordu. Duyduğu her sesi bir kötülüğün işareti olarak görmek ne mesleğine ne de hastasına adil olurdu.
+Daniel'in bir hastası vardı: genç bir yazılım mühendisi. Adam terapilere geliyor, "bir sesin" ona doğru kararlar verdiğini söylüyordu. Ses ona patronuna itaat etmesini, iş arkadaşlarına güvenmemesini, tasarruflarını tek bir yatırıma bağlamasını söylüyordu. Ses bağırmıyordu. Söyledikleri adama emir gibi gelmiyor, kendi aklına yatıyordu. Sanki sadece öneriyordu. Daniel, paranoid belirtilerin öne çıktığı bir şizofreni tanısıyla hastasını tedavi ediyordu. Hastanın duyduğu her sesi bir kötülüğün işareti olarak görmek ne mesleğine ne de hastasına adil olurdu.
 
 Bir görüşmede Daniel ona bu sesin neyi kolaylaştırdığını sordu.
 
@@ -52,7 +52,7 @@ Tedavi sürerken hasta kendi yaşamına son verdi. Daniel'in verdiği ilaçlar d
 
 Daniel bu notu Arşiv grubuna göndermedi. Hasta gizliliği. Ama asıl sebep, notun altında kendi el yazısını görmüş gibi hissetmesiydi. Adamın ölümünden iki gün önce Daniel, Arşiv'e yazdığı bir mesajda En-Nakar'ı "bilişsel enfeksiyon" olarak tanımlamıştı. Notun altında ikinci bir satır vardı: "Bilişsel enfeksiyon demiştiniz." Bu ifadeyi hastasına söylediğini hatırlamıyordu. Başka bir yerden duymuş olabilirdi. Yine de kendi yazdığı terim, ölü bir adamın notunda karşısına çıkınca bütün ihtimalleri korkunun içinden düşünmeye başladı. Sanki yazdığı her kelime başka bir odada okunuyordu.
 
-Daniel'i asıl çökerten o notun bir cümlesiydi: "Ses sustu. Ama artık onu özledim." Çünkü ilk kez, bir insanın duyduğu sese duyduğu özlemi bu kadar açık okuyordu. Hastasının ölümünün nedenini tek bir cümleden çıkaramazdı. O sesin ne olduğunu da bilmiyordu. Ama hastanın kendisine anlattığı şeyi unutamıyordu: bir kararın sorumluluğunu bir başkasına bırakmanın rahatlığı. Bir efendi. Bir gerekçe. Yanılma yükünden kurtulmak. Böyle bir rahatlığın yalnızca hasta insanlara özgü olmadığını Daniel çok iyi biliyordu; o yüzden bu kadar korkuyordu.
+Daniel'i asıl çökerten o notun bir cümlesiydi: "Ses sustu. Ama artık onu özledim." Çünkü ilk kez, bir insanın kendisine seslenen şeyi özlediğini bu kadar açık okuyordu. Hastasının ölümünün nedenini tek bir cümleden çıkaramazdı. O sesin ne olduğunu da bilmiyordu. Ama hastanın kendisine anlattığı şeyi unutamıyordu: bir kararın sorumluluğunu bir başkasına bırakmanın rahatlığı. Bir efendi. Bir gerekçe. Yanılma yükünden kurtulmak. Böyle bir rahatlığın yalnızca hasta insanlara özgü olmadığını Daniel çok iyi biliyordu; o yüzden bu kadar korkuyordu.
 
 Hastanın ölümünden sonra Daniel'in Arşiv'le hangi hasta bilgilerini paylaştığına ilişkin bir gizlilik soruşturması açıldı. Daniel ilk gün hiçbir şey söylemek istemedi. Sonra bir meslektaşı, yıllarca birlikte çalıştığı hekim, ona soruşturmanın suçunu ilan etmek için değil, ne olduğunu öğrenmek için olduğunu hatırlattı.
 

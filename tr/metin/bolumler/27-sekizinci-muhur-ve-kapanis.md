@@ -48,15 +48,19 @@ Ren, Arakawa'nın dosyalarındaki Lu Shen'in son notunun bir kopyasını, kenar�
 
 Ama bu kez insanlar kendi içlerindeki sesi de dinlemeyi öğreniyordu. Körü körüne değil. Titreyerek. Şüphe ederek. Yavaşlayarak. Belki de bu yüzden, o gece Pasifik’teki kayalık adanın altında, iki bin yıllık taşların arasında, kırılmış eski kapı ilk kez dışarıya değil içeriye doğru kapandı.
 
-Ren burada kayboluyor. Adı hiçbir yere yazılmadı. İsteği buydu.
+Ren burada kayboluyor. Dağıttığı kâğıtlara adı yazılmadı. İsteği buydu.
 
 Ama hikâye bitmedi. Çünkü o dağıttığı küçük kâğıtlar yaşadı. Kaynaksız, imzasız, sahipsiz — tam da bu yüzden öldürülemez. Elden ele geçtiler. Bir nesil onları okudu, sonraki nesle huy gibi bıraktı. Öfkelenmeden önce durmayı. Korkudan karar vermemeyi. "Başka çaren yok" diyen sese, en çok o sese şüpheyle bakmayı.
 
-Bir kıyı kasabasında, çok yıllar sonra, bir öğretmen çocuklara dedesinin sakladığı kâğıdı okuyordu. Korkudan karar vermeyin, yazıyordu. En ön sıradaki çocuk elini kaldırdı.
+Bir kıyı kasabasında, kâğıtlar bir gün küçük bir okulun kitaplığına ulaştı. Orada okunan bütün kuralları hatırlayan yoktu. Ama öğrencilerden biri, yazının ilk satırını cebinde saklıyordu. Babasıyla yürürken yağmurdan kayganlaşmış bir iskelenin tahtasında durdu. Çocuk korktuğunu söyleyince babası elini sıkı tuttu. İkisi biraz geriye yürüdü. Yol daha uzundu, ama ayakları sağlam taşa basıyordu. “İyi ki söyledin,” dedi babası. Çocuk, o gün, korkunca yardım istemenin de o küçük kâğıtta yazılı olduğunu hatırladı.
+
+O çocuk büyüdüğünde kendi çocuğuna bu hikâyeyi anlattı. Korkudan karar vermemeyi öğretmek istedi. Oğlunun neyi neden hissettiğini öğrenmesini istedi. Kâğıdı ona verdi; sonra o da bir başkasına. Kâğıdın kenarları, ellerden geçtikçe inceldi. Bazı cümleler soldu. Bir süre sonra insanlar aynı öğüdü birbirlerine kâğıdı göstermeden söylemeye başladılar.
+
+Çok yıllar sonra o kıyı kasabasında bir öğretmen çocuklara dedesinin el yazısıyla çoğalttığı kâğıdı okuyordu. İlk kuralı dedesi, “Korkudan karar vermeyin,” diye kısaltmıştı. Altındaki yardım istemekle ilgili satırın sonu yıpranmıştı. En ön sıradaki çocuk elini kaldırdı.
 
 "Korkarsak ne yapacağız?"
 
-Öğretmen kâğıda baktı. Uzun zamandır korkunun insanı yanlışa sürüklediğini anlatıyorlardı. Korkuyu nerede dinlememek, nerede dinlemek gerektiğini açıklamak zordu. Tahtaya yürüdü. Dedesinin bıraktığı cümleyi kısalttı.
+Öğretmen kâğıda baktı. Çocuğun birkaç gündür geceleri korktuğunu söylediğini biliyordu. Ona iyi gelecek bir şey söylemek, korkusundan artık utanmamasını istiyordu. Uzun zamandır korkunun insanı yanlışa sürüklediğini anlatıyorlardı. Korkuyu nerede dinlememek, nerede dinlemek gerektiğini açıklayan eski satırın yarısı okunmuyordu. Tahtaya yürüdü. Dedesinin bıraktığı cümleyi kısalttı.
 
 **Korkmayın.**
 
