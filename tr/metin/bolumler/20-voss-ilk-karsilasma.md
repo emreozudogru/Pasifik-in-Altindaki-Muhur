@@ -60,7 +60,7 @@ Voss durakladı, suyundan bir yudum aldı, sonra devam etti — sanki en önemli
 
 Salonda kimse not almayı bırakmamıştı. Ren etrafına baktı; yüzlerde ne dehşet vardı ne itiraz. Sadece dikkat. Sadece kabul.
 
-"Bir örnek vereyim," dedi Voss, ve sesi hiç değişmedi. "Bir topluluğa bir 'biz' verin, sonra bir 'onlar'. İkisini de siz tanımlayın. 'Biz' korunmalıdır, 'onlar' bir tehdittir. Bunu bir kez kurduğunuzda, o topluluk artık sizin yönlendirmenize ihtiyaç duymaz. Kendi kendini örgütler. Birbirini denetler. En sadık olanlar, en çok korkanlar olur. Ve hepsi, en sonunda, bunu kendi özgür iradeleriyle yaptıklarına inanır. Çünkü insan, bir efendiye boyun eğdiğini değil, doğru tarafı seçtiğini düşünmek ister."
+"Bir örnek vereyim," dedi Voss ve sesi hiç değişmedi. "Bir topluluğa bir 'biz' verin, sonra bir 'onlar'. İkisini de siz tanımlayın. 'Biz' korunmalıdır, 'onlar' bir tehdittir. Bunu bir kez kurduğunuzda, o topluluk artık sizin yönlendirmenize ihtiyaç duymaz. Kendi kendini örgütler. Birbirini denetler. En sadık olanlar, en çok korkanlar olur. Ve hepsi, en sonunda, bunu kendi özgür iradeleriyle yaptıklarına inanır. Çünkü insan, bir efendiye boyun eğdiğini değil, doğru tarafı seçtiğini düşünmek ister."
 
 Bir an, salonun bir köşesinden hafif bir kahkaha duyuldu — onaylayan, eğlenen bir ses. Sanki Voss zekice bir espri yapmıştı. Ren'in midesi bulandı. Çünkü espri değildi. Tarifti. Ve dinleyen herkes, farkında olmadan, tarif edilen şeyin içindeydi.
 
@@ -118,13 +118,13 @@ Eli titriyordu, ama yüzü sakindi. Bu bir tehditti, evet. Ama tehditten daha k�
 
 Adımlarını hızlandırdı.
 
-Telefon yine titredi. Aynı bilinmeyen numara. Ren bildirime baktı ama açmadı. Bir kez okumuştu; yeniden okumak istemiyordu. Cebine koydu. Warren'ın kâğıdı, evde, çekmecede duruyordu. *Do not answer.* Bu da ondan.
+Telefon yine titredi. Aynı bilinmeyen numara. Ren bildirime baktı ama açmadı. İlk mesajı okumuştu; ikincisini okumak istemiyordu. Cebine koydu. Warren'ın kâğıdı, evde, çekmecede duruyordu. *Do not answer.* Bu da ondan.
 
 Arkasına bakmadı.
 
 Bakmak, görülmek demekti. Ve artık görülmüştü. Yine de cevap vermemişti. Küçük bir fark. O gece için yeterli. Metroya binmeden önce bir kez daha telefonuna baktı. Ekran karanlıktı. İyi.
 
-Metroda oturdu. Karşısındaki adam gazete okuyordu, ya da öyle görünüyordu. Ren bakmadı uzun. Bakmak, tanışmak olurdu. İstasyon geldi. İndi. Sokakta rüzgâr. Evde çekmeceyi açtı, Warren'ın kâğıdına baktı, kapattı. *Do not answer.* Altına, bu kez, kendi eliyle tarih yazmadı. Tarih, iz. İz, bazen kapı. Çay demledi. İçmedi. Soğudu. Yine de demlemek, bir düzen. Telefon kapalı kaldı. Bilinmeyen numara bir daha gelmedi. O gece. Yeterli.
+Metroda oturdu. Karşısındaki adam gazete okuyordu ya da öyle görünüyordu. Ren bakmadı uzun. Bakmak, tanışmak olurdu. İstasyon geldi. İndi. Sokakta rüzgâr. Evde çekmeceyi açtı, Warren'ın kâğıdına baktı, kapattı. *Do not answer.* Altına, bu kez, kendi eliyle tarih yazmadı. Tarih, iz. İz, bazen kapı. Çay demledi. İçmedi. Soğudu. Yine de demlemek, bir düzen. Telefonu kapattı. O gece başka bir mesaj görmedi. Yeterli.
 
 Yatmadan önce Arakawa'nın kendisine bıraktığı notların kutusuna baktı. Açmadı. Açmak, sormak olurdu. Sormak, cevap isterdi. Cevap, o gece, Voss'un gülümsemesine benzerdi. Ren ışığı kapattı. Koridorda ayak sesi. Durdu. Geçti. Nefes. Bir, iki, üç. Uyudu, yarım.
 

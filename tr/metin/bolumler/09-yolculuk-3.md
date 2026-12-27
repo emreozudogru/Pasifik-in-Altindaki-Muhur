@@ -12,7 +12,7 @@ Mühürcüler bunu biliyordu.
 
 Çünkü En-Nakar'ın fısıldadığı dönemlerde kaybettiklerini sayabiliyorlardı. Sustuğunda ise neyin kaybolduğunu bilemiyorlardı.
 
-Yola yedi Mühürcü çıkmıştı. Şimdi altıydılar; Hintli matematikçi daha ilk yılda gitmişti. Onunla birlikte yol boyu katılan yardımcılar da eksilmişti — dilini kesen rahip, Lu Shen'in çırağı, adı bile anılmayan başkaları. Gidenler sayılabiliyordu. Ama bir de sayılamayanlar vardı: geride kalanların içinden, sessizce eksilen şeyler. Mısırlı astronom artık geceleri konuşmuyordu. Arabistanlı tüccar, bir zamanlar her şeyin fiyatını bilen adam, artık hiçbir şeyin değerini hesaplamıyordu. Anadolu'lu ustanın elleri, taşı bırakalı çok olmuştu ama hâlâ bir şey tutuyormuş gibi kıvrıktı. Yolculuk onları taşımamıştı sadece; içlerinden bir şeyler almıştı. Ve En-Nakar'ın sessizliği, tam da bu eksilmeyi fark ettikleri yerde başlıyordu — sanki en büyük zaferi, artık hiçbir şey yapmadan, sadece bekleyerek kazanıyordu.
+Yola yedi Mühürcü çıkmıştı. Şimdi altıydılar; Hintli matematikçi daha ilk yılda gitmişti. Onunla birlikte yol boyu katılan yardımcılar da eksilmişti — dilini kesen rahip, Lu Shen'in çırağı, adı bile anılmayan başkaları. Gidenler sayılabiliyordu. Ama bir de sayılamayanlar vardı: geride kalanların içinden, sessizce eksilen şeyler. Mısırlı astronom artık geceleri konuşmuyordu. Arabistanlı tüccar, bir zamanlar her şeyin fiyatını bilen adam, artık hiçbir şeyin değerini hesaplamıyordu. Anadolulu ustanın elleri, taşı bırakalı çok olmuştu ama hâlâ bir şey tutuyormuş gibi kıvrıktı. Yolculuk onları taşımamıştı sadece; içlerinden bir şeyler almıştı. Ve En-Nakar'ın sessizliği, tam da bu eksilmeyi fark ettikleri yerde başlıyordu — sanki en büyük zaferi, artık hiçbir şey yapmadan, sadece bekleyerek kazanıyordu.
 
 Gemi, yedi yıllık yolculuğun son ayında daha yavaş ilerliyordu. Deniz değişmişti. Renkler farklıydı. Ufuk çizgisi, batıda alıştıkları mavi değil, yeşilimsi gri bir şeydi. Kuşlar farklı cinsti. Su farklı kokuyordu.
 
@@ -48,7 +48,7 @@ Sabah herkes bunu fark etmişti.
 
 Eirene başını iki yana salladı. Bilmiyorum. Ama bunu yaptım. Yeterli.
 
-O gece, sandığın kurşun halkalarından biri daha gevşedi. Fiziksel olarak en güçlü olan Anadolu’lu usta, halkayı kendi gövdesiyle sıkılaştırmak için saatlerce çalıştı. Sabah kalktığında elleri kan içindeydi. Kimse ona teşekkür etmedi. Çünkü teşekkür etmek konuşmak demekti.
+O gece, sandığın kurşun halkalarından biri daha gevşedi. Fiziksel olarak en güçlü olan Anadolulu usta, halkayı kendi gövdesiyle sıkılaştırmak için saatlerce çalıştı. Sabah kalktığında elleri kan içindeydi. Kimse ona teşekkür etmedi. Çünkü teşekkür etmek konuşmak demekti.
 
 ---
 
@@ -90,7 +90,7 @@ O gece, kıyıya varmadan önceki son nöbette, genç bir muhafız sandığın y
 
 Gemi kıyıya yaklaştı.
 
-İskele yoktu. Kayalara demir attılar. Anadolu'lu usta ilk indi, eli kanayan, taş arıyordu. Yerli bir çocuk, uzaktan, panolu bir kulübeyi işaret etti. Konuşmadı. Usta anladı: burası da pencereleri kapatıyordu. Eirene çocuğa bakmadı uzun. Bakmak, sormak olurdu. Sandığı indirdiler. Kimse isim söylemedi. Sis, kayaların arasından tuz getirdi.
+İskele yoktu. Kayalara demir attılar. Anadolulu usta ilk indi, eli kanayan, taş arıyordu. Yerli bir çocuk, uzaktan, panolu bir kulübeyi işaret etti. Konuşmadı. Usta anladı: burası da pencereleri kapatıyordu. Eirene çocuğa bakmadı uzun. Bakmak, sormak olurdu. Sandığı indirdiler. Kimse isim söylemedi. Sis, kayaların arasından tuz getirdi.
 
 Sis yeniden kapandı.
 
@@ -105,8 +105,3 @@ Mısırlı astronom kayalara tırmandı, geri indi. "Ada küçük," dedi. Eirene
 Pers rahibi ateş yakmadı. "Ada ateş istemez," dedi kimseye. Kimse sormadı. Tuz, dilde. Yeterli.
 
 Üçüncü sabah karada Eirene sandığın yanına oturdu. Açmadı. Açmak, isim istemekti. Muhafız balmumu tazeledi. Yerli genç balık getirdi, bıraktı, gitti. Teşekkür yok. Teşekkür sesti. Lu Shen boş satıra baktı, *ada* yazmadı. Usta kayalarda taş aradı, tünel için. Konuşmadı. Astronom "küçük" dedi bir kez daha, sustu. Sis kalktı, kısa. Ada göründü, kara, sıradan. İçeride bekleme. Dışarıda pano. İkisi de işliyordu. Eirene taşını sıktı. Yarın tünelin işi başlayacaktı. Bugün, ağızlar kapalı. Yeterli.
-
-
-
-
-

@@ -40,7 +40,7 @@ Ama asıl savaş, o gece başladı.
 
 ---
 
-Gece yarısı. Vadi rüzgarsızdı. Ateşler sönmüştü. En-Nakar zincirliydi, gözleri kapalıydı. Nöbetçiler uyanıktı. Her şey yolundaydı.
+Gece yarısı. Vadi rüzgârsızdı. Ateşler sönmüştü. En-Nakar zincirliydi, gözleri kapalıydı. Nöbetçiler uyanıktı. Her şey yolundaydı.
 
 Sonra Mısırlı astronomun kardeşi geldi. Genç bir adam, adı kayıtlara geçmedi. Sadece yiyecek getirmek için gelmişti. Kervanın erzağı bitmişti, o da yakındaki bir köyden ekmek ve kuru et almıştı. Ağabeyini bulmak, yükü bırakmak, biraz dinlenmek istiyordu — yolculuğun tehlikesinden habersizdi; ona söylenmemişti. Karanlıkta kimse onu fark etmedi.
 
@@ -86,11 +86,11 @@ O gün vadiden ayrıldılar. Yedi yıl sürecek bir yolculuğun ilk adımıydı.
 
 Yola çıkmadan önce, bir yardımcı sandığın yanına eğildi. Dudakları kıpırdadı. Belki bir isim. Belki bir lanet. Eirene elini onun omzuna koydu, hekim eli, sıkı. Yardımcı sustu. "Söyleme," demedi Eirene yüksek sesle. Sadece baktı. Yardımcı balmumu istedi. Kulaklarına bastırdı. Lu Shen uzaktan izledi, papirüsüne bir şey yazmadı. Yazmak da isim koymaktı. O günden sonra sandığa isim fısıldanmadı. En azından bilinçli olarak. Rüyalar başka işti. Onları da yutmamaya çalışacaklardı. Her sabah, her gece, yeniden. Durmadan, inatla.
 
-Ve sessizlik, o andan itibaren Mühürcüler'in tek silahı oldu.
+Ve sessizlik, o andan itibaren Mühürcülerin tek silahı oldu.
 
 Astronomun kardeşi yolculuğun üçüncü günü konuşmaya başladı. İlk sözü "Neredeyim?" oldu. İkinci sözü "Ben ne yaptım?" oldu. Üçüncü sözü olmadı. Çünkü üçüncü günün gecesi, uyurken sessizce öldü. Kimse uyandıramadı.
 
-Gömmeden önce Eirene kardeşin gözkapaklarını kapattı. Astronom sordu: "Adını söyleyelim mi?" Eirene başını salladı. Hayır. İsim, mezar taşına da yazılmayacaktı. Toprağa verdiler, taş yok, yazı yok. Astronomun gözleri yaşlıydı. Sandık uzaktaydı, yine de tırnak attı gibi geldi. Kimse yaklaşmadı. Toprağı örttükten sonra kervan yürüdü. Yardımcı, balmumu kulağında, en arkada. Omzunda Eirene'nin elinin izi hâlâ sıcaktı. Söylemedi. Söylemek, o vadide kalan adı geri çağırmak olurdu.
+Gömmeden önce Eirene kardeşin göz kapaklarını kapattı. Astronom sordu: "Adını söyleyelim mi?" Eirene başını salladı. Hayır. İsim, mezar taşına da yazılmayacaktı. Toprağa verdiler, taş yok, yazı yok. Astronomun gözleri yaşlıydı. Sandık uzaktaydı, yine de tırnak attı gibi geldi. Kimse yaklaşmadı. Toprağı örttükten sonra kervan yürüdü. Yardımcı, balmumu kulağında, en arkada. Omzunda Eirene'nin elinin izi hâlâ sıcaktı. Söylemedi. Söylemek, o vadide kalan adı geri çağırmak olurdu.
 
 O öğle, yukarıdaki geçide varmadan önce, Lu Shen yere oturdu. Papirüse bir satır yazdı, kurumadan sildi: *yakalandı.* Yerine *taşındı* yazdı. Sonra onu da sildi. Boş şerit, o gün, en dürüst kayıttı. Eirene yanından geçti, durmadı. Selam yok. İkisi de biliyordu: konuşmak, sandığı beslerdi. Yürüdüler.
 
@@ -101,9 +101,3 @@ Lu Shen boş papirüsü yırtmadı. Yırtmak da iz bırakırdı. Katladı, cebin
 Kardeşi toprağa verdikleri günün gecesi sandık tırnak attı. Yardımcı balmumunu bastırdı. Eirene omzuna dokunmadı; eli hâlâ mezarın başındaki vedayı hatırlıyordu. Sadece baktı. Yardımcı sustu. Astronom "kardeşim" demedi yine. Demek, mezar açmak olurdu. Lu Shen boş papirüsü yokladı, açmadı. Açmak, *yakalandı* yazmak isterdi. Yazmadı. Kervan uyudu, yarım. Sabah vadi geride, isimsiz. Sandık ağır. İçeride bir şey dinliyordu. Dışarıda kimse cevap vermedi. Küçük zafer. İsimsiz. Tutuyordu.
 
 Yardımcı sabah balmumunu yeniledi. Teşekkür yok. Teşekkür sesti. Yürüdüler.
-
-
-
-
-
-

@@ -10,9 +10,9 @@ Mühürcüler o geceyi ada kıyısında, ateşin başında oturarak geçirdiler.
 
 Mısırlı astronom ilk konuştu.
 
-"Taş. Taş her şeyi tutar. Binlerce yıl durduk, taşımız durdu."
+"Taş. Taş her şeyi tutar. Atalarımızın binlerce yıl önce diktiği taşlar hâlâ duruyor."
 
-"Taşı kıranlar da taştı," dedi Anadolu'lu usta. "Taş, gücü olan için bir şeydir."
+"Ama taşı yine taşla kırarlar," dedi Anadolulu usta. "Taşı tutan şey yalnızca ağırlığı değil."
 
 Pers rahibi ateşe baktı. "Ateşin gördüğü şeyi gümüş saklar. Gümüş, kirleneni yansıtır. İkinci mühür gümüş olsun."
 
@@ -46,7 +46,7 @@ Herkes onu bekliyordu. Çünkü sessizlik bir kişi için bile zordu; bir toplul
 
 "Tam olarak."
 
-Uzun bir sus oldu.
+Uzun bir sessizlik oldu.
 
 Lu Shen altıncı satıra yazdı: *Unutma.*
 
@@ -72,13 +72,13 @@ Lu Shen onu okudu. Başını kaldırıp Eirene'ye baktı.
 
 "Kan bir kerelik ödenir," dedi Eirene. "Bedel her nesil sorar." Duraksadı. "Kan yazan, bedeli ödedi sanır. Ama bedel öyle işlemez."
 
-Anadolu’lu usta, kanayan ellerini açtı. “Taş ve kurşun da bedel ister,” dedi. “Biz yedi ayda yedi beden kaybettik. Bu da bir bedel.”
+Anadolulu usta, kanayan ellerini açtı. “Taş ve kurşun da bedel ister,” dedi. “Biz yedi ayda yedi beden kaybettik. Bu da bir bedel.”
 
 Kimse itiraz etmedi.
 
 Kimse de tam anlamadı.
 
-Lu Shen yedi satırlık şeridi katlayıp yazı tomarına koydu. Yedi satırı yeniden yazarken *bedel* kelimesini *kan* olarak kaydetti. Taş üzerine kazınacak kelime somut olmalıydı — Çin saray kayıtlarında da böyleydi. Soyut kelimeler unutulurdu. Kan somuttu. Bedel soyuttu. Ve soyutun torunları olmuyordu.
+Lu Shen yedi satırlık şeridi katlayıp yazı tomarına koydu. Kaydı yeni bir şeride geçirirken *bedel* kelimesini *kan* olarak yazdı. Taş üzerine kazınacak kelime somut olmalıydı — Çin saray kayıtlarında da böyleydi. Soyut kelimeler unutulurdu. Kan somuttu. Bedel soyuttu. Ve soyutun torunları olmuyordu.
 
 Eirene bunu biliyordu.
 
@@ -90,7 +90,7 @@ Taş kalırdı.
 
 Ateş söndükten sonra kimse hemen kalkmadı. Deniz hışırdıyordu. Uzakta, lav tünelinin ağzında, gümüş perdelerin arkasında bir şey nefes alıyordu — ya da rüzgâr öyle diyordu.
 
-Anadolu'lu usta ellerini açtı, baktı, kapattı. "Yarın ilk mührü vuracağız," dedi kimseye. "Kapı kapandıktan sonra ne olacak?"
+Anadolulu usta ellerini açtı, baktı, kapattı. "Yarın ilk mührü vuracağız," dedi kimseye. "Kapı kapandıktan sonra ne olacak?"
 
 "Sonra gideceğiz," dedi Mısırlı. "Kimimiz. Kimimiz kalamayız."
 
@@ -114,6 +114,6 @@ Gece yarısından sonra, tünelin ağzında bir yerli genç nöbet tutuyordu. Ad
 
 Genç dudağını araladı. Bir hece hazırdı. Sonra Eirene, kıyıdan, sessiz adımlarla geldi. Elini gencin omzuna koydu. Hekim eli. Sıkı. İşaret: hayır. Genç sustu. Lambayı indirdi. Eirene balmumu uzatmadı; yol boyunca taşıdıkları balmumu artık tükenmişti. Sadece baktı. Genç anladı. O gece tünelin ağzında iki kişi oturdu, isimsiz. Sabaha karşı genç kalktı, kulübesine indi, denize bakan panoyu bir kez daha yokladı. Çivi yerindeydi. Annesine demedi. Karısına demedi. Mühür, henüz taşa basılmadan, ağızda ve tahtada birden işliyordu.
 
-Şafağa doğru Anadolu'lu usta, son halka için hazırladığı kurşunu tünelin ağzına taşıdı. Pers rahibi sönmüş ateşin başından kalktı. Sis yüzünden ne deniz ne gökyüzü seçilebiliyordu. Astronom, gece boyunca çizdiği haritayı kapattı.
+Şafağa doğru Anadolulu usta, son halka için hazırladığı kurşunu tünelin ağzına taşıdı. Pers rahibi sönmüş ateşin başından kalktı. Sis yüzünden ne deniz ne gökyüzü seçilebiliyordu. Astronom, gece boyunca çizdiği haritayı kapattı.
 
 Lu Shen yedi satırlık kaydı göğsüne bastırdı. Eirene taşını avucunda sıktı. Biri papirüste, biri taşta. Gün ağarmadan altı Mühürcü eşiğe doğru yürüdü.

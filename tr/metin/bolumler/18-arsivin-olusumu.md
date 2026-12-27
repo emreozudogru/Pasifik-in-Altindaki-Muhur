@@ -4,7 +4,7 @@
 
 Ren yalnız çalışmıyordu artık. İnternette küçük, dağınık, birbirine pek güvenmeyen bir grup insan oluşmuştu. Kendilerine Mühürcü demiyorlardı. Bu fazla dramatik olurdu. Grubun adı basitti: **Arşiv**.
 
-Arşiv'de bir Brezilyalı adli bilişim uzmanı, bir Polonyalı dilbilimci, bir Türk siber güvenlik mühendisi, bir Hintli tarihçi, bir Amerikalı psikiyatrist ve Ren vardı. Hiçbiri hikayenin tamamına inanmıyordu. Ama hepsi verilerde bir şey gördüklerini kabul ediyordu. Aynı imza farklı çağlarda tekrar ediyordu. Aynı cümle yapıları. Aynı karar kalıpları. Aynı sembolik davranış. Aynı sonuç: Kişiler ve kurumlar kendi yıkımlarını özgür irade sanıyordu.
+Arşiv'de bir Brezilyalı adli bilişim uzmanı, bir Polonyalı dilbilimci, bir Türk siber güvenlik mühendisi, bir Hintli tarihçi, bir Amerikalı psikiyatrist ve Ren vardı. Hiçbiri hikâyenin tamamına inanmıyordu. Ama hepsi verilerde bir şey gördüklerini kabul ediyordu. Aynı imza farklı çağlarda tekrar ediyordu. Aynı cümle yapıları. Aynı karar kalıpları. Aynı sembolik davranış. Aynı sonuç: Kişiler ve kurumlar kendi yıkımlarını özgür irade sanıyordu.
 
 Arşiv'in kuruluşu yavaş ve temkinli olmuştu. Ren, 2011 depreminden sonra internette eski fotoğrafları ve notları ararken bir forumda Kerem'in paylaştığı bir kayda denk gelmişti. Kerem'in yazdıkları, Arakawa'nın notlarıyla örtüşüyordu. İletişim önce şifreli mesajlarla, sonra güven arttıkça daha açık yazışmalarla devam etti.
 

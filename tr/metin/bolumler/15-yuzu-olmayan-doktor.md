@@ -24,7 +24,7 @@ O gece Warren günlüğüne titreyen bir elle yazdı: *Bu adam konuşmuyor. Ama 
 
 Dördüncü gün, koğuş dağıldı.
 
-Önce morfin kayboldu. Bütün stok. Kayıtlara göre kimse almamıştı, ama yoktu. Sonra iki asker, hiç yoktan, birbirine girdi; biri ötekini "hep böyleydin, herkes biliyor" diye suçladı — söylediği şey doğruydu, ama yıllardır söylenmemiş bir doğruydu, ve söylendiği an bir dostluğu bitirdi. Baş hemşire Nakamura istifa etti. Genç bir doktor, bir hastanın fişini "zaten kurtulamazdı" diyerek çekti — kimse emir vermemişti.
+Önce morfin kayboldu. Bütün stok. Kayıtlara göre kimse almamıştı, ama yoktu. Sonra iki asker, hiç yoktan, birbirine girdi; biri ötekini "hep böyleydin, herkes biliyor" diye suçladı — söylediği şey doğruydu, ama yıllardır söylenmemiş bir doğruydu ve söylendiği an bir dostluğu bitirdi. Baş hemşire Nakamura istifa etti. Genç bir doktor, bir hastanın fişini "zaten kurtulamazdı" diyerek çekti — kimse emir vermemişti.
 
 Warren bunların hepsinin merkezinde o sessiz adamı gördü. Ama adam hiçbir şey yapmıyordu. Yatıyordu sadece. Tavana bakıyordu. Ara sıra gülümsüyordu — bir şey duymuş gibi, hoşuna giden bir şey.
 
@@ -32,7 +32,7 @@ Warren, ona yaklaştı. Tıbbi bir muayene bahanesiyle. Adamın gözlerine bakt�
 
 Warren'ın elinde gerçekten bir şırınga vardı. Ne zaman doldurduğunu hatırlamıyordu.
 
-Adam ona bakıyordu. Bekliyordu. Yüzünde ne emir vardı ne baskı. Sadece sabır. Sanki Warren'ın ne yapacağını çoktan biliyordu, ve sadece doğrulanmayı bekliyordu.
+Adam ona bakıyordu. Bekliyordu. Yüzünde ne emir vardı ne baskı. Sadece sabır. Sanki Warren'ın ne yapacağını çoktan biliyordu ve sadece doğrulanmayı bekliyordu.
 
 Warren şırıngayı yere bıraktı.
 
@@ -60,11 +60,9 @@ Gemi açık denize çıkınca küpeşteye dayandı. Bir yolcu "Nagasaki'den misi
 
 1952'de, Ohio'da küçük bir kasabada, bir akşam yemeğinde torunu — henüz on yaşında — sordu: "Büyükbaba, savaşta en korktuğun neydi?" Warren çatalını indirdi. Bir an, koğuştaki gri bakışı, şırıngayı, "Ellis" diyen sessiz dudağı hatırladı. Sonra gülümsedi, yalan söyledi: "Sivrisinekler." Masa güldü. Warren o gece çekmeceyi açtı, kâğıda baktı, kapattı. Ertesi sabah, kiliseye giden yolda, bir yabancı "Günaydın" dedi — sakin, tanıdık bir tonda. Warren cevap vermedi. Yabancıyı tanımıyordu. Yine de adımlarını hızlandırdı.
 
-Kilisede oturdu, ilahiye katılmadı. Dudakları kıpırdamadı. Komşu fısıldadı: "Ellis, iyi misin?" Warren başını salladı. Evet. Yalan. O gece çekmecede kâğıdı çevirdi. *Pain is the common language of man.* Alt satırı henüz yoktu; torunu sonradan *Do not answer* yazacaktı, ya da Warren kendisi, bir gece, soluk mürekkeple. O 1952 gecesinde Warren sadece baktı. Telefona uzanmadı. Kimseyi aramadı. Cevap, o evde, kapalı bir çekmeceydi.
+Kilisede oturdu, ilahiye katılmadı. Dudakları kıpırdamadı. Komşu fısıldadı: "Ellis, iyi misin?" Warren başını salladı. Evet. Yalan. O gece çekmecede kâğıdı çevirdi. *Pain is the common language of man.* Alt satırı henüz yoktu; torunu sonradan *Do not answer* yazacaktı ya da Warren kendisi, bir gece, soluk mürekkeple. O 1952 gecesinde Warren sadece baktı. Telefona uzanmadı. Kimseyi aramadı. Cevap, o evde, kapalı bir çekmeceydi.
 
 Sabah torunu "büyükbaba" diye seslendi. Warren "efendim" demedi. Sadece el salladı. Çocuk güldü. Warren mutfakta kahve demledi, içmedi. Soğudu. Yine de demlemek, bir düzen tutmaktı. Kâğıt çekmecede kaldı. Dünya, o sabah, bir milim daha yavaştı.
-
-
 
 Emekli olduğunda, raporlarını, günlüklerini, savaş anılarını yaktı — hepsini. Ama o kâğıdı yakmadı. Çünkü onu yakmak, ona dokunmak, onu düşünmek bile, o sesi geri çağırıyordu. En iyisi, onu bir çekmecede unutmaktı. Unuttu — ya da unuttuğunu sandı. Ölüm döşeğinde, hemşire elini tutarken, Warren bir kez fısıldadı: "Cevap verme." Hemşire "ne?" diye sordu. Warren gözlerini kapadı. Daha konuşmadı.
 
@@ -74,6 +72,6 @@ Ama o, daha çok sonra.
 
 Şimdilik, 1946'da, yüzü olmayan adam Nagasaki'nin kapısından çıkıp dünyaya karıştı. Artık tek bir bedene bağlı kalması gerekmiyordu. Bir yüzü vardı yalnızca: herkesin yüzü. Ve bir sesi: herkesin kendi sesi.
 
-İnsanlık, savaştan yeni çıkmış, en kırılgan, en korkmuş, en açık halindeydi.
+İnsanlık, savaştan yeni çıkmış, en kırılgan, en korkmuş, en açık hâlindeydi.
 
 Sofra kurulmuştu.

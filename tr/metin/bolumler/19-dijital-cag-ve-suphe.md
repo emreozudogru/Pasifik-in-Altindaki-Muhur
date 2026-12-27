@@ -131,7 +131,7 @@ Ren de biliyordu.
 
 Yine de durduramıyordu.
 
-Ekranı kapattı. Oda karardı. Ama camda, dışarıdaki şehrin ışığında, gri bir daire içinde koyu gri bir nokta gibi tek bir yansıma kaldı. Ren ona uzun süre baktı. Sonra anladı: O, sadece kendi gözbebeğiydi.
+Ekranı kapattı. Oda karardı. Ama camda, dışarıdaki şehrin ışığında, gri bir daire içinde koyu gri bir nokta gibi tek bir yansıma kaldı. Ren ona uzun süre baktı. Sonra anladı: O, kendi göz bebeğiydi.
 
 Ya da öyle olduğunu ummak istedi.
 

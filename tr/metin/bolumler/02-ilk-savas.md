@@ -26,9 +26,9 @@ Sonraki günlerde yabancı hep oradaydı, ama hiç ısrar etmedi. Bir savaşta a
 
 Ağabey hiçbir şeyin farkında değildi. Kardeşini seviyordu. Bir gece, son gecelerden birinde, ona bir armağan getirdi — çocukluklarından kalma bir at heykelciği, küçük oğlanken birlikte oynadıkları. “Çok yorgun görünüyorsun,” dedi ağabey. “Bu yük senin için fazla. İstersen yanında dururum.” İçten söylemişti. Yardım etmek istiyordu.
 
-Kral o gece uyuyamadı. Çünkü kardeşinin iyiliği bile artık bir tehlike gibi görünüyordu. Halk onu seviyor, ordu ona güveniyor, ve şimdi de bana iyilik ediyor, diye düşündü. Bu kadar iyi bir adam, bu kadar tehlikeli olamaz. Olamaz. Yabancı odada değildi. Olmasına gerek de yoktu. Fısıltı artık kralın kendi sesiydi.
+Kral o gece uyuyamadı. Çünkü kardeşinin iyiliği bile artık bir tehlike gibi görünüyordu. Halk onu seviyor, ordu ona güveniyor ve şimdi de bana iyilik ediyor, diye düşündü. Bu kadar iyi bir adam, bu kadar tehlikeli olamaz. Olamaz. Yabancı odada değildi. Olmasına gerek de yoktu. Fısıltı artık kralın kendi sesiydi.
 
-Ağabeyini bir av sırasında öldürttü. Kendi eliyle değil — bir okçunun eliyle, bir kazaya benzeterek. Cenazede ağladı, gerçekten ağladı, ve halk kralın yasında ona daha çok ısındı. O gece yabancı krala, “İyi yaptın,” demedi. Daha kötüsünü söyledi: hiçbir şey söylemedi. Sadece gülümsedi. Çünkü kralın artık ona ihtiyacı kalmamıştı. Kapı içeri girmişti.
+Ağabeyini bir av sırasında öldürttü. Kendi eliyle değil — bir okçunun eliyle, bir kazaya benzeterek. Cenazede ağladı, gerçekten ağladı ve halk kralın yasında ona daha çok ısındı. O gece yabancı krala, “İyi yaptın,” demedi. Daha kötüsünü söyledi: hiçbir şey söylemedi. Sadece gülümsedi. Çünkü kralın artık ona ihtiyacı kalmamıştı. Kapı içeri girmişti.
 
 Kral, ölene kadar, bunun doğru karar olduğuna inandı. Tek bir geceyi hariç tutarak — her yıl, ağabeyini öldürdüğü gecede, uykusunda griye yakın gözlerle uyanırdı. Ama sabah olunca yine emin olurdu. Doğru olduğundan emin olmak, en derin tutsaklıktı. Kayıtlara “bilge bir hükümdar” diye geçti. Ağabeyin adı silindi. Yabancının adı zaten hiç yazılmamıştı.
 
@@ -40,23 +40,21 @@ En-Nakar’ın gücü buydu. O, ayna gibiydi. Ama aynaların aksine, insana en k
 
 O sessizlik bir gecede doğmadı. Bir tapınakta, adı unutulmuş bir şehirde, gece nöbetindeki genç bir rahip, taş duvara kulağını dayadı. İçeriden bir ses, kendi hocasının sesiyle sordu: "Adımı yaz. Kil tablete. Kurtulursun." Rahip kil tableti eline aldı. Yazı çubuğuna uzandı. Sonra durdu. Çünkü hocası, hayattayken, bir kez demişti: "İsim kapıdır. Kapıyı çizme." Rahip yazı çubuğunu bıraktı. Tableti kırdı. Parçaları avluya gömdü. Sabah hocası ölü bulundu; yabancının gölgesi çoktan gitmişti. Rahip o günden sonra isim söylemedi. Ne tanrının, ne yabancının, ne kendi korkusunun. Köy onu "dilsiz" sandı. Dilsiz değildi. Cevap vermiyordu. Yıllar sonra, başka bir hekim, başka bir taşla, aynı seçimi hatırlayacaktı. Ama o gece, tapınakta, mühür henüz yedi değildi. Tek bir ağızdı.
 
-
-
 Eirene, o kervansaraya vardığında hâlâ köydeki cesetlerin kokusunu taşıyordu. Parmakları cebindeki taşı sıkıyordu. Karşılaştığı ilk kişi, o köyden sağ çıkan kâtipti — sarayda yükselen, sonra her şeyini kaybeden adam. Şimdi bir kervansarayda, titreyerek oturuyordu. "O sadece doğruyu söyledi," diyordu kendi kendine. "Biz de zaten biliyorduk."
 
 Eirene adamın gözlerine baktı. Bir an, çok kısa bir an, orada gri bir yorgunluk gördü — köyde gülümseyen yüzdeki aynı yorgunluk. Sonra geçti. Adam yine sadece korkmuş, kırılmış bir insandı. Eirene anladı: o şey bir bedende durmuyordu. İnsandan insana, ağızdan kulağa, sudan zehire geçiyordu. Bir yüzü yoktu. Herkesin yüzü olabilirdi.
 
 Eirene cebindeki taşı bir kez daha sıktı. Soğuktu. Bir kelime kadar ağırdı. O taş, ona köyde öğrendiği tek şeyi hatırlatıyordu: bu şeye atılan her adım ona doğru atılıyordu. Öfke onu besliyordu. İhbar onu besliyordu. Kahramanlık onu besliyordu. Geriye tek bir şey kalıyordu. Beslememek.
 
-Eirene ona su uzattı. Adam içmedi. "Konuşursam," dedi, "daha fazla insan ölecek." Eirene başını salladı. Suskunluk, o andan itibaren silah haline geldi.
+Eirene ona su uzattı. Adam içmedi. "Konuşursam," dedi, "daha fazla insan ölecek." Eirene başını salladı. Suskunluk, o andan itibaren silah hâline geldi.
 
-Kervan yolları boyunca birbirine benzeyen haberler yayılmıştı. Eirene'nin gördüğü yüzü başka diyarlarda da görenler, aynı izleri takip ederek kervansaraya ulaşmıştı. O gece taş masanın başında beş kişi buluştu. Mısırlı astronom, Pers ateş rahibi, Hint matematikçi, Çinli kâtip Lu Shen ve Eirene. Beşi beş ayrı uçtan, ayrı inançlardan gelmişti. Birbirlerinin dilini doğru dürüst bilmiyorlardı. Ama hepsi aynı yüzü görmüştü — kendi krallarında, kendi tapınaklarında, kendi köylerinde. Mısırlı astronom masaya beraberinde taşıdığı yazı tomarını açtı. Lu Shen sarayda bambu çıtalara, kimi zaman ipeğe yazmaya alışmıştı; bu ince papirüs şeritleri yolculukta daha hafifti. Ortak bildikleri birkaç söz ve işaretle anlaştılar. Her biri kendi dilinde aynı cümleyi bir şeride yazdı: *Sessizlik bir silahtır.* Beş ayrı yazı. Tek bir cümle.
+Kervan yolları boyunca birbirine benzeyen haberler yayılmıştı. Eirene'nin gördüğü yüzü başka diyarlarda da görenler, aynı izleri takip ederek kervansaraya ulaşmıştı. O gece taş masanın başında beş kişi buluştu. Mısırlı astronom, Pers ateş rahibi, Hintli matematikçi, Çinli kâtip Lu Shen ve Eirene. Beşi beş ayrı uçtan, ayrı inançlardan gelmişti. Birbirlerinin dilini doğru dürüst bilmiyorlardı. Ama hepsi aynı yüzü görmüştü — kendi krallarında, kendi tapınaklarında, kendi köylerinde. Mısırlı astronom masaya beraberinde taşıdığı yazı tomarını açtı. Lu Shen sarayda bambu çıtalara, kimi zaman ipeğe yazmaya alışmıştı; bu ince papirüs şeritleri yolculukta daha hafifti. Ortak bildikleri birkaç söz ve işaretle anlaştılar. Her biri kendi dilinde aynı cümleyi bir şeride yazdı: *Sessizlik bir silahtır.* Beş ayrı yazı. Tek bir cümle.
 
 Eirene kâseyi ortaya koydu. “Bunu içerseniz,” dedi, “bir daha kolay konuşamazsınız. Çünkü suskunluk, onun dilinin tersidir.” Hepsi içti. O andan sonra söz tehlikeli hale geldi.
 
 Roma bunu bilmedi. Kartaca bunu bilmedi. Halklar bunu savaş, ticaret ve salgın sanıyordu. Ama imparatorlukların ardında, birbirinden nefret eden devletlerin bile ortak tuttuğu bir sır vardı. **Mühürcüler.** Ve o sır, çok uzaklara, dünyanın ucuna kadar uzanacaktı.
 
-Kâseyi boşalttıkları gece, kervansarayın avlusunda bir köpek uludu. Beş kişi masada kaldı. Kimse isim söylemedi. Lu Shen papirüse *sessizlik* yazdı, sonra henüz ıslak mürekkebi bezle sildi. Yazmak da sesti, o gece. Eirene taşı masaya koydu. "Bunu unutmayın," demedi. Sadece bıraktı. Pers rahibi ateşe bakmadı; ateş yoktu. Matematikçi parmaklarıyla bir denklem çizdi, toza, sabah silinecek. Astronom kardeşini düşündü, söylemedi. Sabah yollar ayrıldı. Aynı yöne değil. Aynı yasağa. İsim yok. Cevap yok. Besleme yok. Küçük bir mühür, henüz yedi değildi. Beş ağızda.
+Kâseyi boşalttıkları gece, kervansarayın avlusunda bir köpek uludu. Beş kişi masada kaldı. Kimse isim söylemedi. Lu Shen papirüse *sessizlik* yazdı, sonra henüz ıslak mürekkebi bezle sildi. Yazmak da sesti, o gece. Eirene taşı masaya koydu. "Bunu unutmayın," demedi. Sadece bıraktı. Pers rahibi ateşe bakmadı; ateş yoktu. Matematikçi toza parmaklarıyla bir denklem çizdi; sabaha silinecekti. Astronom kardeşini düşündü, söylemedi. Sabah yollar ayrıldı. Aynı yöne değil. Aynı yasağa. İsim yok. Cevap yok. Besleme yok. Küçük bir mühür, henüz yedi değildi. Beş ağızda.
 
 Kâtip, avluda, hâlâ titriyordu. Eirene ona bakmadı uzun. Bakmak, sormak olurdu. Adam suyu sonunda içti. Teşekkür etmedi. Teşekkür sesti. Gitti. Nereye, bilinmedi. İyi. Bilinmeyen, o sabah, bir tür korumaydı.
 
@@ -65,8 +63,3 @@ Kâtip, avluda, hâlâ titriyordu. Eirene ona bakmadı uzun. Bakmak, sormak olur
 Gece, ayrı yollarda, beş kişi aynı rüyayı görmedi. İyi. Ortak rüya, ortak isim isterdi.
 
 Sabah toz. Eirene yürüdü. Taş cebinde. Soğuk. Net. Yeterli.
-
-
-
-
-

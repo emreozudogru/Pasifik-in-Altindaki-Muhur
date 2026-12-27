@@ -60,7 +60,7 @@ Eirene, çözümü bulan oldu. Yıllar sonra, yedi Mühürcü bir araya geldiği
 
 Kimse cevap veremedi.
 
-Çünkü cevabın ne olduğunu hepsi biliyordu — ve hiçbiri yüksek sesle söylemeye cesaret edemiyordu. Onu dünyanın ucuna götürmek, gidenlerin çoğunun geri dönmemesi demekti. Yedi yıl, belki daha fazla. Evlerinden, dillerinden, adlarından vazgeçmek.
+Çünkü cevabın ne olduğunu hepsi biliyordu — ve hiçbiri yüksek sesle söylemeye cesaret edemiyordu. Onu dünyanın ucuna götürmek, gidenlerin çoğunun geri dönmemesi demekti. Yıllar sürecek bir yol. Evlerinden, dillerinden, adlarından vazgeçmek.
 
 İlk bedel, daha yola çıkmadan istenmişti.
 
@@ -81,10 +81,3 @@ Pers rahibi, kervanın ortasında, ateş çubuğunu yere bıraktı. "Burada ate�
 Akşam yine ateş yok. Soğuk. Eirene su dağıttı. Konuşmadı. Yeterli.
 
 Lu Shen yazı şeridini katladı. Boş. Cebinde. Yarın belki. Bu gece değil. Uyudular, yarım. Toz. Yola devam.
-
-
-
-
-
-
-

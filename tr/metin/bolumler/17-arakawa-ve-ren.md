@@ -32,7 +32,7 @@ Aynı hafta, Arakawa'nın dairesinde, denize bakan pencere perdesi hep kapalıyd
 
 Ertesi akşam Ren, ofiste, Arakawa'nın masasına bir soru notu bırakmıştı: "Verdiğiniz sürtme kopyasındaki parmak izi kimin?" Arakawa notu okudu, cevap yazmadı. Notu çekmecesine koydu. Ren bir hafta bekledi. Soru boşa düştü. Ren sormayı bıraktı. Yıllar sonra, hastane koridorunda, o susuşun kendi ailesinin geçmişiyle bir ilgisi olabileceğini düşünecekti.
 
-O hafta Arakawa bir gece sandığı açtı, kapattı. Parmak izine bakmadı uzun. Bakmak, sormak olurdu. Sormak, cevap isterdi. Cevap, o dairede, henüz erken geldi. Perde kapalı kaldı. Komşu bir daha sormadı. İyi. Arakawa deftere yazdı: *Ren sormasın. Ben de cevap vermeyeyim.* Üstünü çizmedi bu kez. Çizmek, silmek, bazen iz bırakırdı. Sabah ofiste Ren'e baktı, selam vermedi. Selam da sesti, o sabah. Ren anladı, ya da anlamadı. Sormadı.
+O hafta Arakawa bir gece sandığı açtı, kapattı. Parmak izine bakmadı uzun. Bakmak, sormak olurdu. Sormak, cevap isterdi. Cevap, o dairede, henüz erken geldi. Perde kapalı kaldı. Komşu bir daha sormadı. İyi. Arakawa deftere yazdı: *Ren sormasın. Ben de cevap vermeyeyim.* Üstünü çizmedi bu kez. Çizmek, silmek, bazen iz bırakırdı. Sabah ofiste Ren'e baktı, selam vermedi. Selam da sesti, o sabah. Ren anladı ya da anlamadı. Sormadı.
 
 2006'da, reddedilen başvurulardan sonra Arakawa, özel bir tekneyle adaya gizlice gitmeye karar verdi. Tekneye hangi gün bineceğini Ren’e söylememişti. Ona neyi söyleyip neyi saklayacağına artık karar veremiyordu. Bir e-posta taslağı açtı: "Ren, sandığı..." Sildi. Sandığı anlatmak, onu koştururdu.
 

@@ -36,7 +36,7 @@ Sonra gitti. Ren kapıyı kilitledi. Masada çalışan kayıt cihazını kapatt�
 
 ---
 
-O gece Ren uyumadı. Pencerenin önünde oturdu, Voss'un az önce oturduğu sandalyede, ve şehri izledi. Milyonlarca ışık. Milyonlarca ekran. Her birinin ardında bir insan, ve her insanın içinde küçük bir karanlık oda — Voss'un dilediği zaman seslenebileceği bir oda.
+O gece Ren uyumadı. Pencerenin önünde oturdu, Voss'un az önce oturduğu sandalyede ve şehri izledi. Milyonlarca ışık. Milyonlarca ekran. Her birinin ardında bir insan ve her insanın içinde küçük bir karanlık oda — Voss'un dilediği zaman seslenebileceği bir oda.
 
 Ve Voss'un ne dediğini anladı — ama umduğu gibi değil. Voss onu yıldırmak için aynı gerçeği kendi açısından anlatmıştı. Bir zafer çığlığı gibi: *beni yenemezsin, çünkü ben senim.* Oysa Eirene'nin iki bin yıl önce bıraktığı soru bu değildi. En-Nakar korkunun kendisi değil, korkuyu kaçınılmaz bir karara çeviren fısıltıydı. Onu yalnızca bir adada ya da Voss'un yüzünde aramak boştu. Her insan kendi göğsünde, onu besleyecek ya da aç bırakacak bir karar taşıyordu. Bazen bir saniyelik bir duraksamayla.
 
@@ -71,10 +71,9 @@ En zor kural. Korkuyu ve nefreti büyüten işareti tekrar tekrar yayma. Onun et
 
 Beş kuralı yazdıktan sonra Ren bir süre oturdu. Kalemi hâlâ elindeydi. Altıncı bir satır aklına geldi; listeye koymadı. Kendi defterinde daha önce alt alta yazdığı iki cümleye baktı: *Do not answer. Cevap verme.* Warren'ın dili, Kerem'in dili. Hastane koridorunda, Voss'un "başka çaren yok"u karşısında ağzını kapatan şey buydu. Ohio'da bir çekmecede saklanmış kâğıttan, bir torunun elinden kendisine ulaşmıştı; listeden çok önce. Defteri kapattı. Altıncı satır, beş kuralın gölgesi olarak kaldı: dağıtılmayan, isimsiz, kişisel.
 
-O gece kapı çalındı. Bir kez. Ren baktı. Gözetleme deliğinden koridor boştu. Yine de el kapı koluna gitti. Durdu. Warren'ın kâğıdı, Kerem'in videosu, Arakawa'nın açmadığı telefon: aynı işaret. Ren kolu bıraktı. "Kim o?" demedi. Demek, cevap vermek olurdu. Koridor sustu. Sabah peçete altında bir kart yoktu. Hiçbir şey yoktu. Belki rüzgâr. Belki deneme. Ren perdeyi çekti. Beton manzara. Yeterli.
+O gece kapı yine çalındı. Bir kez. Ren gözetleme deliğinden baktı; koridor boştu. Bu kez eli kapı koluna kadar gitti. Durdu. Warren'ın kâğıdı, Kerem'in videosu, Arakawa'nın açmadığı telefon: aynı işaret. Ren kolu bıraktı. "Kim o?" demedi. Demek, cevap vermek olurdu. Koridor sustu. Sabah peçete altında bir kart yoktu. Hiçbir şey yoktu. Belki rüzgâr. Belki deneme. Ren perdeyi çekti. Beton manzara. Yeterli.
 
-Kahve demledi. İçmedi. Soğudu. Yine de demlemek, bir tür sekizinci mühürdü: yarım saniye, sonra karar. O sabah karar, kapıyı açmamaktı. Voss kazanmadı. Ren de kazanmadı. Sadece, kapının önünde bir saniye durdu.
-
+O gece, kapının önünde geçen o bir saniyeyi düşündü: önce durmak, sonra seçmek. Voss kazanmadı. Ren de kazanmadı. Kapı açılmadı.
 
 ---
 
@@ -92,14 +91,10 @@ Ve dünyanın görünmeyen bir yerinde, En-Nakar bunu hissetti. Çünkü onun a�
 
 Bazen birkaç saniye, bir mührün ilk taşıdır.
 
-Ren o gece kâğıtlardan birini bir tren istasyonunun bankına bıraktı. İmza yok. Başlık yok. Sadece beş kural, küçük punto. Bir adam aldı, okudu, cebine koydu. Ren izlemedi uzun. İzlemek, sahiplenmek olurdu. Sahiplenmek, isim. Metroya bindi. Telefon kapalı. Voss yazmadı. Yazmasa da dinliyordu belki. Ren bilmedi. Bilmemek, o gece, bir tür mühürdü. Evde perde kapalı. Çay soğuk. Yarım saniye, defterde, hâlâ duruyordu: *Cevap verme.* Yeterli sandı. Yeterli değildi belki. Ama sofraya oturmakta gecikenler çoğalmıştı. İlk taş, bu kadardı.
+Ren o gece kâğıtlardan birini bir tren istasyonunun bankına bıraktı. İmza yok. Başlık yok. Sadece beş kural, küçük punto. Bir adam aldı, okudu, cebine koydu. Ren izlemedi uzun. İzlemek, sahiplenmek olurdu. Sahiplenmek, isim. Metroya bindi. Telefon kapalıydı. Voss yazmış mıydı, Ren bilmedi. Bilmemek, o gece, bir tür mühürdü. Evde perde kapalı. Çay soğuk. Yarım saniye, defterde, hâlâ duruyordu: *Cevap verme.* Yeterli sandı. Yeterli değildi belki. Ama sofraya oturmakta gecikenler çoğalmıştı. İlk taş, bu kadardı.
 
 Sabah telefonunu açtığında Ana'nın mesajını gördü: "Bir kâğıt buldum. Senin mi?" Ren: "İmzası yok. Uyguluyorsan yeter." Ana "uyguluyorum" dedi. Konu kapandı. Kapı dar.
 
 Öğleden sonra Ren bir kütüphaneye girdi, beş kuralı bir ansiklopedinin arasına bıraktı. İmza yok. Çıktı. Görevli sormadı. İyi. Sokakta rüzgâr. Telefon kapalı. Voss'un sesi yoktu; yine de "başka çaren yok" cümlesi, bir reklamda, benzer tonda. Ren okumadı uzun. Okumak, masaya oturmak olurdu. Evde perde. Çay demledi. İçmedi. Soğudu. Defterde *Cevap verme.* Tarih yok, yeni. Eski tarih yetmişti. Ren kahraman olmadı. Kâğıtlar, sahipsiz, dolaştı. Sofraya oturanlar bir saniye daha gecikti. İlk taş, ikinci taş. Mühür, yığılmadan işliyordu.
 
 Gece nefes. Bir, iki, üç. Uyudu, yarım. Perde kapalı.
-
-
-
-

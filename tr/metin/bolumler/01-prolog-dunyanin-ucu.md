@@ -38,7 +38,7 @@ Nehir kenarındaki köylerde çocuklar birer birer susuyordu. Yabancı kadınlar
 
 Bir tek yaşlı bir kadın dokunmadı.
 
-O, savaş alanlarından gelmiş bir hekimdi. Adı Eirene'ydi; Ege'den, Kos'tan. Yaraların dilini, zehirlerin sessizliğini, "şifa" diye satılan korkuyu tanırdı. Yabancıyı ilk gördüğü gün hasta olmadığı halde geri çekildi. Çünkü onun gözünde bir hastanın gözbebeğinde gördüğü şeyi gördü: kurtarılmayı bekleyen ölümün sabrını.
+O, savaş alanlarından gelmiş bir hekimdi. Adı Eirene'ydi; Ege'den, Kos'tan. Yaraların dilini, zehirlerin sessizliğini, "şifa" diye satılan korkuyu tanırdı. Yabancıyı ilk gördüğü gün hasta olmadığı hâlde geri çekildi. Çünkü onun gözünde bir hastanın göz bebeğinde gördüğü şeyi gördü: kurtarılmayı bekleyen ölümün sabrını.
 
 Eirene konuşmadı. Sadece izledi. İyi bir hekim önce izler.
 
@@ -86,7 +86,7 @@ Yabancının bedeni ölmüştü. Ama yabancı ölmemişti. Onu öldüren adamın
 
 Bunu tek bir kişi gördü.
 
-Eirene, meydanın kıyısında, hareketsiz durdu. Ağlamadı. Bağırmadı. İhbar etmedi. Çünkü anladı ki bunların hepsi — öfke, ihbar, kahramanlık, hatta adalet — onun yemeğiydi. Ona karşı atılan her adım, ona doğru atılıyordu.
+Eirene, meydanın kıyısında, hareketsiz durdu. Ağlamadı. Bağırmadı. İhbar etmedi. Çünkü o an öfkenin, ihbarın, kahramanlığın, hatta adalet duygusunun onun yemeğine dönüşebileceğini anladı. Ona karşı atılan her adım, ona doğru atılıyordu.
 
 O şey öldürülemezdi. Öldürmek, onun en sevdiği şeydi.
 
@@ -114,16 +114,9 @@ Altıncı günde bir çocuk yol kenarından el salladı. Eirene el sallamadı. S
 
 Yedinci günde taş hâlâ soğuktu. Eirene bunu bir işaret sandı. İşaret, isim değildi. Yürüdü. Dünyanın ucu, henüz uzaktı. Yine de yön, tek: ileri. Geri yok.
 
-Onuncu günde bir kervansaraya vardı. İçeride gri bir yorgunluk gördü, kısa, geçti. Taşını sıktı. Konuşmadı. Su istedi, içti, gitti. Kimse adını sormadı. Sormasalar iyiydi. Gece avluda yattı. Ses, kılıç taşıyıcısının tonunda: "Anlat. Kurtulursun." Eirene ağzını açmadı. Sabah kalktı. Köye dönmedi. Dönmek, kapıyı aralamaktı. Yola, başka bir yöne, devam. İlk mühür, henüz yedi değildi. Tek ağızdı. Tutuyordu.
+Onuncu günde bir kervansaraya vardı. İçeride gri bir yorgunluk gördü, kısa, geçti. Taşını sıktı. Konuşmadı. Su istedi, içti, avluya çıktı. Kimse adını sormadı. Sormasalar iyiydi. Gece avluda yattı. Ses, kılıç taşıyıcısının tonunda: "Anlat. Kurtulursun." Eirene ağzını açmadı. Sabah kalktı. Köye dönmedi. Dönmek, kapıyı aralamaktı. Yola, başka bir yöne, devam. İlk mühür, henüz yedi değildi. Tek ağızdı. Tutuyordu.
 
 Taş cebinde. Soğuk. Net. İleri. Geri yok. Yeterli.
-
-
-
-
-
-
-
 
 ---
 

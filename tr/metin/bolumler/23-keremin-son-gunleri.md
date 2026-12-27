@@ -22,7 +22,7 @@ Beş parmak, ince, bir kadın eli. Defterin ilk sayfasında, mürekkebi solmuş.
 
 Sonra, bir gece — neden yaptığını kendisi de tam bilmeden — eski görüntüyü modern bir örnekle karşılaştırmayı düşündü.
 
-Arşiv'in ilk yıllarında, tarihi parmak izleri üzerine çalışırken kendi küçük deneme veri kümelerini hazırlamışlardı. Test için Kerem ve Ren, kendi izlerini gönüllü olarak paylaşmıştı. Kayıtlarda adları yerine iki kod vardı. Kerem o eski görüntüyü test koleksiyonuna karşılaştırılmak üzere verdi.
+Arşiv'in ilk yıllarında, tarihî parmak izleri üzerine çalışırken kendi küçük deneme veri kümelerini hazırlamışlardı. Test için Kerem ve Ren, kendi izlerini gönüllü olarak paylaşmıştı. Kayıtlarda adları yerine iki kod vardı. Kerem o eski görüntüyü test koleksiyonuna karşılaştırılmak üzere verdi.
 
 Ekran bir sonuç gösterdi.
 
@@ -58,7 +58,7 @@ Son şifreli video kaydı, kaybolmasından bir gün önce hazırlanmıştı.
 
 Ren onu haftalar sonra dinledi. Kayıt büyük ölçüde İngilizceydi. Kerem'in sesi yorgundu, ama o eski sıcaklık hâlâ oradaydı.
 
-"Ren. Eğer bunu dinliyorsan, muhtemelen ben artık ulaşılabilir değilim. Panik yapma. Ya da yap, ama sonra dur, nefes al, üçe kadar say. Hatırlıyor musun, bana öğrettiğin şey. Antik muhafızlar da öyle yapmış. Gemide bir gece sandığa cevap vermemişler. Eirene omza el koymuş. Ben bunu bir dipnotta okudum, ya da rüyamda gördüm, bilmiyorum. Komik, değil mi? İki bin yıl, hâlâ aynı numara: dur ve nefes al."
+"Ren. Eğer bunu dinliyorsan, muhtemelen ben artık ulaşılabilir değilim. Panik yapma. Ya da yap, ama sonra dur, nefes al, üçe kadar say. Hatırlıyor musun, bana öğrettiğin şey. Antik muhafızlar da öyle yapmış. Gemide bir gece sandığa cevap vermemişler. Eirene omza el koymuş. Ben bunu bir dipnotta okudum ya da rüyamda gördüm, bilmiyorum. Komik, değil mi? İki bin yıl, hâlâ aynı numara: dur ve nefes al."
 
 Ardından iki kelimeyi Türkçe söyledi. Ren bu kelimeleri Kerem'le yazışmalarından biliyordu: *Cevap verme.*
 

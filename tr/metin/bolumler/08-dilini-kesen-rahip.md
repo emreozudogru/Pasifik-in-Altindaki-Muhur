@@ -22,9 +22,9 @@ Kimse ne dediğini duymadı. Ama herkes, rahibin her sabah biraz daha aydınland
 
 "O, herkese adıyla seslenir," dedi Eirene. "Bu, sevgi değil. Bu, bir avcının, avının adını öğrenmesidir."
 
-Ama rahip onu duymuyordu. Çünkü duymak istemiyordu. En-Nakar'ın en sevdiği insan buydu: bir cevap arayan, ve cevabı bulduğunda artık soru sormayan.
+Ama rahip onu duymuyordu. Çünkü duymak istemiyordu. En-Nakar'ın en sevdiği insan buydu: bir cevap arayan ve cevabı bulduğunda artık soru sormayan.
 
-Rahip, sandığın içindeki sesin, tanrısı olduğuna inandı. Kendi tanrısının, yüzyıllar önce bu varlığın içine hapsedildiğini, ve şimdi onu kurtarmaya geldiğini düşündü. Hikâyeyi tersine çevirmişti — kurtarıcıyla tutsağın yerini değiştirmişti. En-Nakar buna engel olmadı. Tam tersine, besledi. Çünkü bir insanın kendi kurtuluş hikâyesini ona hizmet olarak görmesi, zincirlerin en sağlamıydı.
+Rahip, sandığın içindeki sesin, tanrısı olduğuna inandı. Kendi tanrısının, yüzyıllar önce bu varlığın içine hapsedildiğini ve şimdi onu kurtarmaya geldiğini düşündü. Hikâyeyi tersine çevirmişti — kurtarıcıyla tutsağın yerini değiştirmişti. En-Nakar buna engel olmadı. Tam tersine, besledi. Çünkü bir insanın kendi kurtuluş hikâyesini ona hizmet olarak görmesi, zincirlerin en sağlamıydı.
 
 ---
 
@@ -42,7 +42,7 @@ Eirene, rahibi sabaha kadar yaşatmaya çalıştı. Kanı durdurdu, yarayı dağ
 
 Şafakta rahip ayağa kalktı. Eirene'ye baktı. Konuşamıyordu artık; ama gözleriyle bir şey söyledi. Bir özür değildi. Bir veda da değildi. Bir davetti: *Gel. Bu huzur, sana da var.*
 
-Sonra döndü, kıyıdaki kayalığa yürüdü, ve kendini boşluğa bıraktı.
+Sonra döndü, kıyıdaki kayalığa yürüdü ve kendini boşluğa bıraktı.
 
 Aşağıda deniz onu aldı. Rahip bağırmadı.
 
@@ -56,7 +56,7 @@ Lu Shen yanına geldi. "Onu durduramazdık," dedi. "Kendi geldi. Kendi gitti."
 
 Lu Shen cevap veremedi.
 
-Çünkü işte En-Nakar'ın asıl sorusu buydu, ve iki bin yıl sonra bir başka kadına, bir çay evinde, neredeyse aynı kelimelerle sorulacaktı: *Direnmek bu kadar acı verirken, neden direniyorsun? Başka çaren var mı sanıyorsun?*
+Çünkü işte En-Nakar'ın asıl sorusu buydu ve iki bin yıl sonra bir başka kadına, bir çay evinde, neredeyse aynı kelimelerle sorulacaktı: *Direnmek bu kadar acı verirken, neden direniyorsun? Başka çaren var mı sanıyorsun?*
 
 Eirene o gece uyumadı. Ama teslim de olmadı. Ve belki de mühür, tam olarak buydu: cevabı olmayan soruyla, ona teslim olmadan, aynı çadırda uyuyabilmek.
 
@@ -70,7 +70,7 @@ O öğleden sonra, kervan mola verdiğinde, genç bir muhafız (balmumu hâlâ k
 
 Ertesi gece başka bir nöbetçi rüyasında rahibi gördü. Dilsiz adam, sandığın yanında gülümsüyor, eliyle gel diyordu. Nöbetçi uyandı, sandığa doğru üç adım attı. Sonra Eirene'nin uzattığı balmumunu hatırladı, geri döndü. Rüyayı kimseye anlatmadı.
 
-Şafakta Anadolu'lu usta sandığın iplerini yokladı. Elleri kan içindeydi. Lu Shen, yasaklar listesine "huzur" kelimesini eklemek için papirüsünü açtı. Kalemi uzun süre elinde kaldı. Sonunda yazmadı; o kelimenin de bir isme dönüşmesinden korktu.
+Şafakta Anadolulu usta sandığın iplerini yokladı. Elleri kan içindeydi. Lu Shen, yasaklar listesine "huzur" kelimesini eklemek için papirüsünü açtı. Kalemi uzun süre elinde kaldı. Sonunda yazmadı; o kelimenin de bir isme dönüşmesinden korktu.
 
 Kervan yola çıktığında genç muhafız arkadan yetişti. Bu kez Eirene’nin yanında yürüdü. Bir kürekçi rahibin sözünü tekrarlamaya yeltendi, yuttu. Denizin tuzu rüzgârda hissediliyordu.
 

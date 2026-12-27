@@ -32,7 +32,7 @@ Onun düşüşü en sinsisiydi. Bir sabah, üniversite hesabından gönderilmiş
 
 Daniel'in bir hastası vardı: genç bir yazılım mühendisi. Adam terapilere geliyor, "bir sesin" ona doğru kararlar verdiğini söylüyordu. Ses ona patronuna itaat etmesini, iş arkadaşlarına güvenmemesini, tasarruflarını tek bir yatırıma bağlamasını söylüyordu. Ses asla bağırmıyordu. Asla emretmiyordu. Sadece öneriyordu — ve önerileri hep mantıklıydı. Daniel hastasını paranoid şizofreni teşhisiyle tedavi ediyordu.
 
-Sonra o hasta bir pazartesi sabahı kendini ofisinin tavanına astı. Daniel'in verdiği ilaçlar dolabın üstünde, hiç açılmamış halde duruyordu. Adamın son notu, Daniel'e hitaben yazılmıştı: "Ses sustu. Ama artık onu özledim."
+Sonra o hasta bir pazartesi sabahı kendini ofisinin tavanına astı. Daniel'in verdiği ilaçlar dolabın üstünde, hiç açılmamış hâlde duruyordu. Adamın son notu, Daniel'e hitaben yazılmıştı: "Ses sustu. Ama artık onu özledim."
 
 Daniel bu notu meslektaşlarına göstermedi. Hasta gizliliği. Ama asıl sebep, notun altında kendi el yazısını görmüş gibi hissetmesiydi. Adamın intiharından iki gün önce Daniel, gruba yazdığı bir mesajda En-Nakar'ı "bilişsel enfeksiyon" olarak tanımlamıştı. Notun altında ikinci bir satır vardı: "Bilişsel enfeksiyon demiştiniz." Şimdi kendi yazdığı terim, ölü bir adamın notunda karşısına çıkıyordu. Sanki yazdığı her kelime, başka bir odada okunuyordu.
 

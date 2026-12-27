@@ -10,7 +10,7 @@ Kara ile başladı.
 
 Önce dağlar vardı — yakaladıkları vadiden doğuya, güneşin doğduğu yöne. Atlarla, sonra yürüyerek. Yükseklerde hava inceldi, dudaklar çatladı, her nefes göğüste bir bıçak gibi durdu. Geceleri soğuk, battaniyelerin içinden kemiğe işliyordu; sabahları çadır bezleri buz tutuyor, çözülürken çıtırdıyordu. Toprak değişti: önce kırmızı kil, sonra çakıl, sonra ayak tabanını acıtan keskin kaya. Atların nalları aşındı, sonra atlar tükendi, sonra yürümek tek yol oldu.
 
-Sandık, üç katlı bir tabuttu ve onu sırayla taşıdılar: sedir ağacı dıştan, kurşun ortada, cilalı siyah taş içeride. Ağırdı — omuzlarda iz bırakan, dizleri büken bir ağırlık. Sedir, terden ve yağmurdan sonra küflü bir koku almıştı; kurşun, dokununca tuhaf bir soğukluk veriyordu, yaz güneşinin altında bile. Ama asıl tuhaf olan şuydu: taşıdıkça hafiflemiyor, ağırlaşıyordu — sanki içindeki şey, her gün biraz daha çok şey biliyordu onlar hakkında, ve bildikçe ağırlaşıyordu.
+Sandık, üç katlı bir tabuttu ve onu sırayla taşıdılar: sedir ağacı dıştan, kurşun ortada, cilalı siyah taş içeride. Ağırdı — omuzlarda iz bırakan, dizleri büken bir ağırlık. Sedir, terden ve yağmurdan sonra küflü bir koku almıştı; kurşun, dokununca tuhaf bir soğukluk veriyordu, yaz güneşinin altında bile. Ama asıl tuhaf olan şuydu: taşıdıkça hafiflemiyor, ağırlaşıyordu — sanki içindeki şey, her gün biraz daha çok şey biliyordu onlar hakkında ve bildikçe ağırlaşıyordu.
 
 Geçtikleri köyler onları hatırlamadı. Çünkü Mühürcüler iz bırakmıyordu: ne isim söylüyor, ne hikâye anlatıyor, ne de yüzlerini gösteriyordu. Bir kervan gibi geldiler, bir kervan gibi gittiler. Geride yalnızca bir tedirginlik kaldı; köylüler, neden o gece çocuklarını içeri çağırdıklarını ertesi gün hatırlamadı.
 
@@ -48,7 +48,7 @@ Matematikçi cevap vermedi. Sadece gülümsedi — yolculuk boyunca ilk ve son k
 
 Lu Shen papirüsü katladı, cebine koydu. Kelimeyi okudu, ama matematikçinin neden onu bıraktığını o an anlayamadı. Yıllar sonra, dünyanın öbür ucunda, obsidyen bir odanın önünde, o papirüsü açıp masaya koyacaktı. Kelime şuydu: **isim.** Matematikçi, ölmeden önce, dördüncü mührü bırakmıştı — onlara değil, geleceğe.
 
-Eirene, cesedi toprağa vermeden önce adamın ellerine son kez baktı. Donmuş, açık parmaklara. İçinden, *Hesabın tuttu mu sonunda?* diye sordu. Cevap yoktu. Sadece on parmak vardı, ve hiçbir denklem onları geri getiremezdi.
+Eirene, cesedi toprağa vermeden önce adamın ellerine son kez baktı. Donmuş, açık parmaklara. İçinden, *Hesabın tuttu mu sonunda?* diye sordu. Cevap yoktu. Sadece on parmak vardı ve hiçbir denklem onları geri getiremezdi.
 
 O gece, Mühürcülerden biri yüksek sesle ağladı.
 
@@ -77,10 +77,3 @@ Eirene taşını sıktı. Soğuk. Net. Yola devam.
 Öğleden sonra kervan dar bir geçide girdi. Rüzgâr tuz getirdi; deniz henüz görünmüyordu. Yaşlı muhafız sandığa sırtını döndü, yürüdü. "Adım," fısıltısı rüyadan kalmıştı; balmumu bastırılmıştı. Eirene su uzattı. İçti. Teşekkür yok. Lu Shen papirüsü açmadı. Matematikçinin kelimesi cebinde, *isim*, henüz masaya konmamıştı. Konmak, dördüncü mühür olurdu; erken. Pers rahibi dua etmedi yine. Astronom suskun. Boş yer, tozda, hâlâ hissediliyordu. Kimse oturmadı oraya. Oturmak, isim koymak gibiydi. Geçit daraldı. Kervan sıkıştı, sustu. Sandık tırnak atmadı. İyi. Susmak, o geçitte, tek silahtı.
 
 Çıktılar. Gölge. Su. Yola devam. Taş soğuk. Net.
-
-
-
-
-
-
-

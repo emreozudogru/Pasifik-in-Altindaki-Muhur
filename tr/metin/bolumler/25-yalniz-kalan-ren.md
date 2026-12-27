@@ -108,7 +108,6 @@ Ayrılmadan önce hastanede doldurduğu formda bir satıra takılmıştı gözü
 
 Otel odasına döndüğünde perdeyi çekti. Deniz manzarası yoktu; sadece beton ve bir klima borusu. Yine de çekti. Elleri, bilmediği bir alışkanlıkla, panjur arar gibi kenara gitti. Yoktu. Sadece kumaş. Ren oturdu. Anneannesinin cümlesi, on beşinci yüzyıl keşişinin örtüsü, balıkçı karısının panjuru, Morita'nın panosu: aynı hareket. Bakmamak. Cevap vermemek. Telefon masada, sessizde. Ekran karanlık. İyi. Ren uyumadı. Perde kapalı kaldı.
 
-
 Şimdi Voss'un sorusu kulağında çınlıyordu. *Arakawa'nın sandığı neden Kagoshima'dan çıktı?* Sandığı gönderen aile. Annesinin köyü. Annesinin ailesinin soyadı. Ren bir bağlantı kurdu ve mide bulantısı gibi bir şey hissetti. Hocası onu öğrenci olarak seçmemişti belki. Belki de o, daha doğmadan seçilmişti. İki bin yıl önce, bir taşa basılan bir parmakla.
 
 Ve Ren, bu düşünceye karşı bütün varlığıyla isyan etti.
@@ -117,7 +116,7 @@ Ve Ren, bu düşünceye karşı bütün varlığıyla isyan etti.
 
 İşte tam burada Ren, kaderin kendisinden daha ağır bir şeyle yüzleşti: kaderin, seçimi ortadan kaldırmadığıyla. Soy onu kapıya getirmiş olabilirdi. Ama kapının önünde durmak ya da arkasını dönüp gitmek — bu hâlâ ona aitti. Morita kaçabilirdi, kaçmadı. Anneannesi o eski ezgiyi unutabilirdi, unutmadı. Hiçbiri zorlanmamıştı; her biri, kaderin getirdiği yükü, kendi elleriyle bir kez daha kaldırmıştı. Kader bir kapıydı; ama o kapıdan geçmek, her seferinde yeni bir karardı.
 
-Ren kalabilirdi. Reddedebilirdi de. Voss tam da bunu umuyordu belki — reddetmesini, bırakmasını, "bu benim hikâyem değil" demesini. Ama Ren reddetmedi. İstemeden, küskün, yorgun — ama reddetmedi. Çünkü bu onun araştırması değildi; mirasıydı. Ve mirası taşımamak da bir seçimdi, taşımak da. O, ikincisini seçti. İstemediği halde seçti. Belki de gerçek bedel buydu: zorla değil, isteyerek; ama isteyerek de değil, sadece — başka türlü de yapabileceğini bile bile.
+Ren kalabilirdi. Reddedebilirdi de. Voss tam da bunu umuyordu belki — reddetmesini, bırakmasını, "bu benim hikâyem değil" demesini. Ama Ren reddetmedi. İstemeden, küskün, yorgun — ama reddetmedi. Çünkü bu onun araştırması değildi; mirasıydı. Ve mirası taşımamak da bir seçimdi, taşımak da. O, ikincisini seçti. İstemediği hâlde seçti. Belki de gerçek bedel buydu: başka bir yol varken, istemediği yükü kendi eliyle kaldırmak.
 
 Ve mirası taşımanın bedeli ağırdı. Ren, Voss'un teklifini reddetmenin annesiyle arasındaki son bağı da koparmasını gerektirdiğine inanmıştı.
 
@@ -146,7 +145,3 @@ Otel odasında perdeyi çekti. Telefonu sessizdeydi. Ekranda annesinin mesajın�
 Ertesi öğle annesinin mesajı hâlâ açılmamıştı. Kırmızı nokta. Küçük bir panjur. Annesi nefes alıyordu. İyi ki. Yine de Ren aramadı. Bildirime tıklamamak, o öğle, sekizinci mührün provasıydı. Yarım saniye. Yeterli sandı. Yeterli değildi belki.
 
 Akşam bildirimi sildi, mesajı değil. Perde kapalı. İki iz, boşluk. Boşluk durdu. Ren de.
-
-
-
-

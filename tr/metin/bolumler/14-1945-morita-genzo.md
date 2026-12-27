@@ -16,7 +16,7 @@ Nagasaki'den sonra yedinci mühür kanamaya başladı.
 
 Kuroshima'da, yedinci mührün kanamaya başladığı günlerin ardından, bir sabah her şey farklı başladı.
 
-Morita Genzo şafaktan önce uyandı. Hep şafaktan önce uyanırdı; bunun bir nedeni yoktu, sadece bedeni böyle öğrenmişti. Yetmiş yaşındaydı. Dizleri ağrıyordu, elleri nasırlı ve yorgundu. Parmak eklemleri sabahları kilitli kalır, ancak ocağın başında ısındıktan sonra açılırdı. Kırk yıldır bu adanın kıyısında yaşıyordu. Balık tutar, yağmur suyu biriktirir, ayda bir anakaradan erzak alırdı. Son beş yıldır tek başınaydı. Konuşacağı kimsesi yoktu; bazen kendi sesini duymak için denize bir şeyler söylerdi, sonra bunun aptalca olduğunu düşünüp susardı. Görevi basitti: adayı izlemek.
+Morita Genzo şafaktan önce uyandı. Hep şafaktan önce uyanırdı; bunun bir nedeni yoktu, sadece bedeni böyle öğrenmişti. Yetmiş yaşındaydı. Dizleri ağrıyordu, elleri nasırlı ve yorgundu. Parmak eklemleri sabahları kilitli kalır, ancak ocağın başında ısındıktan sonra açılırdı. Kırk yıldır bu adanın kıyısında yaşıyordu. Balık tutar, yağmur suyu biriktirir, ayda bir ana karadan erzak alırdı. Son beş yıldır tek başınaydı. Konuşacağı kimsesi yoktu; bazen kendi sesini duymak için denize bir şeyler söylerdi, sonra bunun aptalca olduğunu düşünüp susardı. Görevi basitti: adayı izlemek.
 
 Neyi izlediğini bilmiyordu.
 
@@ -34,7 +34,6 @@ Evde bir pencere vardı. Denize bakan taraf. Dede onu tahta panoyla örtmüştü
 
 O sabah, daha güneş doğmadan panoyu kontrol etti. Çiviler yerindeydi. Hideko yoktu; ölmüştü. Yine de eli panoya gitti. Tahtaların arasından açıklayamadığı soluk bir ışık sızıyordu. Morita pencereyi açmadı. Bakmak, bir tür cevap vermek gibi geldi. Tüfeğini alıp evden çıktı. Pano arkada kaldı, örtülü, dilsiz. Keşişin örtüsü, balıkçı karısının panjuru, yerli gencin tahtası: aynı el, farklı yüzyıl. Morita bilmiyordu. Elleri biliyordu.
 
-
 Bir kez, dedenin ölümünden sonra, sandıkta sarı bir kâğıt bulmuştu. Üzerinde eski bir el yazısı, okunaksız. Tek net satır: *Ses gelirse ağız açma.* Morita kâğıdı yakmıştı. Kül, ocağın dibinde kalmıştı. Yine de cümle aklında duruyordu. Kapı aralanınca, karısının sesi "Gel" dediğinde, o cümle omzuna bir el gibi konacaktı. Geç, ama konacaktı.
 
 Bu kuralları dedesi, ona da kendi dedesi öğretmişti. Zincir öyle geriye uzanıyordu ki başı görünmüyordu. Morita ailesi yüzyıllardır bu kıyıdaydı; çok daha öncesinde başka adlar taşımışlar, başka kıyılardan gelmişlerdi. Kimse artık ilk bekçinin kim olduğunu, neyi koruduğunu bilmiyordu. Yalnızca bir huy kalmıştı ailelerinde: denizin o köşesine dönük, sebebi unutulmuş bir tedirginlik. Morita bunu bir görev sanıyordu. Belki bu, iki bin yıl önce bir kadının taşa bastırdığı parmağın hâlâ süren titreşimiydi; belki bir çocuğun, dedesinin elini yıllarca izlemesinden kalmış bir alışkanlık. Onu buraya bağlayan miras, onu buradan koruyacak şeyin de bir parçasıydı. Ama o gece anlaşılacaktı ki, aynı miras hem kapıyı kapatabilir hem de açabilir.
@@ -43,11 +42,11 @@ Kıyıya çıktığında denizin ölü balıklar bıraktığını gördü. Yüzl
 
 Morita durdu. Bunu daha önce hiç görmemişti.
 
-Rüzgar yoktu ama ağaçlar sallanıyordu. Yapraksız, rüzgarda eğilmiş yaşlı çamlar, esinti olmadan, kendi içlerinden bir titremeyle sallanıyordu. Güneş yoktu ama gölgeler uzamıştı. Gölgeler yanlış yöne düşüyordu — denize doğru değil, adanın ortasına doğru. Işık değil, karanlık bir kaynaktan yayılıyordu sanki; adanın göbeğinde bir şey, bütün gölgeleri kendine çekiyordu. Morita kendi gölgesine baktı. O da içeri doğru uzanıyordu. Gölgesi, ondan önce davranmış, çoktan kapıya doğru yürümeye başlamıştı.
+Rüzgâr yoktu ama ağaçlar sallanıyordu. Yapraksız, rüzgârda eğilmiş yaşlı çamlar, esinti olmadan, kendi içlerinden bir titremeyle sallanıyordu. Güneş yoktu ama gölgeler uzamıştı. Gölgeler yanlış yöne düşüyordu — denize doğru değil, adanın ortasına doğru. Işık değil, karanlık bir kaynaktan yayılıyordu sanki; adanın göbeğinde bir şey, bütün gölgeleri kendine çekiyordu. Morita kendi gölgesine baktı. O da içeri doğru uzanıyordu. Gölgesi, ondan önce davranmış, çoktan kapıya doğru yürümeye başlamıştı.
 
 Taşların arasından sıcak buhar çıkıyordu. İnce, kıvrılan dumanlar, kayaların çatlaklarından, soluk soluğa yükseliyordu. Morita bir taşa dokundu. Sıcaktı. Bütün ada, ayağının altında, tıpkı yaz öğlelerinde ısınan bir hayvan gibi sıcaktı — ama güneş henüz doğmamıştı; yaz bile sabahın bu saatindeki sıcaklığı açıklamıyordu. Hava, yanık demir gibi kokuyordu. Ve bir ses vardı — ya da sesin yokluğu vardı. Kuşlar susmuştu. Deniz susmuştu. Köpekler bile, kıyının ötesindeki köyde, çoktan susmuştu. Bütün ada, soluğunu tutmuş bir adam gibi bekliyordu.
 
-Morita taşıdığı tüfeği eline aldı. Paslıydı. Son temizleyeli aylar olmuştu. Adada kullanacağını hiç düşünmemişti. Elinde ağır ve yabancı duruyordu; bir alet gibi değil, bir özür gibi.
+Morita omzunda taşıdığı tüfeği eline aldı. Paslıydı. Son temizleyeli aylar olmuştu. Adada kullanacağını hiç düşünmemişti. Elinde ağır ve yabancı duruyordu; bir alet gibi değil, bir özür gibi.
 
 Adanın ortasına doğru yürüdü. Her adımda bir şey içinde ona "dur" diyordu. Yürümeye devam etti. Lav tünelinin ağzına vardığında nefesini tuttu. Sıcaklık aniden yükselmişti. Obsidyen duvarlar terliyordu; siyah taşın yüzeyinde ince bir nem tabakası vardı, sanki duvarlar canlıydı ve korkudan terliyordu. Tünelin sonundaki kapı — iki bin yıldır kapalı olması gereken kapı — aralanmıştı.
 
@@ -57,7 +56,7 @@ Kapı tamamen açılmamıştı. Sadece aralanmıştı. Ve o aralıktan, çok yav
 
 Ada nefes alıyordu. İlk kez.
 
-Kapının aralığından bir koku geliyordu. Çürüme değil. Yanık et değil. Deniz yosunu değil. Eski kağıt kokusu. Kuru kan ve toz. Bir de başka bir şey: toprağın çok derininden gelen, ağır, metalik bir sıcaklık. Sanki dünyanın merkezine inen bir kuyu açılmıştı. Koku Morita'nın boğazına yerleşti, dilinin altına oturdu; yutkundu ama gitmedi.
+Kapının aralığından bir koku geliyordu. Çürüme değil. Yanık et değil. Deniz yosunu değil. Eski kâğıt kokusu. Kuru kan ve toz. Bir de başka bir şey: toprağın çok derininden gelen, ağır, metalik bir sıcaklık. Sanki dünyanın merkezine inen bir kuyu açılmıştı. Koku Morita'nın boğazına yerleşti, dilinin altına oturdu; yutkundu ama gitmedi.
 
 Kapının taşlarına baktı. Üzerlerinde semboller vardı. Mısır hiyeroglifleri, Sanskrit işaretleri, eski Çin karakterleri. Bir tanesini tanıdı — dedesinin öğrettiği, anlamını bilmediği bir işaret. Çocukken dede bu işareti bir çubukla kumun üzerine çizmiş, sonra hemen silmişti. "Bunu kimseye çizme," demişti. Nedenini söylememişti. Şimdi aynı işaret, iki bin yıllık taşın üzerinde, Morita'ya bakıyordu. İşaretin hemen yanında, çok soluk, beş parmak izi duruyordu. Parmaklar inceydi. Bir kadın eli. Binlerce yıl önce basılmış, hâlâ duruyordu.
 
@@ -97,7 +96,7 @@ Ses sustu.
 
 İki kere söyledi.
 
-Kapının aralığından rüzgar çıktı. Sıcak. Ağır. Bu kez içeri çekmedi; sadece dışarı verdi. Uzun bir nefes, sabırlı ve doymuş.
+Kapının aralığından rüzgâr çıktı. Sıcak. Ağır. Bu kez içeri çekmedi; sadece dışarı verdi. Uzun bir nefes, sabırlı ve doymuş.
 
 Üçüncüde sesi kırıldı. Duayı bitiremedi. Dudakları kelimeyi aradı ama bulamadı; sanki kelime, tam o anda, ağzından çekilip alınmıştı.
 
@@ -121,11 +120,11 @@ Derin. Rahat. Neredeyse sevgi dolu. Bir babanın, hata yapan çocuğuna gülmesi
 
 "Teşekkür ederim," dedi içerisi. "Kapıyı açtın."
 
-Morita bıçağı bırakamadı; eli, sapladığı yerde kilitlenmişti. Sonra bir şey — belki bir el, belki sadece o ağır sıcaklık — onu nazikçe kavradı. İtmedi. Çekmedi. Sadece tuttu. Morita direnmedi. Direnecek bir şey yoktu. Korkutan da bu değildi. Korkutan, içinde bir yerin rahatlamasıydı: kırk yıllık nöbet bitmişti, ve bedeni, bilmeden, bunu bir izin gibi karşılıyordu.
+Morita bıçağı bırakamadı; eli, sapladığı yerde kilitlenmişti. Sonra bir şey — belki bir el, belki sadece o ağır sıcaklık — onu nazikçe kavradı. İtmedi. Çekmedi. Sadece tuttu. Morita direnmedi. Direnecek bir şey yoktu. Korkutan da bu değildi. Korkutan, içinde bir yerin rahatlamasıydı: kırk yıllık nöbet bitmişti ve bedeni, bilmeden, bunu bir izin gibi karşılıyordu.
 
-Morita o gece adadan ayrılmadı. Tünelden kıyıya nasıl indiğini hatırlamadan bir kayanın üzerine oturdu. Denize baktı. Deniz siyahtı. İçinde yıldızların ters görüntüsü vardı. Gökyüzü bomboştu; yukarıda yıldız yoktu, ama aşağıda, suyun derininde, yıldızlar parlıyordu. Dünya ters dönmüştü, ya da Morita ters dönmüştü. Ayırt edemiyordu.
+Morita o gece adadan ayrılmadı. Tünelden kıyıya nasıl indiğini hatırlamadan bir kayanın üzerine oturdu. Denize baktı. Deniz siyahtı. İçinde yıldızların ters görüntüsü vardı. Gökyüzü bomboştu; yukarıda yıldız yoktu, ama aşağıda, suyun derininde, yıldızlar parlıyordu. Dünya ters dönmüştü ya da Morita ters dönmüştü. Ayırt edemiyordu.
 
-Üçüncü kuralı hatırladı. Deniz siyaha dönerse kaçma. Kaçmadı. Ama dördüncü kuralı da hatırladı, ve şimdi, çok geç olarak, onu anladı: Çünkü kaçarsan o da gelir. Demek mesele kaçmamak değildi. Mesele, kalsa da gitse de farkın kalmamasıydı. Kapı çoktan açılmıştı.
+Üçüncü kuralı hatırladı. Deniz siyaha dönerse kaçma. Kaçmadı. Ama dördüncü kuralı da hatırladı ve şimdi, çok geç olarak, onu anladı: Çünkü kaçarsan o da gelir. Demek mesele kaçmamak değildi. Mesele, kalsa da gitse de farkın kalmamasıydı. Kapı çoktan açılmıştı.
 
 Sabaha kadar orada kaldı. Ne zaman gözlerini kapatsa, beş parmak izi görüyordu. Taşın üzerinde. İnce. Sessiz. Sanki bir şey söylüyordu. Ama ne söylediğini anlayamıyordu. Bir kadının eliydi; çok uzaktan, çok eski bir yerden, ona bir şey sormaya çalışıyordu. Morita o soruyu hiç duymadı. Onu duyabilecek birinin gelmesine birkaç kuşak daha vardı.
 
