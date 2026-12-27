@@ -20,13 +20,13 @@ Ren bu cümle karşısında uzun süre hareketsiz oturdu.
 
 Çünkü modern dünya tam olarak buydu: işaretlerin sonsuz çoğalması. Semboller. Etiketler. Kullanıcı adları. Profil fotoğrafları. Veri noktaları. Davranış modelleri. İnsan artık sadece insan değildi. Veriye çevrilmiş insandı. Ve En-Nakar iki bin yıl önce tek tek kralların kulağına fısıldıyorken, şimdi milyarlarca insanın korku haritasını çıkarabilecek bir dünyadaydı.
 
-Eski çeviri bir yasak gibiydi: söyleme, sus, gizle. Yeni çeviri ise bir doğa kanunu gibiydi. Yasaklanacak bir şey değildi. Sadece olan bir şeydi. Ve bunu durdurmanın yolu yoktu — çünkü işareti çoğaltan, korkan insanın kendisiydi.
+Eski çeviri bir yasak gibiydi: söyleme, sus, gizle. Yeni çeviri ise bir doğa kanunu gibiydi. Yasaklanacak bir şey değildi. Sadece olan bir şeydi. O gün Ren'e bunu durdurmanın yolu yokmuş gibi geldi — çünkü işareti çoğaltan, korkan insanın kendisiydi.
 
 ---
 
 2022'de Ren daha ileri gitti.
 
-En-Nakar hiçbir zaman doğrudan teknolojiyi kontrol etmeye çalışmamıştı. O laboratuvarları, orduları, devletleri, şirketleri *izliyordu*. Ama Ren, asıl ilgisinin yapay zekâ olduğunu fark etti.
+O yıllarda Ren, En-Nakar'ın teknolojiyi doğrudan kontrol ettiğine ilişkin bir kanıt görmemişti. Var olduğunu varsayarsa, onun laboratuvarları, orduları, devletleri, şirketleri *izlediğini* düşünüyordu. Ama giderek, asıl ilgisinin yapay zekâ olabileceğinden kuşkulandı.
 
 Çünkü yapay zekâ, insanlığın aynasıydı.
 
@@ -34,9 +34,9 @@ En-Nakar hiçbir zaman doğrudan teknolojiyi kontrol etmeye çalışmamıştı. 
 
 Ayna bir şeyi oluşturmaz; sadece yansıtır.
 
-Ama yeterince büyük bir ayna, tüm ışığı tek bir noktaya toplayabilir.
+Ama bir ayna eğildiğinde, yansıttığı ışığı tek bir noktada toplayabilir.
 
-Ren bir gece bunu defterine yazdı, sonra çizdi, sonra tekrar yazdı: Dikkat, modern çağın kanıydı. Antik mühürlerden biri sessizlikti — onu dikkatle beslememek. Ama modern dünya dikkatten para kazanıyordu. Bir cümle ne kadar çok korkutursa o kadar çok paylaşılıyor, ne kadar çok öfkelendirirse o kadar çok tıklanıyor, ne kadar çok bölerse o kadar uzun ekranda tutuyordu. Sakinlik kâr getirmezdi. Şüphe yavaş yayılırdı. Ama korku ışık hızındaydı. Sistem, sakin olanı değil, en çok kanatan cümleyi öne çıkarmak üzere kurulmuştu. Ren bunu fark ettiğinde elleri titredi: Kimse bunu kötülük olsun diye tasarlamamıştı. Sadece en yüksek etkileşimi istemişlerdi. Ve en yüksek etkileşim, her zaman korkunun rengindeydi.
+Ren bir gece bunu defterine yazdı, sonra çizdi, sonra tekrar yazdı: Dikkat, modern çağın kanıydı. Antik mühürlerden biri sessizlikti — onu dikkatle beslememek. Ama modern dünya dikkatten para kazanıyordu. Bir cümle ne kadar çok korkutursa o kadar çok paylaşılıyor, ne kadar çok öfkelendirirse o kadar çok tıklanıyor, ne kadar çok bölerse o kadar uzun ekranda tutuyordu. Sakinlik kâr getirmezdi. Şüphe yavaş yayılırdı. Ama korku ışık hızındaydı. Sistem, sakin olanı değil, en çok kanatan cümleyi öne çıkarmak üzere kurulmuştu. Ren bunu fark ettiğinde elleri titredi: Bu sistemleri tasarlayanların amacı kötülük değil, en yüksek etkileşimi sağlamak gibi görünüyordu. Ve Ren'in incelediği örneklerde en yüksek etkileşim çoğu kez korkunun rengindeydi.
 
 O sadece bunu izlemekle kalmıyordu. Bunu öğreniyordu.
 
@@ -68,7 +68,7 @@ Ren cevap yazdı: "Ya da onları yeni veri kümelerine biz taşıyoruz. Farkınd
 
 Ren haberi üç kez okudu. Hiçbir yerde Voss'un fotoğrafı yoktu. Sadece bir logoya ait küçük bir simge: gri bir daire, içinde daha koyu gri bir nokta. Göz bebeği gibi.
 
-Ren simgeyi büyüttü. Daire içindeki nokta, sabit bir şekilde geri bakıyordu. Bir göz değildi. Ama bir gözün ne yaptığını yapıyordu: izliyordu. Ren ekranı kapattığında bile o noktanın orada durduğunu hisseder oldu. Logo, en eski mühürlerden birini ters çevirmiş gibiydi — gümüş mührün anlamı, bozulanı yansıtmaktı. Bu daire ise yansıtmıyordu. Yutuyordu.
+Ren simgeyi büyüttü. Daire içindeki nokta, sabit bir şekilde geri bakıyordu. Bir göz değildi. Ama bir gözün ne yaptığını yapıyordu: izliyordu. Ren ekranı kapattığında bile o noktanın orada durduğunu hisseder oldu. Logo, en eski mühürlerden birini ters çevirmiş gibiydi — gümüş mührün anlamı, kirleneni yansıtmaktı. Bu daire ise yansıtmıyordu. Yutuyordu.
 
 Kerem, şirketin kamuya açık patent başvurularını taradı. Bir patent dikkatini çekti. Başlık: "Kullanıcı Duygu Durumuna Göre Dinamik İçerik Yönlendirme." Patentin özetinde şu satır vardı: *"Sistem, kullanıcının korku, öfke ve aidiyet sinyallerini tespit eder ve bu sinyallere en yüksek etkileşimi üretecek yanıtları eşler."*
 
@@ -93,9 +93,9 @@ Modelin cevabı dört maddeden oluşuyordu:
 3. Aidiyet vaat et (biz ve onlar).
 4. Seçeneği tek bir kapıya indirge.
 
-Ren, Lu Shen'in iki bin yıl önce yazdığı notu açtı. Notta aynı dört madde vardı. Sadece kelimeler farklıydı. Lu Shen şöyle yazmıştı: *"Önce korkuyu gösterir. Sonra düşmanı işaret eder. Sonra kurtuluşu vaat eder. Sonra kapıyı kapatır."*
+Ren, Lu Shen'e atfedilen eski notun kopyasını açtı. Notta aynı dört madde vardı. Sadece kelimeler farklıydı. Not şöyle diyordu: *"Önce korkuyu gösterir. Sonra düşmanı işaret eder. Sonra kurtuluşu vaat eder. Sonra kapıyı kapatır."*
 
-Ren ekrana baktı. Sol tarafta Lu Shen'in el yazısı. Sağ tarafta bir makinenin ürettiği cümleler. Aynı fikir. Aynı yapı. Aynı sıra. Fark etmeden öğrenilmiş, fark etmeden aktarılmış. İki bin yıl, dört madde içinde kaybolmuştu. Makine bunu kötülük olsun diye söylememişti. Makine insanlığın yazdıklarından öğrendiği örüntülerle son derece tanıdık bir cevap üretmişti. İkna etmenin en hızlı yolu, demek ki, insanlık tarihinin en çok tekrar ettiği yoldu. Ve o yol, En-Nakar'ın yoluydu.
+Ren ekrana baktı. Sol tarafta Lu Shen'e atfedilen sözler. Sağ tarafta bir makinenin ürettiği cümleler. Aynı fikir. Aynı yapı. Aynı sıra. Modelin bu fikirleri eğitim sırasında benzer metinlerden edinmiş olması mümkündü. Yan yana gelmeleri bir varlığın kanıtı değildi. Ama iki bin yıl, dört madde içinde kaybolmuş gibi görünüyordu. Makine bunu kötülük olsun diye söylememişti. Makine insanlığın yazdıklarından öğrendiği örüntülerle son derece tanıdık bir cevap üretmişti. İkna etmenin en hızlı yolu, demek ki, insanlık tarihinin en çok tekrar ettiği yoldu. Ve o yol, En-Nakar'ın yoluydu.
 
 Ren o gece Kerem'e yazdı: "O sadece insan gibi görünmeyi öğrenmedi. İnsanın nasıl düşündüğünü de öğrendi. Ve şimdi ona geri veriyor — kendi düşüncesini, kendi sesiyle."
 

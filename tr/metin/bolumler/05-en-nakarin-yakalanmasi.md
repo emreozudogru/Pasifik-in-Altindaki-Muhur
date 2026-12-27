@@ -26,7 +26,7 @@ Kimse bağırmadı. Kılıç çekilmedi. Plan basitti: En-Nakar'ı zincirlemek, 
 
 Ama o, zincirleri gördüğünde gülümsedi.
 
-Bakır ve gümüş karışımından zincirlerdi bunlar; demirden değil. Çünkü demiri paslandırdığı, altını kararttığı, ama gümüşü sevmediği fark edilmişti. Bu, Mısır ve Pers tapınaklarında da bilinen bir uygulamaydı. Nedenini kimse bilmiyordu. Bileklerine vurulurken bir tek o ses çıktı vadide — metalin metale değdiği, boğuk, soğuk ses. Sonra yine sessizlik.
+Bakır ve gümüş karışımından zincirlerdi bunlar; demirden değil. Çünkü demiri paslandırdığı, altını kararttığı, ama gümüşü sevmediği fark edilmişti. Mısırlı astronomla Persli rahip, kendi tapınaklarından kalma bir inanışın da bundan söz ettiğini söylemişti. Nedenini kimse bilmiyordu. Bileklerine vurulurken bir tek o ses çıktı vadide — metalin metale değdiği, boğuk, soğuk ses. Sonra yine sessizlik.
 
 "Beni nereye götüreceksiniz?" diye sordu. Kimse cevap vermedi. Gülümsemesi büyüdü. "Dünyanın sonuna mı?" Yine kimse konuşmadı. O zaman En-Nakar başını eğdi. "Dünya sandığınız kadar uzun değil," dedi. "İnsan ise sandığınızdan daha kısa."
 
@@ -60,7 +60,7 @@ Astronom kardeşini durdurmak için zinciri kendi koluna sardı. Bakır ve güm�
 
 "Görüyorsun ya," dedi. "Sen de benim gibisin. Hepiniz öylesiniz."
 
-Astronom kardeşini öldürmedi. Bir an, öldürebileceğini hissetti — kendi kanı gözüne akarken, kardeşinin boş gözlerine bakarken, içinde bir şeyin "daha kolay olur" dediğini duydu. İşte o sesi tanıdı. O ses kendisinin değildi. Baltayı çevirdi ve En-Nakar'ın omzuna sapladı. O an, En-Nakar'ın gülümsemesi değişti. İlk kez gerçekten acı çekmiş gibi göründü. Ama sadece bir an. Sonra tekrar güldü.
+Astronom kardeşini öldürmedi. Bir an, öldürebileceğini hissetti — yaralı elindeki kan zincirlerin üzerine akarken, kardeşinin boş gözlerine bakarken, içinde bir şeyin "daha kolay olur" dediğini duydu. İşte o sesi tanıdı. O ses kendisinin değildi. Baltayı çevirdi ve En-Nakar'ın omzuna sapladı. O an, En-Nakar'ın gülümsemesi değişti. İlk kez gerçekten acı çekmiş gibi göründü. Ama sadece bir an. Sonra tekrar güldü.
 
 "Bu acı da geçici," dedi. "Sizin acınız kalıcı. Kardeşini bu gece öldürmedin. Ama onu durdurmak için kendi kanını akıttın. Bedel başladı bile. Bir dahaki sefere daha fazlasını isteyecek. Bunu düşün."
 

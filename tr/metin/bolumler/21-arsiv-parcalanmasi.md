@@ -6,9 +6,9 @@ Konferanstan sonraki gün Ren gruba yazdı. "Onu gördüm." İlk cevap Kerem'den
 
 Bundan sonra olaylar hızlı gelişti.
 
-Ama hızlı derken, gürültülü değildi. Bir bomba gibi değil. Bir buzulun erimesi gibi. Sessiz, kaçınılmaz, parça parça. Hiçbiri aynı anda olmadı. Her biri tek tek, sırayla, sanki birileri listeyi yukarıdan aşağıya okuyormuş gibi. Ve Ren sonradan fark etti ki, çekilenlerin hiçbiri zorlanmamıştı. Hepsi kendi ayaklarıyla geri çekildi. Hepsi haklıydı. En korkutucu kısmı buydu.
+Ama hızlı derken, gürültülü değildi. Bir bomba gibi değil. Bir buzulun erimesi gibi. Sessiz, kaçınılmaz, parça parça. Hiçbiri aynı anda olmadı. Her biri tek tek, sırayla, sanki birileri listeyi yukarıdan aşağıya okuyormuş gibi. Ve Ren sonradan fark etti ki, hepsi farklı yollarla baskı altına alınmıştı. Yine de çekilme kararı, görünüşte kendilerine aitti. Ren'e göre her birinin haklı bir nedeni vardı. En korkutucu kısmı buydu.
 
-Ren grubun mesaj akışını günlerce izledi. Önce mesajlar seyrekleşti. Sonra biri sustu, sonra bir başkası. Kimse "ayrılıyorum" demedi; sadece bir gün cevap vermez oldular. Ren onları suçlayamadı. Çünkü her ayrılma, dışarıdan bakıldığında makul bir karardı. Bir anne çocuğunu koruyordu. Bir akademisyen kariyerini kurtarıyordu. Bir hekim mesleğini savunuyordu. Hiçbiri korkak değildi. Hepsi sadece, hayatlarının en savunmasız noktasında dokunulmuştu. Ve o noktaya dokunmak için kimsenin onları tehdit etmesine gerek yoktu — sadece o noktanın nerede olduğunu bilmek yeterliydi.
+Ren grubun mesaj akışını günlerce izledi. Önce mesajlar seyrekleşti. Sonra biri sustu, sonra bir başkası. Kimse "ayrılıyorum" demedi; sadece bir gün cevap vermez oldular. Ren onları suçlayamadı. Çünkü her ayrılma, dışarıdan bakıldığında makul bir karardı. Bir anne çocuğunu koruyordu. Bir akademisyen kariyerini kurtarıyordu. Bir hekim mesleğini savunuyordu. Hiçbiri korkak değildi. Hepsine hayatlarının en savunmasız yerinden dokunulmuştu. Bazılarına açık bir tehdit, bazılarına kendi içinden gelen bir fısıltı yetmişti.
 
 ---
 
@@ -30,15 +30,15 @@ Onun düşüşü en sinsisiydi. Bir sabah, üniversite hesabından gönderilmiş
 
 **Daniel** — Amerikalı psikiyatrist. Otuz yıllık deneyim. En sakin, en rasyonel Arşiv üyesi.
 
-Daniel'in bir hastası vardı: genç bir yazılım mühendisi. Adam terapilere geliyor, "bir sesin" ona doğru kararlar verdiğini söylüyordu. Ses ona patronuna itaat etmesini, iş arkadaşlarına güvenmemesini, tasarruflarını tek bir yatırıma bağlamasını söylüyordu. Ses asla bağırmıyordu. Asla emretmiyordu. Sadece öneriyordu — ve önerileri hep mantıklıydı. Daniel hastasını paranoid şizofreni teşhisiyle tedavi ediyordu.
+Daniel'in bir hastası vardı: genç bir yazılım mühendisi. Adam terapilere geliyor, "bir sesin" ona doğru kararlar verdiğini söylüyordu. Ses ona patronuna itaat etmesini, iş arkadaşlarına güvenmemesini, tasarruflarını tek bir yatırıma bağlamasını söylüyordu. Ses asla bağırmıyordu. Asla emretmiyordu. Sadece öneriyordu — ve önerileri hep mantıklıydı. Daniel, paranoid belirtilerin öne çıktığı bir şizofreni tanısıyla hastasını tedavi ediyordu.
 
 Sonra o hasta bir pazartesi sabahı kendini ofisinin tavanına astı. Daniel'in verdiği ilaçlar dolabın üstünde, hiç açılmamış hâlde duruyordu. Adamın son notu, Daniel'e hitaben yazılmıştı: "Ses sustu. Ama artık onu özledim."
 
-Daniel bu notu meslektaşlarına göstermedi. Hasta gizliliği. Ama asıl sebep, notun altında kendi el yazısını görmüş gibi hissetmesiydi. Adamın intiharından iki gün önce Daniel, gruba yazdığı bir mesajda En-Nakar'ı "bilişsel enfeksiyon" olarak tanımlamıştı. Notun altında ikinci bir satır vardı: "Bilişsel enfeksiyon demiştiniz." Şimdi kendi yazdığı terim, ölü bir adamın notunda karşısına çıkıyordu. Sanki yazdığı her kelime, başka bir odada okunuyordu.
+Daniel bu notu Arşiv grubuna göndermedi. Hasta gizliliği. Ama asıl sebep, notun altında kendi el yazısını görmüş gibi hissetmesiydi. Adamın intiharından iki gün önce Daniel, gruba yazdığı bir mesajda En-Nakar'ı "bilişsel enfeksiyon" olarak tanımlamıştı. Notun altında ikinci bir satır vardı: "Bilişsel enfeksiyon demiştiniz." Şimdi kendi yazdığı terim, ölü bir adamın notunda karşısına çıkıyordu. Sanki yazdığı her kelime, başka bir odada okunuyordu.
 
 Daniel'i asıl çökerten o notun bir cümlesiydi: "Ses sustu. Ama artık onu özledim." Çünkü bu, bir hastalığın değil, bir bağımlılığın itirafıydı. O ses adama hiçbir zaman zorla bir şey yaptırmamıştı. Sadece ona, kendisi olmaktan daha kolay bir yol sunmuştu. Ve adam o yolu, en sonunda, özlemişti. Daniel otuz yıllık kariyerinde yüzlerce hasta görmüştü; ama ilk kez, hastalığın insandan ne aldığını değil, insana ne verdiğini düşündü. Bir efendi. Bir gerekçe. Karar verme yükünden kurtulmak. Belki de asıl hastalık buydu — ve belki herkes, az ya da çok, ona açıktı.
 
-Hasta gizliliği ihlali soruşturması açıldığında Daniel hiçbir şey söylemedi. Savunma yapmadı. Çünkü suçlu olup olmadığından emin değildi. Otuz yıl boyunca insan zihninin karanlık odalarına girmiş, her seferinde ışığı yakıp çıkmıştı. Şimdi ilk kez, çıkamadığı bir odadaydı. Gruba "Bu paranoya olabilir," diye yazdı. Aslında paranoyanın kendisi olmadığını biliyordu. Ama bilmek, kabul etmekten daha kolaydı. O da çekildi — bir hekim olarak değil, teşhis koyamadığı bir hasta olarak.
+Hastanın ölümünden sonra Daniel'in Arşiv'le hangi hasta bilgilerini paylaştığına ilişkin bir gizlilik soruşturması açıldı. Daniel hiçbir şey söylemedi. Savunma yapmadı. Çünkü suçlu olup olmadığından emin değildi. Otuz yıl boyunca insan zihninin karanlık odalarına girmiş, her seferinde ışığı yakıp çıkmıştı. Şimdi ilk kez, çıkamadığı bir odadaydı. Gruba "Bu paranoya olabilir," diye yazdı. Aslında yaşananların yalnızca kendi kuşkularından ibaret olduğuna inanmıyordu. Ama bilmek, kabul etmekten daha kolaydı. O da çekildi — bir hekim olarak değil, teşhis koyamadığı bir hasta olarak.
 
 ---
 

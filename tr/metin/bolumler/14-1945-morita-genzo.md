@@ -58,7 +58,7 @@ Ada nefes alıyordu. İlk kez.
 
 Kapının aralığından bir koku geliyordu. Çürüme değil. Yanık et değil. Deniz yosunu değil. Eski kâğıt kokusu. Kuru kan ve toz. Bir de başka bir şey: toprağın çok derininden gelen, ağır, metalik bir sıcaklık. Sanki dünyanın merkezine inen bir kuyu açılmıştı. Koku Morita'nın boğazına yerleşti, dilinin altına oturdu; yutkundu ama gitmedi.
 
-Kapının taşlarına baktı. Üzerlerinde semboller vardı. Mısır hiyeroglifleri, Sanskrit işaretleri, eski Çin karakterleri. Bir tanesini tanıdı — dedesinin öğrettiği, anlamını bilmediği bir işaret. Çocukken dede bu işareti bir çubukla kumun üzerine çizmiş, sonra hemen silmişti. "Bunu kimseye çizme," demişti. Nedenini söylememişti. Şimdi aynı işaret, iki bin yıllık taşın üzerinde, Morita'ya bakıyordu. İşaretin hemen yanında, çok soluk, beş parmak izi duruyordu. Parmaklar inceydi. Bir kadın eli. Binlerce yıl önce basılmış, hâlâ duruyordu.
+Kapının taşlarına baktı. Üzerlerinde Morita'nın okuyamadığı semboller vardı — sonradan Mısır hiyeroglifleri, eski Hint ve Çin yazıları diye tarif edilecek işaretler. Yalnızca bir tanesini tanıdı — dedesinin öğrettiği, anlamını bilmediği bir işaret. Çocukken dede bu işareti bir çubukla kumun üzerine çizmiş, sonra hemen silmişti. "Bunu kimseye çizme," demişti. Nedenini söylememişti. Şimdi aynı işaret, iki bin yıllık taşın üzerinde, Morita'ya bakıyordu. İşaretin hemen yanında, çok soluk, beş parmak izi duruyordu. Parmaklar inceydi. Bir kadın eli. Binlerce yıl önce basılmış, hâlâ duruyordu.
 
 Morita parmak izine dokunmadı. Eli havada kaldı. Bir an, o ince izin sıcak olabileceğini düşündü — sanki taşın altında hâlâ bir nabız varmış gibi. Sonra elini indirdi.
 

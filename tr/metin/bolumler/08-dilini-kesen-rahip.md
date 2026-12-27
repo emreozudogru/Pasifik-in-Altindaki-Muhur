@@ -24,7 +24,7 @@ Kimse ne dediğini duymadı. Ama herkes, rahibin her sabah biraz daha aydınland
 
 Ama rahip onu duymuyordu. Çünkü duymak istemiyordu. En-Nakar'ın en sevdiği insan buydu: bir cevap arayan ve cevabı bulduğunda artık soru sormayan.
 
-Rahip, sandığın içindeki sesin, tanrısı olduğuna inandı. Kendi tanrısının, yüzyıllar önce bu varlığın içine hapsedildiğini ve şimdi onu kurtarmaya geldiğini düşündü. Hikâyeyi tersine çevirmişti — kurtarıcıyla tutsağın yerini değiştirmişti. En-Nakar buna engel olmadı. Tam tersine, besledi. Çünkü bir insanın kendi kurtuluş hikâyesini ona hizmet olarak görmesi, zincirlerin en sağlamıydı.
+Rahip sandığın içindeki sesin tanrısına ait olduğuna inandı. Kendi tanrısının, yüzyıllar önce bu varlığın içine hapsedildiğini ve şimdi onu kurtarmaya geldiğini düşündü. Hikâyeyi tersine çevirmişti — kurtarıcıyla tutsağın yerini değiştirmişti. En-Nakar buna engel olmadı. Tam tersine, besledi. Çünkü bir insanın kendi kurtuluş hikâyesini ona hizmet olarak görmesi, zincirlerin en sağlamıydı.
 
 ---
 

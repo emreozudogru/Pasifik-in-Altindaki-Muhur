@@ -12,11 +12,11 @@ Kara ile başladı.
 
 Sandık, üç katlı bir tabuttu ve onu sırayla taşıdılar: sedir ağacı dıştan, kurşun ortada, cilalı siyah taş içeride. Ağırdı — omuzlarda iz bırakan, dizleri büken bir ağırlık. Sedir, terden ve yağmurdan sonra küflü bir koku almıştı; kurşun, dokununca tuhaf bir soğukluk veriyordu, yaz güneşinin altında bile. Ama asıl tuhaf olan şuydu: taşıdıkça hafiflemiyor, ağırlaşıyordu — sanki içindeki şey, her gün biraz daha çok şey biliyordu onlar hakkında ve bildikçe ağırlaşıyordu.
 
-Geçtikleri köyler onları hatırlamadı. Çünkü Mühürcüler iz bırakmıyordu: ne isim söylüyor, ne hikâye anlatıyor, ne de yüzlerini gösteriyordu. Bir kervan gibi geldiler, bir kervan gibi gittiler. Geride yalnızca bir tedirginlik kaldı; köylüler, neden o gece çocuklarını içeri çağırdıklarını ertesi gün hatırlamadı.
+Geçtikleri köyler onları hatırlamadı. Çünkü Mühürcüler iz bırakmıyordu: ne isim söylüyor, ne hikâye anlatıyor, ne de yüzlerinin hatırlanacağı kadar uzun kalıyorlardı. Bir kervan gibi geldiler, bir kervan gibi gittiler. Geride yalnızca bir tedirginlik kaldı; köylüler, neden o gece çocuklarını içeri çağırdıklarını ertesi gün hatırlamadı.
 
-En-Nakar artık konuşmuyordu.
+En-Nakar sustu.
 
-Vadiden ayrıldıktan sonra uzun bir süre yüksek sesle konuşmadı. Ama susması, yokluğu değildi. Susması, bir tür çalışmaydı. Konuşmak yerine, rüya göndermeye başladı.
+Vadiden ayrıldıktan sonra uzun süre sesi duyulmadı. Ama susması, yokluğu değildi. Susması, bir tür çalışmaydı. Konuşmak yerine, rüya göndermeye başladı.
 
 İlk rüyayı bir muhafız gördü.
 

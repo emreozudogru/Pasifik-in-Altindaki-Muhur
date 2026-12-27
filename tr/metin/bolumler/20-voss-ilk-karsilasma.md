@@ -12,7 +12,7 @@ Ren normalde böyle etkinliklere gitmezdi. Kalabalık onu yorardı. Çok fazla y
 
 Geçmişteki kurum bağlantılarının ayrıntıları belirsizdi. Geçmişi fazla düzgündü. CV'sinde boşluk yoktu, ama her şey garip şekilde yüzeyseldi. Oxford, Berlin, Singapur, Washington. Danışmanlıklar, özel laboratuvarlar, kriz analizi ekipleri. Tarihler birbirini tutuyordu, başlıklar saygındı, hiçbir kurum onu reddetmemiş gibiydi. Ama Ren ne kadar aradıysa, adamın bir yüzünü bulamadı. Bir tek fotoğraf bile. Akademik bir veri tabanında, bir konferans afişinde, bir gazete köşesinde — hiçbir yerde. İsim her yerdeydi; insan hiçbir yerde.
 
-Ren bunu bir gece önce, Arakawa'nın bıraktığı kutuların arasında otururken fark etmişti. Hocasının el yazısı kenar notlarından biri aklına takılmıştı: *İsmi olan ama yüzü olmayanlardan korkun. Onlar kendilerini saklamıyorlar — sizi izlemek için yer açıyorlar.*
+Ren adamın adını bir gece önce, Arakawa'nın bıraktığı notların arasında otururken bir kez daha aramıştı. Hocasının el yazısı kenar notlarından biri aklına takılmıştı: *İsmi olan ama yüzü olmayanlardan korkun. Onlar kendilerini saklamıyorlar — sizi izlemek için yer açıyorlar.*
 
 O yüzden gelmişti.
 
@@ -78,7 +78,7 @@ Voss slaytı değiştirdi. Ekranda tek bir cümle belirdi:
 
 **"İnsan özgür kalmak istemez. Doğru efendiyi seçmek ister."**
 
-Ren bu cümleyi 2023’teki taramada görmüştü. Forum yazısı 2019 tarihliydi. Voss bunu başka bir yerden almış olabilirdi. Yine de aynı sözü şimdi o salonda duymak, ekrandaki bir eşleşmeden daha ürkütücüydü.
+Ren bu cümleyi 2023’teki taramada görmüştü. Forum yazısı 2019 tarihliydi. Voss bunu başka bir yerden almış olabilirdi. Yine de aynı sözü şimdi o salonda görmek, eski bir veri kümesindeki eşleşmeden daha ürkütücüydü.
 
 Salondaki bazı kişiler not aldı.
 
