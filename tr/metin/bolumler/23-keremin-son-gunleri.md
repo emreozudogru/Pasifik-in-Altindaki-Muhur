@@ -18,7 +18,7 @@ Kerem'in takıntısı, İstanbul defterindeki parmak iziydi.
 
 Beş parmak, ince, bir kadın eli. Defterin ilk sayfasında, mürekkebi solmuş. Defter yandıktan sonra elinde yalnızca yüksek çözünürlüklü fotoğraflar kalmıştı. Bir siber güvenlik mühendisi olarak bunlardan ne çıkarabileceğini sınamak istiyordu. Kerem o izi sayısallaştırdı. Çizgilerini, kıvrımlarını, kırık noktalarını bir biyometrik desene çevirdi. Sonra onu karşılaştırmaya başladı.
 
-Önce tarihsel örneklerle: Kuroshima taşlarından alınan kopyaları, Arakawa'nın sandığındaki izleri ve Nagasaki kilisesinin temel taşının fotoğrafını yan yana getirdi. Bazıları birbirinin kopyası olabilirdi; bağımsız izler olduklarından emin değildi. Yine de Nagasaki'deki ayrı taşta gördüğü birkaç çizginin eskilerle benzerliği tuhaftı.
+Önce tarihsel örneklerle: Ren'in sakladığı, Arakawa'nın sandığından gelen sürtme kopyasının görüntüsünü, İstanbul defterinin ilk sayfasının fotoğrafını ve Nagasaki kilisesinin temel taşının fotoğrafını yan yana getirdi. Bazıları birbirinin kopyası olabilirdi; bağımsız izler olduklarından emin değildi. Yine de Nagasaki'deki ayrı taşta gördüğü birkaç çizginin eskilerle benzerliği tuhaftı.
 
 Sonra, bir gece — neden yaptığını kendisi de tam bilmeden — eski görüntüyü modern bir örnekle karşılaştırmayı düşündü.
 
@@ -56,15 +56,19 @@ Silmeden önceki gece telefon çaldı. Bilinmeyen numara. Kerem baktı. Açmadı
 
 Son şifreli video kaydı, kaybolmasından bir gün önce hazırlanmıştı.
 
-Ren onu haftalar sonra dinledi. Kerem'in sesi yorgundu, ama o eski sıcaklık hâlâ oradaydı.
+Ren onu haftalar sonra dinledi. Kayıt büyük ölçüde İngilizceydi. Kerem'in sesi yorgundu, ama o eski sıcaklık hâlâ oradaydı.
 
-"Ren. Eğer bunu dinliyorsan, muhtemelen ben artık ulaşılabilir değilim. Panik yapma. Ya da yap, ama sonra dur, nefes al, üçe kadar say. Hatırlıyor musun, bana öğrettiğin şey. Antik muhafızlar da öyle yapmış. Gemide bir gece sandığa cevap vermemişler. Eirene omza el koymuş. Ben bunu bir dipnotta okudum, ya da rüyamda gördüm, bilmiyorum. Komik, değil mi? İki bin yıl, hâlâ aynı numara: dur ve nefes al. Cevap verme.
+"Ren. Eğer bunu dinliyorsan, muhtemelen ben artık ulaşılabilir değilim. Panik yapma. Ya da yap, ama sonra dur, nefes al, üçe kadar say. Hatırlıyor musun, bana öğrettiğin şey. Antik muhafızlar da öyle yapmış. Gemide bir gece sandığa cevap vermemişler. Eirene omza el koymuş. Ben bunu bir dipnotta okudum, ya da rüyamda gördüm, bilmiyorum. Komik, değil mi? İki bin yıl, hâlâ aynı numara: dur ve nefes al."
 
-Bak, sana bir şey söyleyecektim ama söylemeyeceğim. Çünkü söylersem, sen koşarsın. Ben de senin yerinde olsam koşardım. Onun istediği de bu zaten. O yüzden söylemiyorum. Kendin bulacaksın. Geç bulacaksın, ama doğru zamanda bulacaksın.
+Ardından iki kelimeyi Türkçe söyledi. Ren bu kelimeleri Kerem'le yazışmalarından biliyordu: *Cevap verme.*
+
+Kerem İngilizce devam etti:
+
+"Bak, sana bir şey söyleyecektim ama söylemeyeceğim. Çünkü söylersem, sen koşarsın. Ben de senin yerinde olsam koşardım. Onun istediği de bu zaten. O yüzden söylemiyorum. Kendin bulacaksın. Geç bulacaksın, ama doğru zamanda bulacaksın.
 
 Sadece şunu bil: yedinci mühür kan değildi. Yanlış çevirmişiz. Kan değil, bedel. Ve bedel..." Sesi bir an kesildi. "Bedel her zaman, onu en sevmediğin anda gelir. Hazır ol. Ama kahraman olma. Sakın kahraman olma."
 
-Kayıt orada bitiyordu. Ren dinlerken çekmecedeki kâğıdı düşündü. Do not answer. Kerem bilmeden aynı kapıyı işaret etmişti.
+Kayıt orada bitiyordu. Ren dinlerken çekmecedeki kâğıdı düşündü. Do not answer. Kerem bilmeden aynı kapıyı işaret etmişti; başka bir dilde, aynı iki kelimeyle.
 
 Kaydın yapıldığı günün ertesi günü havaalanı kayıtları, Kerem'in Bakü'ye uçtuğunu gösterdi. Bilet dijitaldi. Yüz tanıma geçmişti. Her şey tutarlıydı.
 

@@ -113,7 +113,7 @@ Arşiv üyeleri bu dönemde daha da tedirginleşti.
 
 Kerem, defterin fotoğraflarını paylaşırken bir kez daha uyardı: "Bu dosyayı indiren herkes risk altında. Unutmayın, işaret çoğaldıkça kapı genişler." Marta, çeviri çalışmalarını şifreli olarak paylaşıyordu. Daniel ise hastane kayıtlarındaki desenleri analiz ederken kendi notlarını silmeye başlamıştı. Ana, Brezilyalı uzman, veri setlerindeki anomalileri buldukça "Bu bir virüs gibi yayılıyor," diyordu.
 
-Ren, defterin dijital taramalarında garip bir şey fark etti: parmak izinin yanında her seferinde aynı kurşun lekesi ve kül parçası, piksel piksel tekrar ediyordu. Sanki eski bir ağırlık, yeni bir dile çevrilmişti. Taş, kurşun ve kül; şimdi piksel, bit ve gürültü. Mührün maddesi değişmişti ama mührün korkusu değişmemişti.
+Ren, aynı defter fotoğrafının dijital kopyalarında parmak izinin yanındaki kurşun lekesine, küçük kül parçasına dalıp kaldı. Kopyaların aynı görünmesi elbette bir anomali değildi. Onu huzursuz eden, eski izin artık en yeni ekranlarda bile kendisine bakıyor olmasıydı. Sanki eski bir ağırlık, yeni bir dile çevrilmişti. Taş, kurşun ve kül; şimdi piksel, bit ve gürültü. Mührün maddesi değişmişti ama mührün korkusu değişmemişti.
 
 Ren cevap yazmıyordu.
 

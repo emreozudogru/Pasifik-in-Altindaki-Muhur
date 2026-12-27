@@ -42,7 +42,7 @@ Kerem o gece uyuyamadı. Pusulayı defterin yanına koydu. İğne yine güneybat
 
 Defter Osmanlı Türkçesiyle yazılmıştı. Ama içinde daha eski bir metnin kopyası vardı. Metin, 16. yüzyılda Basra'dan gelen bir denizcinin anlattıklarını içeriyordu. Denizci, uzak doğuda "kara taşlı bir ada" gördüğünü ve oradaki keşişlerin "kapının altında konuşan adamdan" bahsettiğini yazmıştı.
 
-Kerem ertesi sabah sadece Ren'e yazdı. "Bir şey buldum," dedi. "Ama ne olduğunu bilmiyorum. Korkuyorum." Ren ona "Gönder," yazdı. Kerem defterin fotoğraflarını çekti. Parmak izini büyüttü. Ulaşabildiği görsel kayıtlarda hızlıca bir karşılaştırma yaptı; sonuç alamadı. Sonra fotoğrafları gruba gönderdi.
+Kerem ertesi sabah sadece Ren'e yazdı. "Bir şey buldum," dedi. "Ama ne olduğunu bilmiyorum. Korkuyorum." Ren ona "Gönder," yazdı. Kerem defterin fotoğraflarını çekti. Parmak izini büyüttü. Ulaşabildiği görsel kayıtlarda hızlıca bir karşılaştırma yaptı; sonuç alamadı. Sonra fotoğrafları gruba gönderdi; kullandığı pusulanın bir fotoğrafını da ekledi. Ren, Arakawa'nın kendisine bıraktığı kırık pusulaya benzetti onu. Mahfazaları farklıydı, ayrı nesnelerdi.
 
 Aynı hafta, Tokyo'da, Ren'in kapısı çalındı. Yaşlı bir Amerikalıydı. Elinde ince bir zarf. "Sato Ren misiniz?" diye sordu, boğuk bir Japoncayla. "Büyükbabam Ellis Warren. Nagasaki, kırk altı. Bunları sakladı. Ben de sakladım. Artık gücüm yetmiyor." Zarfın içinde sararmış, kenarları yanık bir kâğıt ve onun kıvrımına iliştirilmiş küçük, kararmış bir kurşun parçası vardı. Tek cümle, İngilizce: *Pain is the common language of man.* Altında, daha soluk, neredeyse silinmiş ikinci bir satır: *Do not answer.*
 
@@ -52,7 +52,7 @@ Adam omuz silkti. "Nagasaki’deki eski hastane kayıtlarını arıyormuşsunuz.
 
 Ren zarfı aldı. Teşekkür etti. Kapıyı kapattı. Kâğıdı camın önüne koydu. Dışarıda akşam. Bir an, aklından ileride tanıyacağı bir ses geçti; henüz adı yoktu. Yine de elini kâğıttan çekti. Cevap yazmadı. Kimseye sormadı. Kâğıdı Arakawa'nın kendisine verdiği notların arasına koydu. Kurşun parçasını da aynı çekmecede sakladı.
 
-Ertesi gün Kerem'e yazmayı düşündü: "Biri bana Nagasaki'den kâğıt getirdi." Yazmadı. Paylaşmak, işaret çoğaltmaktı. İşaret çoğaldıkça kapı genişlerdi; bunu defterde okumuştu. Kâğıdı yalnız taşıdı. Haftalarca cebinde, sonra çekmecede. Hastane koridorunda Voss "başka çaren yok" dediğinde, o cümle *Do not answer* ile çarpışacaktı. Ren o gün cevap vermeyecekti. Kâğıt, o anda, işe yarayacaktı.
+Ertesi gün Kerem'e bu zarfı anlatmayı düşündü: "Biri bana Nagasaki'den kâğıt getirdi." Yazmadı. Paylaşmak, işaret çoğaltmaktı. İşaret çoğaldıkça kapı genişlerdi; bunu defterde okumuştu. Kâğıdı yalnız taşıdı. Haftalarca cebinde, sonra çekmecede. Hastane koridorunda Voss "başka çaren yok" dediğinde, o cümle *Do not answer* ile çarpışacaktı. Ren o gün cevap vermeyecekti. Kâğıt, o anda, işe yarayacaktı.
 
 O gece, kâğıdı aldığı gece, rüya görmedi. Sabaha karşı bir kez uyandı. Camın önünde durdu. Perdeyi aralamadı. Deniz yoktu, sadece sokak lambası. Yine de o tarafa bakmamak, bir alışkanlık gibi geldi. İyi bir gece sayılırdı.
 

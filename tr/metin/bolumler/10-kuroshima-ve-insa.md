@@ -16,7 +16,7 @@ Tünele ilk inenler meşale taşıdı. Ama ateş, içeride farklı yanıyordu �
 
 Oda yuvarlaktı, ama yuvarlaklığı insan eli yapmamıştı. Tavanı bir kubbe gibi kapanıyor, dipte daralan bir koridora bağlanıyordu. Ses, burada geri dönüyordu. Bir adam fısıldasa, fısıltı duvarları dolaşıp arkasından geliyordu — kendi sesi, ama biraz değişmiş, biraz başkalaşmış. Bu yüzden Mühürcüler kararı verdiler: oda kapatılana kadar burada kimse gereksiz konuşmayacaktı. Ses, bu duvarların sevdiği yemekti.
 
-Eirene, cebindeki taşı tutuyordu — yedi yıllık yolculukta parmak izi derinleşmişti. Lu Shen, son yazı tomarını sıkıca kavramıştı; papirüs parçalarının çoğu yanmıştı. Anadolu’lu usta ise ellerindeki yaraları sayıyordu; her halka, her taş için bir yara. Üçü de aynı şeyi düşünüyordu: Burası, son durak olmalıydı.
+Eirene, cebindeki taşı tutuyordu — yedi yıllık yolculukta parmak izi sanki taşa işlemişti. Lu Shen, son yazı tomarını sıkıca kavramıştı; papirüs parçalarının çoğu yanmıştı. Anadolu’lu usta ise ellerindeki yaraları sayıyordu; her halka, her taş için bir yara. Üçü de aynı şeyi düşünüyordu: Burası, son durak olmalıydı.
 
 Hapishane yedi ayda inşa edildi.
 

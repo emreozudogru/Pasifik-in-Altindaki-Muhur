@@ -24,7 +24,7 @@ Altında modern el yazısıyla şu not vardı: “Parmak izi defterdekiyle aynı
 
 Ren zarfı yakmadı. Fotokopiyi üç parçaya böldü — tıpkı eski kayıtları böldüğü gibi. Bir parçayı bir öğrenciye, bir parçayı bir balıkçı müzesinin arşivine, bir parçayı da kendi çekmecesine koydu. Kimse bütünü görmeyecekti. Çünkü Eirene’nin sorusu bütün olarak sorulduğunda cevap vermiyordu. Sadece her nesil, kendi dilinde, kendi karanlığıyla, kendi duraklamasında cevaplanabiliyordu.
 
-Ren o gün Voss’u düşünmedi. En-Nakar’ı düşünmedi. Masasının üzerinde üç küçük şey duruyordu: parmak izi fotoğrafı, kurşun parçası ve yolculukta kırılan bir halkanın notu. Ren bunları çekmeceye koyarken, parmaklarını üç nesnenin üzerinde gezdirdi. Bir an, kendi parmak izinin eski izle neredeyse aynı hizaya geldiğini düşündü. Ama aralarında hâlâ o ince boşluk vardı. Sonra ışığı kapattı. Sadece şunu düşündü: İki bin yıl önce bir kadın hekim, korkunun tedavi edilemeyeceğini — sadece tanınabileceğini — anlamıştı. Ve belki de bu, taştan daha sağlam bir mühürdü.
+Ren o gün Voss’u düşünmedi. En-Nakar’ı düşünmedi. Masasının üzerinde üç küçük şey duruyordu: eski izin bir fotoğrafı, Warren'dan kalan kurşun parçası ve yolculukta kırılan bir halkaya ilişkin notun kopyası. Ren bunları çekmeceye koymadan, dosyadaki iki izin görüntüsünü bir kez daha yan yana açtı. Bir an, iki izin neredeyse aynı hizaya geldiğini düşündü. Ama aralarında hâlâ o ince boşluk vardı. Sonra ışığı kapattı. Sadece şunu düşündü: İki bin yıl önce bir kadın hekim, korkunun tedavi edilemeyeceğini — sadece tanınabileceğini — anlamıştı. Ve belki de bu, taştan daha sağlam bir mühürdü.
 
 ---
 
@@ -37,9 +37,9 @@ Oda loştu. Pencere perdesi otelin deniz manzarasını kesiyordu. Ren perdeyi ar
 Sabah, perdenin aralığından gri bir çizgi süzüldü. Ren aralamadı. Kahve demledi, içmedi. Soğudu. Yine de demlemek, bir tür düzen tutmaktı. Defterde *Cevap verme* satırı duruyordu. Yanına tarih yazmadı. Tarih, iz bırakırdı. İz, bazen kapı olurdu. O sabah kapı, içeriye doğru kapalı kaldı.
 
 
-O gece Ren, Kerem'in dosyasındaki iki parmak izini son kez yan yana koydu. Eirene'ninki. Kendininki. Bu kez ekranda örtüştüklerini gördü. Tam tamına. İki bin yıllık soru, sanki nihayet aynı eli bulmuştu. Ama Ren bunu bir zafer gibi hissetmedi. Bir kapanış gibi hissetti. Bedel ödenmişti — ve ödendiğinde, geriye sevinecek kimse kalmamıştı.
+O gece Ren, Kerem'in dosyasındaki iki parmak izini son kez yan yana koydu. Eirene'ninki. Kendininki. Bu kez ekranda örtüştüklerini gördü. Tam tamına. İki bin yıllık soru, sanki nihayet aynı eli bulmuştu. Ama Ren bunu bir zafer gibi hissetmedi. Bir kapanış gibi hissetti. Bedelin, annesinin ölümü değil, yanında geçiremediği aylar olduğuna inanmak istedi. Ama içinden bir ses başka bir hesap tutuyordu. Geriye sevinecek kimse kalmamıştı.
 
-Ren, Lu Shen'in son notunun kopyasını ve Eirene'nin kenarına düştüğü tek kelimeyi masasının çekmecesinde sakladı. Kerem’in şifreli dosyasından çıkardığı notların yanına. Arakawa’nın son e-postasının çıktısının altına. Ve boş bir kâğıdın üzerine sadece şunu yazdı: **Sekizinci mühür: dikkat.** Sonra ışığı kapattı. Dışarıda Tokyo parlıyordu. Milyonlarca ekran, milyonlarca ses, milyonlarca korku, milyonlarca arzu. Ve bir yerlerde, çok eski bir şey hâlâ dinliyordu.
+Ren, Arakawa'nın dosyalarındaki Lu Shen'in son notunun bir kopyasını, kenarındaki o tek kelimeyle birlikte masasının çekmecesinde sakladı. Kerem’in şifreli dosyasından çıkardığı notların yanına. Arakawa’nın son e-postasının çıktısının altına. Ve boş bir kâğıdın üzerine sadece şunu yazdı: **Sekizinci mühür: dikkat.** Sonra ışığı kapattı. Dışarıda Tokyo parlıyordu. Milyonlarca ekran, milyonlarca ses, milyonlarca korku, milyonlarca arzu. Ve bir yerlerde, çok eski bir şey hâlâ dinliyordu.
 
 Ama bu kez insanlar kendi içlerindeki sesi de dinlemeyi öğreniyordu. Körü körüne değil. Titreyerek. Şüphe ederek. Yavaşlayarak. Belki de bu yüzden, o gece Pasifik’teki kayalık adanın altında, iki bin yıllık taşların arasında, kırılmış eski kapı ilk kez dışarıya değil içeriye doğru kapandı.
 

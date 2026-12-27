@@ -46,7 +46,7 @@ Kimse gidişini görmedi. Kapıda nöbetçi vardı, kayıtlar tutuluyordu, ama h
 
 Yatağın altında iki şey buldular.
 
-Biri, kararmış bir kurşun parçasıydı — eski, çok eski, hiçbir modern silaha ait olmayan bir kurşun. Yanında bir kül lekesi vardı, tabanın taşına işlemiş, silinmeyen.
+Biri, kararmış bir kurşun parçasıydı. Warren yüzeyindeki aşınmayı görünce çok eski olabileceğini düşündü; nereden geldiğini bilmiyordu. Yanında tabanın taşına işlemiş, silinmeyen bir kül lekesi vardı.
 
 Diğeri, bir kâğıttı. Üzerinde tek bir cümle, İngilizce yazılmıştı — ama Warren bu adamın İngilizce bilmediğine yemin edebilirdi:
 

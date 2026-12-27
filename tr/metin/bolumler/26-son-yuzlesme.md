@@ -46,7 +46,7 @@ Bunun bir bedeli vardı. Voss bile söylemişti: yenmeye değmeyecek kadar ağı
 
 ---
 
-Ren önce küçük işler yaptı. Eski kayıtların kopyalarını üç parçaya böldü. Bir parçaya parmak izi sayfası, bir parçaya kurşun lekesi ve kül izleri, bir parçaya da yolculukta kırılan halkaların notları düştü. Her parçayı farklı kişilere verdi. Kimse bütünü bilmedi. Kimse tek başına kapıyı açamadı.
+Ren önce küçük işler yaptı. Eski kayıtların kopyalarını üç parçaya böldü. Bir parçaya parmak izi sayfası, bir parçaya kurşun lekesi ve kül izleri, bir parçaya da yolculukta kırılan halkaların notları düştü. Her parçayı farklı kişilere verdi. Dağıtılan kayıtların bütünü tek bir alıcıda toplanmadı. Kimse tek başına kapıyı açamadı.
 
 ---
 
@@ -69,7 +69,7 @@ Ne kadar ödeyeceğini bilmeden mührü vurma. Bir şeyi bilmenin, bir şeyi gö
 **Beş: Besleme.**
 En zor kural. Korkuyu ve nefreti büyüten işareti tekrar tekrar yayma. Onun etrafında dönüp durmak, ona yeni bir hayat verir. Bazen görmezden gelmeyi bilmek gerekir. Karanlığı tanımak ama ona tapmamak. Onu görmek ama ona dönüşmemek.
 
-Beş kuralı yazdıktan sonra Ren bir süre oturdu. Kalemi hâlâ elindeydi. Altıncı bir satır aklına geldi; listeye koymadı. Kendi defterinin iç kapağında daha önce yazdığı İngilizce cümleye baktı: *Do not answer.* Altına Türkçesini ekledi: *Cevap verme.* Hastane koridorunda, Voss'un "başka çaren yok"u karşısında ağzını kapatan şey buydu. Ohio'da bir çekmecede saklanmış kâğıttan, bir torunun elinden kendisine ulaşmıştı; listeden çok önce. Defteri kapattı. Altıncı satır, beş kuralın gölgesi olarak kaldı: dağıtılmayan, isimsiz, kişisel.
+Beş kuralı yazdıktan sonra Ren bir süre oturdu. Kalemi hâlâ elindeydi. Altıncı bir satır aklına geldi; listeye koymadı. Kendi defterinde daha önce alt alta yazdığı iki cümleye baktı: *Do not answer. Cevap verme.* Warren'ın dili, Kerem'in dili. Hastane koridorunda, Voss'un "başka çaren yok"u karşısında ağzını kapatan şey buydu. Ohio'da bir çekmecede saklanmış kâğıttan, bir torunun elinden kendisine ulaşmıştı; listeden çok önce. Defteri kapattı. Altıncı satır, beş kuralın gölgesi olarak kaldı: dağıtılmayan, isimsiz, kişisel.
 
 O gece kapı çalındı. Bir kez. Ren baktı. Gözetleme deliğinden koridor boştu. Yine de el kapı koluna gitti. Durdu. Warren'ın kâğıdı, Kerem'in videosu, Arakawa'nın açmadığı telefon: aynı işaret. Ren kolu bıraktı. "Kim o?" demedi. Demek, cevap vermek olurdu. Koridor sustu. Sabah peçete altında bir kart yoktu. Hiçbir şey yoktu. Belki rüzgâr. Belki deneme. Ren perdeyi çekti. Beton manzara. Yeterli.
 
