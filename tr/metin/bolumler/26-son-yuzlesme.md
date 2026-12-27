@@ -8,7 +8,7 @@ Ama önce, son bir kez, Voss'u gördü.
 
 ---
 
-Buluşmayı Ren istemedi. Voss da çağırmadı. Bir akşam, Ren'in kaldığı ucuz otel odasının kapısı çalındı — iki kez, yumuşakça, acelesi olmayan biri gibi — ve o oradaydı. Sanki hep oradaymış, sanki Ren'in onu beklediğini ondan daha iyi biliyormuş gibi. İçeri girdiğinde yanında o tanıdık sessizlik de girdi; odanın klimasının uğultusu, koridordan gelen ayak sesleri, hepsi bir ton alçaldı. Voss pencerenin önündeki sandalyeye oturdu. Dışarıda şehir, milyonlarca ekranıyla parlıyordu; soğuk, mavi-beyaz bir ışık, camda Voss'un siluetini bir gölgeye çeviriyordu.
+Buluşmayı Ren istemedi. Voss da çağırmadı. Bir akşam, Ren'in kaldığı ucuz otel odasının kapısı çalındı — iki kez, yumuşakça, acelesi olmayan biri gibi. Ren kapıyı ne zaman açtığını hatırlayamadı. Voss oradaydı. Sanki hep oradaymış, sanki Ren'in onu beklediğini ondan daha iyi biliyormuş gibi. İçeri girdiğinde yanında o tanıdık sessizlik de girdi; odanın klimasının uğultusu, koridordan gelen ayak sesleri, hepsi bir ton alçaldı. Voss pencerenin önündeki sandalyeye oturdu. Dışarıda şehir, milyonlarca ekranıyla parlıyordu; soğuk, mavi-beyaz bir ışık, camda Voss'un siluetini bir gölgeye çeviriyordu.
 
 "Soyunu öğrendin," dedi Voss. Soru değildi.
 
@@ -16,9 +16,9 @@ Ren cevap vermedi.
 
 "O zaman gerçeği de duymaya hazırsın." Voss ellerini birleştirdi; o ağır, dikkatli el hareketi. "İki bin yıl önce beni yakaladıklarını sandılar. Yedi yıl yol, yedi mühür, sayısız ölü. Büyük bir zafer. Ama sana bir sır vereyim, Ren — çünkü artık fark etmez. Beni kimse yakalamadı."
 
-Ren'in içi soğudu. Çünkü bunu zaten biliyordu. Prologdan beri, Eirene'nin şüphesinden beri, içinde duran soru buydu.
+Ren'in içi soğudu. Çünkü bunu zaten biliyordu. Eirene'nin kuşkusunu okuduğundan beri içinde duran soru buydu.
 
-"Bir bedeni hapsedebilirsin," diye devam etti Voss. "Bir fikri hapsedemezsin. O obsidyen odaya kapattıkları şey boş bir kabuktu. Ben çoktan dışarıdaydım — beni mühürleyenlerin içinde. Mühür bana bir hapishane değildi. Bir tapınaktı. İki bin yıl boyunca insanlar beni unutmamak için bekçiler yetiştirdi, korkular besledi, hikâyeler anlattı. Bana tapmadılar — benden korktular. Ve korku, tapınmadan daha iyi besler. Mührü ben kurdurdum, Ren. En büyük zaferim, yenilmiş gibi görünmekti."
+"Bir bedeni hapsedebilirsin," diye devam etti Voss. "Bir fikri hapsedemezsin. O obsidyen odaya bedenimi kapattılar. Ama ben çoktan dışarıda da vardım — beni mühürleyenlerin içinde. Mühür bana bir hapishane değildi. Bir tapınaktı. İki bin yıl boyunca insanlar beni unutmamak için bekçiler yetiştirdi, korkular besledi, hikâyeler anlattı. Bana tapmadılar — benden korktular. Ve korku, tapınmadan daha iyi besler. Mührü ben kurdurdum, Ren. En büyük zaferim, yenilmiş gibi görünmekti."
 
 "Neden bana anlatıyorsun?"
 
@@ -32,30 +32,30 @@ Kapıya yürüdü. Çıkmadan önce, ilk kez, sesinde bir şey vardı — zafer 
 
 "Beni durdurmak istiyorsan," dedi, "kimseyi kurtarmaya çalışma. Sadece besleme. Ve bil ki beslememek, kurtarmaktan çok daha pahalıdır."
 
-Sonra gitti. Ren kapıyı kilitledi. Kayıt cihazını kontrol etmedi. Çünkü artık biliyordu: orada yine sadece kendi nefesi olacaktı.
+Sonra gitti. Ren kapıyı kilitledi. Masada çalışan kayıt cihazını kapattı, kaydı dinlemedi. Çünkü artık biliyordu: orada yine sadece kendi nefesi olacaktı.
 
 ---
 
 O gece Ren uyumadı. Pencerenin önünde oturdu, Voss'un az önce oturduğu sandalyede, ve şehri izledi. Milyonlarca ışık. Milyonlarca ekran. Her birinin ardında bir insan, ve her insanın içinde küçük bir karanlık oda — Voss'un dilediği zaman seslenebileceği bir oda.
 
-Ve Voss'un ne dediğini anladı — ama umduğu gibi değil. Voss onu yıldırmak için gerçeği söylemişti. Bir zafer çığlığı gibi: *beni yenemezsin, çünkü ben senim.* Oysa aynı gerçek, ters çevrildiğinde, Eirene'nin iki bin yıl önce bıraktığı kapıydı. Eğer En-Nakar insanın içindeki korkuysa, onu dışarıda bir yerde aramak boştu. O ne bir adada, ne bir bedende, ne Voss'un yüzündeydi. O, her insanın kendi göğsündeydi. Ve tam da bu yüzden, her insan onu kendi içinde yenebilirdi — bir saniyelik bir duraksamayla.
+Ve Voss'un ne dediğini anladı — ama umduğu gibi değil. Voss onu yıldırmak için aynı gerçeği kendi açısından anlatmıştı. Bir zafer çığlığı gibi: *beni yenemezsin, çünkü ben senim.* Oysa Eirene'nin iki bin yıl önce bıraktığı soru bu değildi. En-Nakar korkunun kendisi değil, korkuyu kaçınılmaz bir karara çeviren fısıltıydı. Onu yalnızca bir adada ya da Voss'un yüzünde aramak boştu. Her insan kendi göğsünde, onu besleyecek ya da aç bırakacak bir karar taşıyordu. Bazen bir saniyelik bir duraksamayla.
 
 En-Nakar beslenmekle yaşıyordu. Korkuyla, öfkeyle, dikkatle. Demek onu sonsuza dek yenmenin yolu da buradaydı: beslememek. Hiç. Bir kahraman tarafından bir kez değil — milyonlarca sıradan insan tarafından, her gün, her saniye, sessizce.
 
-Bunun bir bedeli vardı. Voss bile söylemişti: yenmeye değmeyecek kadar ağır. Ren bedeli biliyordu artık; annesinin yüzünde, Kerem'in boş sandalyesinde, kendi silinecek adında görmüştü onu. Ama ödemeye karar vermişti — kendi adına değil, ondan sonra gelenler ödemesin diye. Eirene'nin sorusuna nihayet bir cevabı vardı: *Bedeli ben ödeyeceğim.*
+Bunun bir bedeli vardı. Voss bile söylemişti: yenmeye değmeyecek kadar ağır. Ren bedeli biliyordu artık; annesinin yüzünde, Kerem'in boş sandalyesinde, kendi silinecek adında görmüştü onu. Ama ödemeye karar vermişti — kendi payına düşeni başkasına ödetmemek için. Eirene'nin sorusuna nihayet bir cevabı vardı: *Bedeli ben ödeyeceğim.*
 
 ---
 
-Bunun yerine Ren küçük işler yaptı. Eski kayıtları üç parçaya böldü. Bir parçaya parmak izi sayfası, bir parçaya kurşun lekesi ve kül izleri, bir parçaya da yolculukta kırılan halkaların notları düştü. Her parçayı farklı kişilere verdi. Kimse bütünü bilmedi. Kimse tek başına kapıyı açamadı.
+Ren önce küçük işler yaptı. Eski kayıtların kopyalarını üç parçaya böldü. Bir parçaya parmak izi sayfası, bir parçaya kurşun lekesi ve kül izleri, bir parçaya da yolculukta kırılan halkaların notları düştü. Her parçayı farklı kişilere verdi. Kimse bütünü bilmedi. Kimse tek başına kapıyı açamadı.
 
 ---
 
-Kerem'in bağışıklık notlarını sadeleştirdi. Akademik makale gibi değil. Manifesto gibi değil. Komplo teorisi gibi hiç değil. Daha çok kullanma kılavuzu gibi. Adını koydu: **Sekizinci Mühür — Dikkat.**
+Kerem'in bağışıklık notlarını sadeleştirdi. Akademik makale gibi değil. Manifesto gibi değil. Komplo teorisi gibi hiç değil. Daha çok kullanma kılavuzu gibi. Kendi defterinde buna bir ad koydu: **Sekizinci Mühür — Dikkat.**
 
 Beş kuraldı.
 
 **Bir: Yavaşla.**
-Öfke, korku veya zafer hissiyle karar verme. On saniye bekle. On saniye, bir dürtüyle eylem arasındaki en eski mühürdür. Antik çağda buna nefes derlerdi. Şimdi aynı şey. Sadece daha hızlı yaşayan bir dünyada daha zor.
+Öfke, korku veya zafer hissiyle karar verme. Bir nefes kadar da olsa dur; mümkünse on saniye bekle. Mühür, sürenin uzunluğunda değil, bir dürtüyle eylem arasındaki seçimdedir. Antik çağda buna nefes derlerdi. Şimdi aynı şey. Sadece daha hızlı yaşayan bir dünyada daha zor.
 
 **İki: Kaynağı sorgula.**
 Bu bilgi nereden geliyor? Bu duyguyu kim besliyor? Bu düşman bana neden gösteriliyor? Soruların kendisi bir kalkandır. Çünkü cevabı bulamasan bile, soruyu sormak seni fısıltıdan bir adım uzaklaştırır. Ve bir ses sana "başka çaren yok" diyorsa, en çok o cümleden şüphe et. Çünkü o, fısıltının en eski yalanıdır: tek kapı diye sunulan yerde, görünmeyen bir kapı daha vardır.
@@ -67,13 +67,13 @@ Hiç kimse bütün gerçeği bilmemeli. Bilgi parçalanmalı, dağıtılmalı, i
 Ne kadar ödeyeceğini bilmeden mührü vurma. Bir şeyi bilmenin, bir şeyi görmenin, bir şeyi taşımanın bir bedeli vardır. Antik Mühürcüler bunu kanla ödedi. Modern insan ilişkileriyle, kariyerle, aidiyetle, huzurla öder. Bedeli geç ödemek, mührü geç vurmak demektir. Ve geç vurulan mühür tutmaz.
 
 **Beş: Besleme.**
-En zor kural. En-Nakar'ın en sevdiği şey dikkattir. Onun hakkında konuşmak, onu düşünmek, ona isim vermek, ondan nefret etmek: hepsi birer besindir. Sekizinci mühür, bazen görmezden gelmeyi bilmektir. Karanlığı tanımak ama ona tapmamak. Onu görmek ama ona dönüşmemek.
+En zor kural. Korkuyu ve nefreti büyüten işareti tekrar tekrar yayma. Onun etrafında dönüp durmak, ona yeni bir hayat verir. Bazen görmezden gelmeyi bilmek gerekir. Karanlığı tanımak ama ona tapmamak. Onu görmek ama ona dönüşmemek.
 
-Beş kuralı yazdıktan sonra Ren bir süre oturdu. Kalemi hâlâ elindeydi. Altıncı bir satır aklına geldi; listeye koymadı. Kendi defterinin iç kapağına, küçük harfle, İngilizce yazdı: *Do not answer.* Sonra Türkçesini: *Cevap verme.* Hastane koridorunda, Voss'un "başka çaren yok"u karşısında ağzını kapatan şey buydu. Daha eskiydi. Ohio'da bir çekmecede saklanmış bir kâğıttan, bir torunun elinden, bir gün kendisine gelecek bir cümleden. Henüz o kâğıdı almamıştı. Yine de cümle, listeden önce gelmişti. Defteri kapattı. Altıncı satır, beş kuralın gölgesi olarak kaldı: dağıtılmayan, isimsiz, kişisel.
+Beş kuralı yazdıktan sonra Ren bir süre oturdu. Kalemi hâlâ elindeydi. Altıncı bir satır aklına geldi; listeye koymadı. Kendi defterinin iç kapağında daha önce yazdığı İngilizce cümleye baktı: *Do not answer.* Altına Türkçesini ekledi: *Cevap verme.* Hastane koridorunda, Voss'un "başka çaren yok"u karşısında ağzını kapatan şey buydu. Ohio'da bir çekmecede saklanmış kâğıttan, bir torunun elinden kendisine ulaşmıştı; listeden çok önce. Defteri kapattı. Altıncı satır, beş kuralın gölgesi olarak kaldı: dağıtılmayan, isimsiz, kişisel.
 
 O gece kapı çalındı. Bir kez. Ren baktı. Gözetleme deliğinden koridor boştu. Yine de el kapı koluna gitti. Durdu. Warren'ın kâğıdı, Kerem'in videosu, Arakawa'nın açmadığı telefon: aynı işaret. Ren kolu bıraktı. "Kim o?" demedi. Demek, cevap vermek olurdu. Koridor sustu. Sabah peçete altında bir kart yoktu. Hiçbir şey yoktu. Belki rüzgâr. Belki deneme. Ren perdeyi çekti. Beton manzara. Yeterli.
 
-Kahve demledi. İçmedi. Soğudu. Yine de demlemek, bir tür sekizinci mühürdü: yarım saniye, sonra karar. O sabah karar, kapıyı açmamaktı. Voss kazanmadı. Ren de kazanmadı. Sadece, sofraya oturmakta bir saniye gecikti.
+Kahve demledi. İçmedi. Soğudu. Yine de demlemek, bir tür sekizinci mühürdü: yarım saniye, sonra karar. O sabah karar, kapıyı açmamaktı. Voss kazanmadı. Ren de kazanmadı. Sadece, kapının önünde bir saniye durdu.
 
 
 ---
@@ -92,9 +92,9 @@ Ve dünyanın görünmeyen bir yerinde, En-Nakar bunu hissetti. Çünkü onun a�
 
 Bazen birkaç saniye, bir mührün ilk taşıdır.
 
-Ren o gece son kâğıdı bir tren istasyonunun bankına bıraktı. İmza yok. Başlık yok. Sadece beş kural, küçük punto. Bir adam aldı, okudu, cebine koydu. Ren izlemedi uzun. İzlemek, sahiplenmek olurdu. Sahiplenmek, isim. Metroya bindi. Telefon kapalı. Voss yazmadı. Yazmasa da dinliyordu belki. Ren bilmedi. Bilmemek, o gece, bir tür mühürdü. Evde perde kapalı. Çay soğuk. Yarım saniye, defterde, hâlâ duruyordu: *Cevap verme.* Yeterli sandı. Yeterli değildi belki. Ama sofraya oturmakta gecikenler çoğalmıştı. İlk taş, bu kadardı.
+Ren o gece kâğıtlardan birini bir tren istasyonunun bankına bıraktı. İmza yok. Başlık yok. Sadece beş kural, küçük punto. Bir adam aldı, okudu, cebine koydu. Ren izlemedi uzun. İzlemek, sahiplenmek olurdu. Sahiplenmek, isim. Metroya bindi. Telefon kapalı. Voss yazmadı. Yazmasa da dinliyordu belki. Ren bilmedi. Bilmemek, o gece, bir tür mühürdü. Evde perde kapalı. Çay soğuk. Yarım saniye, defterde, hâlâ duruyordu: *Cevap verme.* Yeterli sandı. Yeterli değildi belki. Ama sofraya oturmakta gecikenler çoğalmıştı. İlk taş, bu kadardı.
 
-Sabah Ana yazdı: "Bir kâğıt buldum. Senin mi?" Ren: "Hayır." Yalan değildi. Sahipsizdi. Ana "uyguluyorum" dedi. Konu kapandı. Kapı dar.
+Sabah telefonunu açtığında Ana'nın mesajını gördü: "Bir kâğıt buldum. Senin mi?" Ren: "İmzası yok. Uyguluyorsan yeter." Ana "uyguluyorum" dedi. Konu kapandı. Kapı dar.
 
 Öğleden sonra Ren bir kütüphaneye girdi, beş kuralı bir ansiklopedinin arasına bıraktı. İmza yok. Çıktı. Görevli sormadı. İyi. Sokakta rüzgâr. Telefon kapalı. Voss'un sesi yoktu; yine de "başka çaren yok" cümlesi, bir reklamda, benzer tonda. Ren okumadı uzun. Okumak, masaya oturmak olurdu. Evde perde. Çay demledi. İçmedi. Soğudu. Defterde *Cevap verme.* Tarih yok, yeni. Eski tarih yetmişti. Ren kahraman olmadı. Kâğıtlar, sahipsiz, dolaştı. Sofraya oturanlar bir saniye daha gecikti. İlk taş, ikinci taş. Mühür, yığılmadan işliyordu.
 

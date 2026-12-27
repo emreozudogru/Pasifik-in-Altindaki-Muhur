@@ -16,32 +16,32 @@ Eski kayıtlarda Lu Shen’in son bir notu vardır. Bu notun gerçekliği tartı
 
 Aynı parşömenin kenarında, başka bir el yazısı vardı. Daha kadınsı. Daha eski. Tek kelime: **Bedel.**
 
-Bedel, o sonbaharda Ren'i buldu.
+Kerem kaybolduktan üç ay sonra, kayıtları dağıtmak için Tokyo'ya dönmüş olan Ren, hocasının sandığından çıkan kırık pusulayı tamir etmeye çalışıyordu. Cam çatlaktı; iğne takılı kalmıştı. Pusulayı çevirdiğinde iğne, bugüne dek takıldığı güneybatıdan kuzeybatıya kaydı. Kuroshima’ya değil, Ege yönüne.
 
-Annesi öldü. Kalp, ikinci kez durdu ve bu kez geri dönmedi. Ren cenazeye gitmedi. Gidemezdi; sevdiği her yüz, açılabilecek bir kapıydı. Annesini korumanın tek yolu ondan tamamen kopmaktı. Böylece koptu. Annesi, kızının neden gelmediğini hiç anlamadan, yalnız öldü. Ren bunu bir otel odasında, kısa bir telefon mesajından öğrendi. Ağlamadı. Ağlamak da sesti; o, sessizliği seçmişti.
-
-Oda loştu. Pencere perdesi, denize bakan otel manzarasını kesiyordu. Ren perdeyi aralamadı. Anneannesinin cümlesi, Morita evindeki pano, on beşinci yüzyıl keşişinin örtüsü, gemideki muhafızın kapalı ağzı: aynı hareket, farklı yüzyıl. Bakmamak. Cevap vermemek. Çekmecede Warren'ın kâğıdı duruyordu. *Do not answer.* Hastane koridorunda zaten cevap vermemişti. Şimdi de vermedi. Telefonu kapalı tuttu. Kimseye yazmadı. Dışarıda bir siren geçti. Ren pencereden bakmadı.
-
-Sabah, perdenin aralığından gri bir çizgi süzüldü. Ren aralamadı. Kahve demledi, içmedi. Soğudu. Yine de demlemek, bir tür düzen tutmaktı. Defterde *Cevap verme* satırı duruyordu. Yanına tarih yazmadı. Tarih, iz bırakırdı. İz, bazen kapı olurdu. O sabah kapı, içeriye doğru kapalı kaldı.
-
-
-O gece Ren, Kerem'in dosyasındaki iki parmak izini son kez yan yana koydu. Eirene'ninki. Kendininki. Bu kez örtüştüler. Tam tamına. İki bin yıllık soru, nihayet aynı eli buldu. Ama Ren bunu bir zafer gibi hissetmedi. Bir kapanış gibi hissetti. Bedel ödenmişti — ve ödendiğinde, geriye sevinecek kimse kalmamıştı.
-
-Ren bu cümleyi masasının çekmecesinde sakladı. Kerem’in şifreli dosyasından çıkardığı notların yanına. Arakawa’nın son e-postasının çıktısının altına. Ve boş bir kâğıdın üzerine sadece şunu yazdı: **Sekizinci mühür: dikkat.** Sonra ışığı kapattı. Dışarıda Tokyo parlıyordu. Milyonlarca ekran, milyonlarca ses, milyonlarca korku, milyonlarca arzu. Ve bir yerlerde, çok eski bir şey hâlâ dinliyordu.
-
-Ama bu kez insanlık da onu dinliyordu. Körü körüne değil. Titreyerek. Şüphe ederek. Yavaşlayarak. Belki de bu yüzden, o gece Pasifik’teki kayalık adanın altında, iki bin yıllık taşların arasında, kırılmış eski kapı ilk kez dışarıya değil içeriye doğru kapandı.
-
----
-
-Kerem kaybolduktan üç ay sonra Ren, hocasının sandığından çıkan kırık pusulayı tamir etmeye çalışıyordu. Cam çatlaktı; iğne takılı kalmıştı. Pusulayı çevirdiğinde iğne batıya değil, güneybatıya işaret etti — Kuroshima’ya değil, Ege’ye.
-
-O gece Arşiv’in dağılmasından sonra ilk kez birine yazdı. Eski bir e-posta adresi: Arakawa’nın kullanmadığı, ama not defterlerinde geçen adres. Cevap gelmedi. Ama sabah kapısının altından ince bir zarf vardı. Zarfın içinde fotokopi bir sayfa vardı. Yunanca. Üstünde “Kos — özel koleksiyon” damgası. Metnin sonunda, binlerce yıl önce taşa kazınmış bir cümle: “Bedel her nesil sorar.”
+O gece Arşiv’in dağılmasından sonra ilk kez araştırması için grubun dışından birine yazdı. Eski bir e-posta adresi: Arakawa’nın kullanmadığı, ama not defterlerinde geçen adres. Cevap gelmedi. Ama sabah kapısının altından ince bir zarf vardı. Zarfın içinde fotokopi bir sayfa vardı. Yunanca. Üstünde “Kos — özel koleksiyon” damgası. Metnin sonunda, binlerce yıl önce taşa kazınmış bir cümle: “Bedel her nesil sorar.”
 
 Altında modern el yazısıyla şu not vardı: “Parmak izi defterdekiyle aynı. Kerem bunu bulmuş olabilir. Sen de bulacaksın. Soru şu: Bedeli ödemeye hazır mısın, yoksa başkasına mı ödeteceksin?” İmza yoktu.
 
 Ren zarfı yakmadı. Fotokopiyi üç parçaya böldü — tıpkı eski kayıtları böldüğü gibi. Bir parçayı bir öğrenciye, bir parçayı bir balıkçı müzesinin arşivine, bir parçayı da kendi çekmecesine koydu. Kimse bütünü görmeyecekti. Çünkü Eirene’nin sorusu bütün olarak sorulduğunda cevap vermiyordu. Sadece her nesil, kendi dilinde, kendi karanlığıyla, kendi duraklamasında cevaplanabiliyordu.
 
-Ren o gün Voss’u düşünmedi. En-Nakar’ı düşünmedi. Masasının üzerinde üç küçük şey duruyordu: parmak izi fotoğrafı, kurşun parçası ve yolculukta kırılan bir halkanın notu. Ren bunları çekmeceye koyarken, parmaklarını üç nesnenin üzerinde gezdirdi. Bir an, kendi parmak izinin eski izle aynı hizaya geldiğini gördü. Sonra ışığı kapattı. Sadece şunu düşündü: İki bin yıl önce bir kadın hekim, korkunun tedavi edilemeyeceğini — sadece tanınabileceğini — anlamıştı. Ve belki de bu, taştan daha sağlam bir mühürdü.
+Ren o gün Voss’u düşünmedi. En-Nakar’ı düşünmedi. Masasının üzerinde üç küçük şey duruyordu: parmak izi fotoğrafı, kurşun parçası ve yolculukta kırılan bir halkanın notu. Ren bunları çekmeceye koyarken, parmaklarını üç nesnenin üzerinde gezdirdi. Bir an, kendi parmak izinin eski izle neredeyse aynı hizaya geldiğini düşündü. Ama aralarında hâlâ o ince boşluk vardı. Sonra ışığı kapattı. Sadece şunu düşündü: İki bin yıl önce bir kadın hekim, korkunun tedavi edilemeyeceğini — sadece tanınabileceğini — anlamıştı. Ve belki de bu, taştan daha sağlam bir mühürdü.
+
+---
+
+Bedel, o sonbaharda Ren'i buldu.
+
+Annesi öldü. Kalbi bu kez dayanmadı. Ren cenazeye gitmedi. Sevdiği her yüz ona açılabilecek bir kapı gibi geliyordu; annesini korumak için kurduğu uzaklığı ölüm bile çözemedi. Annesi, kızının neden gelmediğini hiç anlamadan, yalnız öldü. Ren bunu bir otel odasında, kısa bir telefon mesajından öğrendi. Eirene'nin kederle fısıltıyı birbirinden ayırdığını biliyordu. O gece kendisi aradaki çizgiyi bulamadı. Ağlamadı.
+
+Oda loştu. Pencere perdesi otelin deniz manzarasını kesiyordu. Ren perdeyi aralamadı. Anneannesinin cümlesi, Morita evindeki pano, on beşinci yüzyıl keşişinin örtüsü, gemideki muhafızın kapalı ağzı: aynı hareket, farklı yüzyıl. Bakmamak. Cevap vermemek. Çekmecede Warren'ın kâğıdı duruyordu. *Do not answer.* Hastane koridorunda zaten cevap vermemişti. Şimdi de vermedi. Telefonu kapalı tuttu. Kimseye yazmadı. Dışarıda bir siren geçti. Ren pencereden bakmadı.
+
+Sabah, perdenin aralığından gri bir çizgi süzüldü. Ren aralamadı. Kahve demledi, içmedi. Soğudu. Yine de demlemek, bir tür düzen tutmaktı. Defterde *Cevap verme* satırı duruyordu. Yanına tarih yazmadı. Tarih, iz bırakırdı. İz, bazen kapı olurdu. O sabah kapı, içeriye doğru kapalı kaldı.
+
+
+O gece Ren, Kerem'in dosyasındaki iki parmak izini son kez yan yana koydu. Eirene'ninki. Kendininki. Bu kez ekranda örtüştüklerini gördü. Tam tamına. İki bin yıllık soru, sanki nihayet aynı eli bulmuştu. Ama Ren bunu bir zafer gibi hissetmedi. Bir kapanış gibi hissetti. Bedel ödenmişti — ve ödendiğinde, geriye sevinecek kimse kalmamıştı.
+
+Ren, Lu Shen'in son notunun kopyasını ve Eirene'nin kenarına düştüğü tek kelimeyi masasının çekmecesinde sakladı. Kerem’in şifreli dosyasından çıkardığı notların yanına. Arakawa’nın son e-postasının çıktısının altına. Ve boş bir kâğıdın üzerine sadece şunu yazdı: **Sekizinci mühür: dikkat.** Sonra ışığı kapattı. Dışarıda Tokyo parlıyordu. Milyonlarca ekran, milyonlarca ses, milyonlarca korku, milyonlarca arzu. Ve bir yerlerde, çok eski bir şey hâlâ dinliyordu.
+
+Ama bu kez insanlar kendi içlerindeki sesi de dinlemeyi öğreniyordu. Körü körüne değil. Titreyerek. Şüphe ederek. Yavaşlayarak. Belki de bu yüzden, o gece Pasifik’teki kayalık adanın altında, iki bin yıllık taşların arasında, kırılmış eski kapı ilk kez dışarıya değil içeriye doğru kapandı.
 
 Ren burada kayboluyor. Adı hiçbir yere yazılmadı. İsteği buydu.
 
@@ -55,7 +55,7 @@ Bir kıyı kasabasında, çok yıllar sonra, bir öğretmen çocuklara dedesinin
 
 **Korkmayın.**
 
-Sınıftaki çocuklar cümleyi defterlerine geçirdiler. Öğretmenin içi rahatladı. Öğüt, bu haliyle çok daha kolay aktarılabilirdi. Dünyanın başka yerlerinde başka eller de aynı cümleyi kısalttı. Sonraki nesle duraklamayı değil, duraklamaya gerek kalmamasını öğrettiler.
+Sınıftaki çocuklar cümleyi defterlerine geçirdiler. Öğretmenin içi rahatladı. Öğüt, bu haliyle çok daha kolay aktarılabilirdi. Dünyanın başka yerlerinde başka eller de aynı cümleyi böyle kısalttı. Sonraki nesle duraklamayı değil, duraklamaya gerek kalmamasını öğrettiler.
 
 Ve yüzyıllar boyunca, beslenmeyen şey küçüldü. Sonra zayıfladı. Sonra — antik Mühürcülerin hiç başaramadığı şey — açlıktan öldü. Çünkü hapis onu beslemişti; ama boş bir sofra, hiçbir zinciri olmayan bir hapisti. Pasifik'in altındaki kapı bir daha hiç açılmadı. Çünkü artık onu açacak korku kalmamıştı.
 
