@@ -36,7 +36,7 @@ Ve duvara, semboller kazındı.
 
 Bu, en uzun süren işti. Çünkü her sembol bir el, her el bir dil, her dil bir halk demekti. Mısırlı kendi hiyerogliflerini kazıdı — ölüleri değil, eşiği koruyan işaretleri. Pers, ateşin ve sınırın işaretlerini bıraktı. Arabistanlı tüccar, çölün kervan yollarında öğrendiği, yolun sonunu gösteren işaretleri. Lu Shen eski Çin karakterlerini kazıdı; eli titremeden, ama yüzü buruşarak, çünkü kazıdığı bazı karakterlerin artık torunu yoktu. Matematikçinin papirüs şeridindeki yazıdan da bir işareti taşa geçirdi. Ve adanın birkaç sakini, kâtibin okuyamadığı kendi işaretlerini kattılar. Kimse onların ne dediğini bilmiyordu. Ama Lu Shen onları reddetmedi. “Bu toprak onların,” dedi. “Eşiğin bekçisi onların işareti olmalı.”
 
-Obsidyenin üzerine semboller kazındı. Bu semboller tek bir medeniyete ait değildi. Mısır hiyeroglifleri, Arami harfleri, Brahmi yazısının eski biçimi, Çin karakterleri ve adanın yerel işaretleri aynı duvarda birleşti. Bu yüzden mührün gücü bir dinden gelmiyordu. Bir ortak karardan geliyordu. İnsanın, kendi karanlığını dışarıda bırakma kararından.
+Bu semboller tek bir medeniyete ait değildi. Mısır hiyeroglifleri, Arami harfleri, Brahmi yazısının eski biçimi, Çin karakterleri ve adanın yerel işaretleri aynı duvarda birleşmişti. Bu yüzden mührün gücü bir dinden gelmiyordu. Bir ortak karardan geliyordu. İnsanın, kendi karanlığını dışarıda bırakma kararından.
 
 Yedi ay kayıpsız geçmedi.
 
@@ -54,7 +54,7 @@ Yedinci ayın son haftasında, tünelde çalışan yerli bir genç (adı kayıtl
 
 "Belki," dedi genç. "Bir ses duyarsan kıyıya inme. Önce beni uyandır."
 
-Karısı elindeki çiviyi ona verdi. Sabah genç işe döndü. Tüneldeki sesin neye benzediğini kimseye anlatmadı. Akşam yemeğinde annesi sordu: "Tünelde ne gördün?" Genç omuz silkti. "Taş." Yalan değildi. Eksikti. Annesi ısrar etmedi. Masada balık vardı, tuzlu. O gece yine panoyu kontrol etti. Çiviler yerindeydi. Yıllar sonra o kulübe yıkıldı; tahta panolar denize dağıldı. Alışkanlık kaldı: o koyda pencereler gece kapanırdı. Çocuklar "uğursuz rüzgâr" derdi. Rüzgâr, bazen, bir elin hatırasıydı.
+Karısı elindeki çiviyi ona verdi. Sabah genç işe döndü. Tüneldeki sesin neye benzediğini kimseye anlatmadı. Akşam yemeğinde annesi sordu: "Tünelde ne gördün?" Genç omuz silkti. "Taş." Yalan değildi. Eksikti. Annesi ısrar etmedi. Masada balık vardı, tuzlu. O gece panoyu kapatırken çivileri yokladı. Yerindeydiler.
 
 Aynı gece, genç panoyu çaktıktan sonra, Lu Shen kıyıya indi. Panoya baktı. Çiviler düzensizdi, acele. Papirüsüne bir not düşmek istedi: *yerli, pencere, sus.* Sonra yazmadı. Yazmak, kayda almak, kaydı okunur kılmaktı. Okunan şey, bir gün isim olurdu. Lu Shen papirüsü katladı. Boş. Eirene arkadan geldi. "Gördün," dedi. Lu Shen başını salladı. "Görmedim," dedi. Yalan değildi. Tam da değildi. İkisi de gülümsemedi. Tuz, rüzgârda.
 

@@ -44,10 +44,6 @@ Yıllar sonra, onu yakalamak için yeniden toplandıkları gece, Eirene çadır�
 
 Aynı gece, çadırın öbür ucunda, Anadolulu usta uyanık yattı. Elleri hâlâ taş tozundaydı. İçinden bir ses, kendi oğlunun sesiyle sordu: "Neden buradasın? Evine dön. Adını söyle, yol açılır." Usta kalktı, çadırın direğine dayandı. Ağzını araladı. Sonra Eirene'nin taşa bastırdığını hatırladı: bedel. İsim değil. Usta sustu. Sabaha kadar direğe yaslandı. Konuşmadı. Sabah kervan hareket ederken, Eirene ona baktı. Usta başını salladı. Anlaşılan bir şey yoktu. Sadece iki insan, aynı gece, aynı kapıyı kapatmıştı. Biri hekim. Biri taş ustası. İkisi de isimsiz bir seçim.
 
-Sabah tüccar develeri saydı. İkisi eksikti; yola çıkmaktan vazgeçen iki yükçüsüne, eve dönebilmeleri için birer deve vermişti. Hâlâ eksik develere söyleniyordu. Yine de kimsenin peşlerinden adam yollamasına izin vermedi. Mısırlı astronom oğluna mektup yazmayı bıraktı. Yarım cümle: "Dönersem..." O kısmı yırttı. Dönmek, söz vermekti. Söz, kapıydı. Kervan toz kaldırdı. Eirene en önde değildi. Usta ortada, elleri toz. Lu Shen en arkada, yazı şeridi boş. Kimse "vedalaşalım" demedi. Veda, isim isterdi. Güneş doğmadan gittiler. Köpek ulumadı. İyi.
+Sabah tüccar develeri saydı. İkisi eksikti; yola çıkmaktan vazgeçen iki yükçüsüne, eve dönebilmeleri için birer deve vermişti. Hâlâ eksik develere söyleniyordu. Yine de kimsenin peşlerinden adam yollamasına izin vermedi.
 
-Arabistanlı tüccar, son deveye bakarken, "kâr" kelimesini yuttu. Kâr da bir isimdi, o sabah. Yutmak, küçük bir mühürdü. Kimse duymadı.
-
-İlk mola yerinde Eirene taşı çıkardı, herkese göstermedi. Göstermek, ders vermek olurdu. Ders, isim isterdi. Usta yanına oturdu, konuşmadı. İki el, tozda, aynı soğuk. Lu Shen papirüsü açtı, *bedel* yazmayı düşündü, yazmadı. Erken. Kervan gölgede dinlendi. Kimse "neden buradayız" demedi. Soru, kapıydı. Gölge uzadı. Yola devam. Develer eksik, kâr yutulmuş, mektup silinmiş. Bedel, daha yola çıkmadan, işliyordu.
-
-Tüccar deve sayısını bir daha kontrol etti. Eksikti, ama yüklerin hesabını tuttuğu şerit bu kez doğruydu. İki kişi kendi seçimiyle gitmişti. Onları geri çağıracak bir alacak yazmadı.
+Tüccar, yüklerin hesabını tuttuğu şeride yeniden baktı. Hesap bu kez doğruydu. İki kişi kendi seçimiyle gitmişti. Onları geri çağıracak bir alacak yazmadı.

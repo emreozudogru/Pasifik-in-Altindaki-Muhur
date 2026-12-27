@@ -76,8 +76,6 @@ Kâseyi boşalttıkları gece, kervansarayın avlusunda bir köpek uludu. Beş k
 
 Sabah kâtip avluda uyanıp Eirene'nin yanına geldi. Boş kupayı geri verdi. "Efendimin çocukları hayatta," dedi. "Onları arayacağım." Eirene adamın nereye gittiğini sormadı. Ne bulacağını da bilmiyordu. Yalnız, kupayı alırken eli titremiyordu artık.
 
-Öğleye doğru beş kişi yeniden buluşmadı. Gerek yoktu. Aynı yasağı taşımak, masaya oturmaktan daha sağlamdı. Eirene doğuya baktı. Lu Shen batıya. Matematikçi denklemi tozda bırakmıştı; çoban duvar örmüştü belki. Fikir, duvarda değil, ağızlarda susuyordu. Pers rahibi bir tapınağa girdi, ateşe bakmadı, çıktı. Astronom kardeşinin adını bir kez daha yuttu. O gün imparatorluklar savaştı. Mühürcüler, isimsiz, yürüdü. Küçük mühür, beş ağızda, henüz yedi değildi. Yine de tutuyordu.
+Öğleye doğru beş kişi ayrı yollardaydı. Aynı yasağı taşımak için bir masaya oturmaları gerekmiyordu. O gün imparatorluklar savaştı, Mühürcüler ise kendi dillerinde aynı susuşu taşıdı.
 
-Gece, ayrı yollarda, beş kişi aynı rüyayı görmedi. İyi. Ortak rüya, ortak isim isterdi.
-
-Sabah toz. Eirene yürüdü. Taş cebinde. Soğuk. Net. Yeterli.
+Küçük bir mühür, henüz yedi değildi. Beş ağızda.

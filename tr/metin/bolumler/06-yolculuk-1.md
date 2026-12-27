@@ -88,16 +88,8 @@ Yalnızca fısıltı yasaktı.
 
 Sabaha karşı, kulaklarında taze balmumuyla sandığın yanında nöbet tutan yaşlı bir muhafız rüyasından sıçradı. Rüyada biri adını söylemişti. Kendi adını. "Cevap ver," demişti ses. "Bir kelime yeter." Muhafız elini sandığa uzattı. Tahta soğuktu. Parmakları titredi. Sonra Eirene'nin gece söylediğini hatırladı: suçlama yok, fısıltı yok. Ağlamak serbest. Konuşmak değil. Muhafız elini çekti. Ağzını açmadı. Gözlerinden yaş aktı, sessiz. Sandık tırnak atmadı. O sabah muhafız, kervanın en arkasında yürüdü. Kimseye rüyasını anlatmadı. Anlatmak, kapıyı aralamak olurdu. O gün su tulumunu iki kez kontrol etti. Elleri hâlâ titriyordu. Kimse sormadı. İyi ki sormadı.
 
-Öğleden sonra, kervan gölgede mola verdi. Yaşlı muhafız, Eirene'ye su uzattı. Eirene içti. Teşekkür etmedi. Teşekkür sesti. Muhafız oturdu, sandığa sırtını dönerek. "Rüyada adımı söyledi," demedi. Demek, rüyayı büyütürdü. Lu Shen uzaktan baktı, yazmadı. Matematikçinin bıraktığı şeridi cebine koyduğundan beri yeniden açmamıştı. O mola, isimsiz bir zaferdi: kimse sandığa isim fısıldamadı. Gölge uzadı. Yola devam.
+O akşam Eirene muhafızın balmumunu yeniledi. Adam sandığa sırtını dönüp uyudu. Sabah ona rüyasında ne olduğunu sormadılar.
 
-Akşam, Eirene yaşlı muhafıza balmumu bastırdı. Muhafız titredi, kabul etti. "Adımı unut," demedi kimse. Unutmak emredilmezdi; seçilirdi. Muhafız o gece rüya görmedi. Ya da gördü, hatırlamadı. Fark etmedi. Sandık sustu. Kervan uyudu, yarım.
+Matematikçiyi toprağa vermişlerdi; yine de yemek başında boş bir yer vardı. Kimse oturmadı. Lu Shen cebindeki papirüsü yokladı. *İsim.* Kelimenin neden bir miras olduğunu henüz bilmiyordu. Çırak ise boş şeridini özenle katlayıp yerine koydu. İkisi bir süre aynı ateşin başında oturdu.
 
-Matematikçiyi toprağa vermişlerdi; yine de o gece yemek başında boş bir yer vardı. Kimse oturmadı. Eirene suyu o yere koymadı. Koymak, isim koymak gibiydi. Lu Shen cebindeki papirüsü yokladı, açmadı. *İsim.* Kelimenin neden bir miras olduğunu henüz bilmiyordu. Yaşlı muhafız sandığa sırtı dönük uyudu. Rüya gelmedi. Ya da geldi, isimsiz. Sabah kervan yürüdü. Boş yer, tozda kayboldu. İyi. Boşluk, bazen, en temiz kayıttı.
-
-Pers rahibi o sabah dua etmedi. Dua, isim isterdi. Yürüdü. Yeterli.
-
-Eirene taşını sıktı. Soğuk. Net. Yola devam.
-
-Öğleden sonra kervan dar bir geçide girdi. Rüzgâr tuz getirdi; deniz henüz görünmüyordu. Yaşlı muhafız sandığa sırtını döndü, yürüdü. "Adım," fısıltısı rüyadan kalmıştı; balmumu bastırılmıştı. Eirene su uzattı. İçti. Teşekkür yok. Lu Shen papirüsü açmadı. Matematikçinin kelimesi cebinde, *isim*, henüz masaya konmamıştı. Konmak, dördüncü mühür olurdu; erken. Pers rahibi dua etmedi yine. Astronom suskun. Boş yer, tozda, hâlâ hissediliyordu. Kimse oturmadı oraya. Oturmak, isim koymak gibiydi. Geçit daraldı. Kervan sıkıştı, sustu. Sandık tırnak atmadı. İyi. Susmak, o geçitte, tek silahtı.
-
-Çıktılar. Gölge. Su. Yola devam. Taş soğuk. Net.
+Ertesi gün kervan dar bir geçide girdi. Çıktıklarında rüzgâr tuz getiriyordu; deniz henüz görünmüyordu.

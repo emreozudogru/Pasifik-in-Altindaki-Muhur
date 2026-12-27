@@ -100,12 +100,8 @@ Sis yeniden kapandı.
 
 Ve aşağıda, sandığın içinde, iki bin yıla uzanacak bekleyişin son hazırlığı başladı.
 
-İlk gece karada, muhafız panolu kulübenin önünde nöbet tuttu. Balmumu hâlâ kulağında. İçeriden ses gelmedi. Dışarıdan rüzgâr. Genç yerli, uzaktan, bir lamba getirdi, bıraktı, gitti. Konuşmadı. Muhafız teşekkür etmedi. Teşekkür sesti. Eirene çadırda taşını tuttu. Ada toprağı, ayakkabısında. Yabancı. Yine de tanıdık: pencereler kapalı, ağızlar kapalı, isim yok. Sabah sis. Sandık tırnak atmadı. Bekleme, o sabah, başlamıştı bile.
+İlk gece karada muhafız uzak kayalıkta nöbet tuttu. Balmumu hâlâ kulağında. İçeriden ses gelmedi. Genç yerli bir lamba getirdi, taşların arasına koydu. Ardından kulübesine döndü. Eirene çadırda ayakkabısına yapışan kara toprağa baktı. Yabancı. Yine de tanıdık.
 
-Mısırlı astronom kayalara tırmandı, geri indi. "Ada küçük," dedi. Eirene başını salladı. Küçük, iyiydi. Büyük yerler, daha çok isim isterdi.
+Ertesi sabah astronom kayalara tırmandı. "Ada küçük," dedi. Lu Shen papirüsünde adayı gösterecek bir işaret bırakmadı. Usta tünel için taş aradı. Pers rahibi ateşini yakmadı.
 
-İkinci gece karada, Lu Shen papirüse *ada* yazmayı düşündü. Yazmadı. Ada, isimdi. Yerine boş satır. Eirene çadırdan çıktı, muhafıza baktı. Balmumu yerinde. Sandık tırnak atmadı. Yerli çocuk, uzaktan, panoyu işaret etti, gitti. Usta panoya dokunmadı. Dokunmak, sormak olurdu. Sis sabaha kadar kaldı. Altı Mühürcü, isimsiz, adanın kıyısında uyudu. Uyku yarım. Yeterli. Bekleme, sandığın içinde ve dışında birden işliyordu.
-
-Pers rahibi ateş yakmadı. "Ada ateş istemez," dedi kimseye. Kimse sormadı. Tuz, dilde. Yeterli.
-
-Üçüncü sabah karada Eirene sandığın yanına oturdu. Açmadı. Açmak, isim istemekti. Muhafız balmumu tazeledi. Yerli genç balık getirdi, bıraktı, gitti. Teşekkür yok. Teşekkür sesti. Lu Shen boş satıra baktı, *ada* yazmadı. Usta kayalarda taş aradı, tünel için. Konuşmadı. Astronom "küçük" dedi bir kez daha, sustu. Sis kalktı, kısa. Ada göründü, kara, sıradan. İçeride bekleme. Dışarıda pano. İkisi de işliyordu. Eirene taşını sıktı. Yarın tünelin işi başlayacaktı. Bugün, ağızlar kapalı. Yeterli.
+Üçüncü sabah sis kısa bir süre kalktı. Ada göründü; yalnızca kara bir kaya ve evlerin önünde birden beliren birkaç insan. Yarın tünelin işi başlayacaktı.

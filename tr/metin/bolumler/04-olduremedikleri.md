@@ -106,10 +106,6 @@ Pers rahibi, kervanın ortasında, ateş çubuğunu yere bıraktı. "Burada ate�
 
 İlk günün akşamı mola yerinde kimse ateş yakmadı. Pers rahibi çubuğu yere bırakmıştı; kimse kaldırmadı. Soğuk geldi. İyi. Sıcak, sohbet isterdi. Sohbet, isim. Lu Shen papirüsü açtı, kapattı. Boş. Astronom kardeşine mektup yazmadı. Yazmak, dönme sözü gibiydi. Eirene su dağıttı, konuşmadı. Usta ellerini yıkadı, kan gitti, toz kaldı. O gece sandıkta henüz kimse yoktu. Yine de sandığa koyacakları varlığı düşünmemek elde değildi. Ona aralarındaki konuşmalardan yeni bir yer açmamaya söz verdiler. Sabah kalktılar. Toz. Yola devam.
 
+İkinci gün köylerin arasına karışmadan yollarına devam ettiler. Lu Shen yazı şeridini akşam yeniden katladı. Boştu. Sandık da.
+
 Ulak çoktan yola çıkmıştı. Bir kardeş, kendisine emanet edilen işin ne kadar küçük olduğunu sanarak bekleyecekti.
-
-İkinci günün sabahında kervan bir köye uğramadı. Uğramak, isim sormak olurdu. Suyu dereden aldılar. Eirene taşını ıslatmadı. Islatmak, iz silmek. Usta derede ellerini yıkadı, konuşmadı. Lu Shen papirüse *köy* yazmadı. Yazmak, haritaya nokta koymaktı. Nokta, kapı. Matematikçinin denklem taşı yoktu artık; taş, bir duvarda kalmıştı. Fikir, ağızlarda susuyordu. Öğleye doğru bir çoban selam verdi. Kimse selam almadı. Selam, isim isterdi. Çoban omuz silkti, gitti. Kervan tozda kayboldu. İyi. Görünmemek, o gün, bir tür mühürdü.
-
-Akşam yine ateş yok. Soğuk. Eirene su dağıttı. Konuşmadı. Yeterli.
-
-Lu Shen yazı şeridini katladı. Boş. Cebinde. Yarın belki. Bu gece değil. Uyudular, yarım. Toz. Yola devam.

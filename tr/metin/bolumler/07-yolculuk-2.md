@@ -94,14 +94,8 @@ O iz, yolculuğun geri kalanında kimse tarafından görülmedi. Ama taş, adaya
 
 Ertesi sabah, ölen muhafızın yerine genç biri nöbete geldi. Balmumu taze. Elleri titriyordu. Eirene omzuna dokunmadı; dünkü el, dünkü ölüye aitti. Sadece balmumu bastırdı, yavaş. Genç sordu işaretle: *Ben de mi?* Eirene başını salladı. Hayır. Soru, herkese aynı değildi. Genç anladı ya da anlamadı. O gece sandık fısıldadı: "Annen." Genç ağzını açmadı. Ağladı, sessiz. Sandık sustu. Geç ödenen bedel dün geceydi; bu gece, erken vurulan bir mühür gibiydi. Küçük. İsimsiz. Tutuyordu.
 
-Lu Shen o sabah papirüse baktı. Matematikçinin kelimesi: isim. Yanına bir çizgi çekti, kurumadan sildi. "Bugün kimse adını söylemedi," diye not düşmek istedi. Yazmadı. Not, övünç olurdu. Övünç, besindi. Papirüsü katladı. Deniz tuz getirdi. Eirene taşını avucunda tuttu, iz hâlâ orada, kuru kan. Kimse sormadı. İyi ki sormadı.
+Lu Shen o sabah papirüse baktı. Matematikçinin kelimesi: *isim.* Yanına bir çizgi çekti, kurumadan sildi. “Bugün kimse adını söylemedi,” diye not düşmek istedi. Yazmadı. Not, övünç olurdu. Övünç, besindi.
 
-Öğle vakti genç muhafız Eirene'ye su uzattı. Eirene içti. Teşekkür etmedi. Genç, sandığa bakmadan oturdu. "Annen," fısıltısı hâlâ kulaktaydı; balmumu bastırılmıştı. Anadolulu usta ipleri yokladı. Gevşek yok. İyi. Lu Shen denize baktı, papirüsü açmadı. O öğle, gemide kimse isim söylemedi. Fırtına uzaktaydı. Yine de tuz, dilde. Yola devam. Bedel, taşa basılmış, henüz görünmüyordu. Görünmemek, bazen, mührün parçasıydı.
+Akşam fırtına uzaktan gürledi. Usta kurşun halkaları yokladı. Bir kürekçi ağladı, sessiz. Gemi karanlığın içinde küçüldü. Eirene taşını avucunda tuttu; iz hâlâ oradaydı, gizli.
 
-Pers rahibi ateş yakmadı. "Yok," dedi kimseye. Kimse sormadı. İyi.
-
-Eirene taşını cebine koydu. İz gizli. Gizli, iyi.
-
-Akşam fırtına uzaktan gürledi. Sandık sustu. Genç muhafız balmumunu yokladı. Yerinde. Eirene omzuna dokunmadı. Dokunmak, dünkü ölüyü çağırmak gibi gelirdi. Usta kurşun halkaları sıkılaştırdı, elleri kan. Kimse sormadı. Lu Shen denize baktı, *isim* yazılı şeridi açmadı. Açmak, fırtınaya yem atmak olurdu. Eirene taşı avucunda tuttu, iz gizli. "Bedel," demedi. Demek, En-Nakar'a cevap vermekti. Fırtına yaklaştı. Gemi karanlığın içinde küçüldü, isimsiz. Bir kürekçi ağladı, sessiz. Ağlamak serbestti. Fısıltı değil. Sabaha kadar sandık tırnak atmadı. Erken mühür, bir gece daha tuttu.
-
-Sabah deniz gri. Kimse isim söylemedi. İyi.
+Sabah deniz gri. Sandık sustu.

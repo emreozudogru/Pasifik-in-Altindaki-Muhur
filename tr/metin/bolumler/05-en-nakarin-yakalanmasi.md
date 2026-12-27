@@ -100,12 +100,8 @@ Astronom ona olanları anlatmak istedi; hepsini değil, kendi payını. "Sana s�
 
 Gömmeden önce Eirene kardeşin göz kapaklarını kapattı. Astronom sordu: "Adını söyleyelim mi?" Eirene başını salladı. Hayır. İsim, mezar taşına da yazılmayacaktı. Toprağa verdiler, taş yok, yazı yok. Astronomun gözleri yaşlıydı. Sandık uzaktaydı, yine de tırnak attı gibi geldi. Kimse yaklaşmadı. Toprağı örttükten sonra kervan yürüdü. Yardımcı, balmumu kulağında, en arkada. Omzunda Eirene'nin elinin izi hâlâ sıcaktı. Söylemedi. Söylemek, o vadide kalan adı geri çağırmak olurdu.
 
-O öğle, yukarıdaki geçide varmadan önce, Lu Shen yere oturdu. Papirüse bir satır yazdı, kurumadan sildi: *yakalandı.* Yerine *taşındı* yazdı. Sonra onu da sildi. Boş şerit, o gün, en dürüst kayıttı. Eirene yanından geçti, durmadı. Selam yok. İkisi de biliyordu: konuşmak, sandığı beslerdi. Yürüdüler.
+O öğle, yukarıdaki geçide varmadan önce, Lu Shen yere oturdu. Papirüse bir satır yazdı, kurumadan sildi: *yakalandı.* Yerine *taşındı* yazdı. Sonra onu da sildi. Boş şerit, o gün, en dürüst kayıttı. Yırtmadı onu. Katladı, cebine koydu. Ağırlığı yoktu. Yine de taşıdı.
 
-Son sırtı aşarken Eirene bir kez döndü. Geriye baktı. Mezarın yerini gösteren bir taş yoktu. İyi. Mezar, isim isterdi. Astronom yanında yürüyordu, gözleri kuru. "Kardeşim," demedi. Demek, geri çağırmak olurdu. Yardımcı balmumunu sıkı tuttu. Sandık omuzlarda, ağır. İçeriden tıkırtı. Kimse cevap vermedi. Tıkırtı kesildi. Ya da dinledi. Fark etmedi. Kervan tozda kayboldu. Vadi, arkada, isimsiz kaldı.
+Son sırtı aşarken Eirene bir kez döndü. Mezarın yerini gösteren bir taş yoktu. Astronom yanında yürüyordu, gözleri kuru. "Kardeşim," demedi. Sandık omuzlarda, ağır. İçeriden tıkırtı. Kimse cevap vermedi. Tıkırtı kesildi. Ya da dinledi. Fark etmedi.
 
-Lu Shen boş papirüsü yırtmadı. Yırtmak da iz bırakırdı. Katladı, cebine koydu. Ağırlığı yoktu. Yine de taşıdı.
-
-Kardeşi toprağa verdikleri günün gecesi sandık tırnak attı. Yardımcı balmumunu bastırdı. Eirene omzuna dokunmadı; eli hâlâ mezarın başındaki vedayı hatırlıyordu. Sadece baktı. Yardımcı sustu. Astronom "kardeşim" demedi yine. Demek, mezar açmak olurdu. Lu Shen boş papirüsü yokladı, açmadı. Açmak, *yakalandı* yazmak isterdi. Yazmadı. Kervan uyudu, yarım. Sabah vadi geride, isimsiz. Sandık ağır. İçeride bir şey dinliyordu. Dışarıda kimse cevap vermedi. Küçük zafer. İsimsiz. Tutuyordu.
-
-Yardımcı sabah balmumunu yeniledi. Teşekkür yok. Teşekkür sesti. Yürüdüler.
+Vadi arkada kaldı.

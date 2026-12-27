@@ -262,12 +262,10 @@ Genç durdu. Tünelde bağırdığı gün öteki adamın elini hatırladı. “O
 
 Yıllar sonra kulübe yıkıldı, tahta panolar denize dağıldı; alışkanlık kaldı. O koyda pencereler gece kapanırdı. Bir çocuk, dedesinin neden önce bekle dediğini bilemeyecekti. Yine de pencerenin yanında o küçük duraksamayı öğrenecekti. Pano, mührün isimsiz torunuydu.
 
-Beş gölge adadan ayrılırken genç gemiye bakmadı. Bakmak, veda etmek olurdu. Veda, isim isterdi. Sis kapandı. Ada, dışarıdan, yine sıradan bir kara kayaydı. İçeride bekleme. Dışarıda pano. İkisi de sustu.
+Beş gölge adadan ayrılırken genç, kıyıda durup gemiyi izledi. Sis kapandığında ada, dışarıdan yine sıradan bir kara kayaydı.
 
-Gemide Lu Shen papirüsü açtı. Yedinci satır: *kan.* Kalemi tuttu. Düzeltmedi. Rüzgâr papirüsü kıpırdattı. Eirene yanındaydı, bakmadı. Bakmak, yalanı çoğaltırdı. Ada sisin ardında küçüldü. Beş gölge, güvertede, farklı yönlere baktı. Kimse "ev" demedi. Ev, isimdi. Sandık yoktu artık; yerin altındaydı. Yine de herkes omuzunda bir ağırlık taşıyordu. Bedel, henüz bitmemişti. Sadece taşınmıştı.
+Gemide Lu Shen papirüsü açtı. Yedinci satır: *kan.* Kalemi tuttu. Düzeltmedi. Rüzgâr papirüsü kıpırdattı. Eirene yanındaydı. İkisi, ustadan boşalan yere bakmadan oturdu. Astronom güverte kenarında yıldız aradı. Sis. "Kuzey yok," dedi.
 
-Mısırlı astronom güverte kenarında durdu, yıldız aradı. Sis. "Kuzey yok," dedi kimseye. Kimse cevap vermedi. İyi.
+Sandık yoktu artık; yerin altındaydı. Yine de herkes omzunda bir ağırlık taşıyordu. Bedel, henüz bitmemişti. Sadece taşınmıştı.
 
-Gece gemi sallandı. Beş kişi güvertede nöbet tutmadı; hepsi uyudu, yarım. Ustadan boşalan yere kimse oturmadı. Lu Shen, göğsünde taşıdığı papirüsün yedinci satırını düzeltmedi: *kan.* Eirene taşını avucunda tuttu, iz gizli. Pers rahibi dua etmedi. Dua, isim. Ada geride, pano ve taş. İçeride bekleme. Dışarıda sis. Kimse "döndük mü" demedi. Dönmek, veda isterdi. Veda, isim. Sabah rüzgâr. Yön belirsiz. Yine de gittiler. Bedel, omuzlarda, isimsiz. Yedi mühür geride. Sekizinci, henüz yoktu. Sadece susmak, denizde de işliyordu.
-
-Sis kapandı. Ada kayboldu. Kimse el sallamadı. El sallamak, veda idi.
+Sis kapandı. Ada kayboldu.

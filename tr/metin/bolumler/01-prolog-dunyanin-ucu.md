@@ -132,17 +132,11 @@ O gün, dünyanın ucuna doğru ilk adım atıldı.
 
 Köyün dışında, pınardan uzak bir kuyuda su tulumunu doldurdu. Kimse sormadı. Eirene sormadı da. Sormak, kalmak ister gibi görünürdü. Tulum omzunda, taş cebinde, sırtını köye döndü. Bir köpek uludu. Ses, adını fısıldamadı bu kez. Sadece uludu. Eirene durmadı. İlk adım, bazen, dönmemeyi seçmekti. Güneş henüz yoktu. Toz, ayakkabısına yapıştı. İyi. Yük, somuttu.
 
-Üçüncü günde bir kervana rastladı. Tüccar sordu: "Nereye?" Eirene omuz silkti. "Uzağa." Tüccar güldü, sormadı. İyi bir tüccardı. Ya da tesadüf. Eirene su istedi; tüccar verdi. Başka bir şey konuşmadılar. Taş cebinde kaldı. Adını kimse sormadı. Sormasalar iyiydi. İsim, o yolda, henüz erken geldi.
+Üçüncü günde bir kervana rastladı. Tüccar sordu: "Nereye?" Eirene omuz silkti. "Uzağa." Tüccar su verdi, başka bir şey istemedi. O gece yol kenarında yatarken içinden bir ses, tüccarın sesiyle fısıldadı: "Adını söyle, yol kısılır." Eirene cevap vermedi.
 
-Beşinci günde bir kuyu buldu. Su içti, taşını ıslatmadı. Islatmak, iz silmek olurdu. İz, henüz soruydu. Gece, yol kenarında yattı. İçinden ses, tüccarın sesiyle: "Adını söyle, yol kısılır." Eirene ağzını açmadı. Köpek ulumadı. Rüzgâr yoktu. Yine de saçları kımıldadı. Sabah kalktı, yürüdü. Köye dönmedi. Dönmek, cevap vermek gibiydi. Taş cebinde, soğuk, net. İlk mühür, yolda da işliyordu: susmak, bakmamak, isim koymamak.
+Yolda bir çocuk el salladı. Eirene elini kaldırmadı. Bir an, o köyden kurtardığı kızı düşündü. Sonra çocuğun geçip gitmesini bekledi. Artık hangi sesi dinlememesi gerektiği kadar, kime cevap verebileceğini de unutmaya başlamıştı.
 
-Altıncı günde bir çocuk yol kenarından el salladı. Eirene el sallamadı. Selam, isim isterdi. Yürüdü. Çocuk unuttu. İyi.
-
-Yedinci günde taş hâlâ soğuktu. Eirene bunu bir işaret sandı. İşaret, isim değildi. Yürüdü. Dünyanın ucu, henüz uzaktı. Yine de yön, tek: ileri. Geri yok.
-
-Onuncu günde bir kervansaraya vardı. İçeride gri bir yorgunluk gördü, kısa, geçti. Taşını sıktı. Konuşmadı. Su istedi, içti, avluya çıktı. Kimse adını sormadı. Sormasalar iyiydi. Gece avluda yattı. Ses, kılıç taşıyıcısının tonunda: "Anlat. Kurtulursun." Eirene ağzını açmadı. Sabah kalktı. Köye dönmedi. Dönmek, kapıyı aralamaktı. Yola, başka bir yöne, devam. İlk mühür, henüz yedi değildi. Tek ağızdı. Tutuyordu.
-
-Taş cebinde. Soğuk. Net. İleri. Geri yok. Yeterli.
+Onuncu günde bir kervansaraya vardı. İçeride gri bir yorgunluk gördü, kısa, geçti. Taşı cebinde, avluya çıktı. Henüz onu tanımlayacak kelimeleri bulamamıştı. Belki de ilk mühür, o gün buydu: bir cevabı bekleyebilmek.
 
 ---
 
