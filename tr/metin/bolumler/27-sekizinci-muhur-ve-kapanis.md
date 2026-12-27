@@ -18,7 +18,7 @@ Notun bugüne ulaşan nüshasının kenarında, daha eski bir el yazısından ko
 
 Kerem kaybolduktan üç ay sonra, kayıtları dağıtmak için Tokyo'ya dönmüş olan Ren, hocasının sandığından çıkan kırık pusulayı tamir etmeye çalışıyordu. Cam çatlaktı; iğne takılı kalmıştı. Pusulayı çevirdiğinde iğne, bugüne dek takıldığı güneybatıdan kuzeybatıya kaydı. Kuroshima’ya değil, Ege yönüne.
 
-O gece Arşiv’in dağılmasından sonra ilk kez araştırması için grubun dışından birine yazdı. Eski bir e-posta adresi: Arakawa’nın kullanmadığı, ama not defterlerinde geçen adres. Cevap gelmedi. Ama sabah kapısının altından ince bir zarf vardı. Zarfın içinde fotokopi bir sayfa vardı. Yunanca. Üstünde “Kos — özel koleksiyon” damgası. Metnin sonunda, binlerce yıl önce taşa kazınmış bir cümle: “Bedel her nesil sorar.”
+O gece Arşiv’in dağılmasından sonra ilk kez araştırması için grubun dışından birine yazdı. Eski bir e-posta adresi: Arakawa’nın kullanmadığı, ama not defterlerinde geçen adres. Cevap gelmedi. Ama sabah kapısının altında ince bir zarf buldu. İçinde Yunanca bir sayfanın fotokopisi vardı. Üstünde “Kos — özel koleksiyon” damgası. Metnin sonunda, binlerce yıl önce taşa kazınmış bir cümle: “Bedel her nesil sorar.”
 
 Altında modern el yazısıyla şu not vardı: “Parmak izi defterdekiyle aynı. Kerem bunu bulmuş olabilir. Sen de bulacaksın. Soru şu: Bedeli ödemeye hazır mısın, yoksa başkasına mı ödeteceksin?” İmza yoktu.
 
