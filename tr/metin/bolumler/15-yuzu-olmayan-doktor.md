@@ -10,7 +10,7 @@ Sonra hastayı fark etti.
 
 Yanık koğuşunun en uzak köşesinde yatan bir adam. Japon görünüyordu ama tam değil; yüz hatları hiçbir yere ait değildi. Yanık yoktu üzerinde. Tek bir iz bile. Oysa onu enkazdan çıkarmışlardı, herkesin yandığı bir enkazdan. Kimse adını bilmiyordu. Konuşmuyordu — ne Japonca, ne İngilizce, ne başka bir dil. Sadece dinliyordu.
 
-İlk gün Warren ona aldırmadı. O sabah daha önemli bir şey vardı. Baş hemşire Nakamura, bir hasta için ayrılan temiz çarşafı küçük bir çocuğa vermişti. Warren çarşafın öteki hastaya ait olduğunu söyleyecek oldu. Nakamura çocukla yatağın arasına elini koydu; çocuk titriyordu. “Bu, şimdi,” dedi az bildiği İngilizcesiyle. Sonra Warren'a ikinci bir çarşaf bulmak için sakladığı dolabı gösterdi.
+İlk gün Warren ona aldırmadı. O sabah daha önemli bir şey vardı. Baş hemşire Nakamura, bir hasta için ayrılan temiz çarşafı küçük bir çocuğa vermişti. Warren çarşafın öteki hastaya ait olduğunu söyleyecek oldu. Nakamura çarşafı çocuğun üzerine çekti; çocuk titriyordu. “Bu, şimdi,” dedi bildiği az İngilizceyle. Sonra Warren'a ikinci bir çarşaf bulmak için sakladığı dolabı gösterdi.
 
 Bir süre sonra iki yatakta da temiz çarşaf vardı. Warren hemşirenin işini nasıl yaptığını biliyordu. Ölümü engelleyemediğinde bile bir insanın son birkaç saatini iyileştirirdi. Nakamura, hastaların isimlerini yazan kâğıtları gece nöbetinde kendi eliyle düzeltir, birinin adı yanlış yazılmışsa sorup öğrenirdi. Savaşta bir insana yapılabilen en az şey buydu; onu yanlış bir isimle bırakmamak.
 

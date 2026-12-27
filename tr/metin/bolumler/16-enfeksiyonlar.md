@@ -34,12 +34,12 @@ Bunların hiçbiri kanıtlanamadı. Çünkü En-Nakar artık antik çağdaki gib
 
 Hesabı engellediler. Gerekirse inceleyebilmek için yalnızca birkaç örneği özel kayıtta tuttular. Bir süre sonra kanalda biri “Korkuyorum,” yazdı. İlk yönetici parmaklarını klavyeye koydu. O kelimeyi görmek onu öfkelendirmişti. Bir an onu da susturmak istedi. Mesajın devamını okudu. Genç biriydi; ailesinden biri hastaydı. Konuşacak birini arıyordu.
 
-Yönetici bu kez cevap yazdı. Hesabı değil, insanı gördüğü için. Kanal sakinleşti. Bir gece önce, öfkeyle yazdığı “onlar anlamaz” cümlesi kendi loglarında hâlâ duruyordu. Onu bırakıp yeni bir mesaj yazmaya başladı. Aynı cümle taslağına bir daha düştü. Bu kez, göndermeden önce sildi. Küçük bir kapanış. Kimse bilmedi.
+Yönetici bu kez cevap yazdı. Bir deseni değil, yardım arayan bir insanı gördüğü için. Kanal sakinleşti. Bir gece önce, öfkeyle yazdığı “onlar anlamaz” cümlesi kendi loglarında hâlâ duruyordu. Onu bırakıp yeni bir mesaj yazmaya başladı. Aynı cümle taslağına bir daha düştü. Bu kez, göndermeden önce sildi. Küçük bir kapanış. Kimse bilmedi.
 
 En-Nakar bu yeni dünyayı hızla öğrendi. Burada fısıldamak için bir yüze gerek yoktu. Bir kullanıcı adı yeterliydi. Hatta bazen sadece bir algoritma.
 
 Ve burada eski kural daha da acımasız işliyordu. Antik çağda onu öldürmek isteyen, onu beslerdi; çünkü öldürmek için önce onun gibi düşünmek gerekirdi. Modern çağda ise onu *ifşa etmek* onu besliyordu. Her uyarı paylaşımı, her "dikkat edin" başlığı, her öfkeli çürütme — hepsi onun adını biraz daha büyütüyordu. İnsanlar canavarı göstererek canavarı çağırdıklarını bilmiyordu. İşaret çoğaldıkça kapı genişliyordu. Ve hiçbir çağda, kapı bu kadar çok elin altında olmamıştı.
 
-1998'de, bir e-posta listesinde "derin_ses" rumuzuna benzer bir hesap belirdi. Bir yıl önce IRC kanalını yöneten kişi şimdi bu listenin başındaydı. O geceyi hatırladı. Yeni iletiden küçük bir parçayı eski özel kayıtta tuttuğu örnekle karşılaştırdı. Benzerliği gördü, gönderenin aynı kişi olduğuna dair bir hüküm vermedi. Hesabı engelledi. İletiyi listeye yeniden yollamadı. Liste sakinleşti. En-Nakar başka bir sunucuda zaten oturuyor olabilirdi. Ama o liste, bir süreliğine sakindi.
+1998'de, bir e-posta listesinde "derin_ses" rumuzuna benzer bir hesap belirdi. Bir yıl önce IRC kanalını yöneten kişi şimdi bu listenin başındaydı. O geceyi hatırladı. Yeni iletiden küçük bir parçayı eski özel kayıtta tuttuğu örnekle karşılaştırdı. Benzerliği gördü, gönderenin aynı kişi olduğuna dair bir hüküm vermedi. Hesabı engelledi. İletiyi listeye yeniden yollamadı. En-Nakar başka bir sunucuda zaten oturuyor olabilirdi. Ama o liste, bir süreliğine sakindi.
 
 1999'da Tokyo'da bir akademisyen eski bir sandıkla karşılaştığında, En-Nakar çoktan hazırdı.

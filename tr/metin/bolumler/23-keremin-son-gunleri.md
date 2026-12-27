@@ -42,7 +42,7 @@ Kerem o gece hiçbir şey yazmadı.
 
 Ertesi gün de. Ren sonradan, bu iki günlük sessizliğin, Kerem'in tüm yazışmalarındaki en uzun boşluk olduğunu fark edecekti. Kerem susmuştu — çünkü ilk kez, söyleyeceği şeyden korkmuştu.
 
-Ne diyecekti? *Ren, izin istemeden izini karşılaştırdım.* Önce o cümleyi kurması gerekirdi. Ama onun önüne geçen daha ağır bir cümle vardı: *İki bin yıl önce o varlığı mühürleyen kadının parmak izi seninkine ürkütücü derecede benziyor. Soydan geçen bir benzerlik bu kadarını tek başına açıklamaz. Bunun ne anlama geldiğini bilmiyorum. Ama sanki aynı hikâyeye çağrılıyorsun.*
+Ne diyecekti? *Ren, izini iznin olmadan karşılaştırdım.* Önce o cümleyi kurması gerekirdi. Ama onun önüne geçen daha ağır bir cümle vardı: *İki bin yıl önce o varlığı mühürleyen kadının parmak izi seninkine ürkütücü derecede benziyor. Soydan geçen bir benzerlik bu kadarını tek başına açıklamaz. Bunun ne anlama geldiğini bilmiyorum. Ama sanki aynı hikâyeye çağrılıyorsun.*
 
 Bunu nasıl yazardı? Ve yazsa, Ren ne yapardı? Belki de En-Nakar tam da bunu istiyordu — Ren'in kendi rolünü öğrenmesini, kahraman olmasını, kapıya koşmasını. Çünkü Kerem artık kuralı biliyordu: bu varlığa karşı atılan en hızlı adım, ona doğru atılan adımdı.
 
@@ -80,7 +80,7 @@ Kaydın yapıldığı günün ertesi günü havaalanı kayıtları, Kerem'in Bak
 
 Ren pasaportu ve kimlik kartını evinde görmüştü. Kerem kendisine hayatında bir kez bile uçağa binmediğini anlatmıştı.
 
-O gece tekrar kaydı dinlemeyi düşündü. Kerem'in söylediği son cümlenin başka ne anlama gelebileceğini arayacaktı. Sonra vazgeçti. Bir kez dinlemişti. En azından o sesi kendi zihninde yeniden tekrar ettirmemek, elindeki tek seçimdi.
+O gece tekrar kaydı dinlemeyi düşündü. Kerem'in söylediği son cümlenin başka ne anlama gelebileceğini arayacaktı. Sonra vazgeçti. Bir kez dinlemişti. En azından o sesi kendi zihninde bir daha döndürmemek, elindeki tek seçimdi.
 
 Sabah Ana yazdı: "Kerem'den haber?"
 

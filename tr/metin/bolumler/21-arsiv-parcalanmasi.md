@@ -20,7 +20,7 @@ Ana o gece ağlamadı. Kızını yatak odasına sokmadı. Birkaç oyuncağını 
 
 Kendi araştırmalarında binlerce kayıttan iz çıkarmıştı. Şimdi, evindeki duvarın karşısında, her şeyin işe yaramaz olduğunu hissetti. Yine de tehdidi bildirdi, bildiği kadarını görevlilere bıraktı. Kızının odasının fotoğrafını, oradaki yazıyı gruba veya internete yaymadı.
 
-Arşiv'e tek bir cümle yazdı: "Kızımın yatağının başucunda tanımadığım birinin notu var. Bunun için çocuğumu riske atamam." Kerem hemen cevap vermek istedi. Ana, onun daha çok bilgi istemesini bekledi. Ama Kerem sadece “Güvende misiniz?” diye sordu.
+Arşiv'e kısa bir mesaj yazdı: "Kızımın yatağının başucunda tanımadığım birinin notu var. Bunun için çocuğumu riske atamam." Kerem hemen cevap vermek istedi. Ana, onun daha çok bilgi istemesini bekledi. Ama Kerem sadece “Güvende misiniz?” diye sordu.
 
 Ana “Olacağız,” yazdı. Kızını o evden çıkarınca grubu sessizce terk etti. Eski çalışma kopyalarını artık yanında tutmak istemiyordu; soruşturma için gerekenleri ayırdıktan sonra araştırma notlarından vazgeçti. Ertesi hafta işinden ayrıldı ve kızıyla birlikte taşındı. Yeni adresini gruba vermedi.
 
@@ -62,7 +62,7 @@ Otuz yıl boyunca insan zihninin karanlık odalarına girmiş, her seferinde ı�
 
 ---
 
-Arjun — Hintli tarihçi — sesini en son çıkaranlardandı. Ona ulaşan mesaj farklıydı: Delhi'deki evine, Babür döneminden kalma eski bir hançer bırakılmıştı. Hançerin kabzasında küçük bir kurşun parçası vardı. Bir tarihçi olarak anlamıştı: kurşun, mühürlerden biriydi — ağırlık tutar. Ve hançer, kendi alanından, kendi geçmişinden seçilmişti; sanki ona "senin bildiğin her şeyi ben de biliyorum" deniyordu. Arjun bunu bir tehdit olarak okudu. Hançerin hangi döneme ait olduğunu saptamak, bırakanın kim olduğunu açıklamıyordu; kendi mesleğinin sınırını biliyordu. Yine de, yıllardır ulaşmayı istediği özel bir koleksiyondan gelmiş gibi duran bu nesnenin evinde durması onu hem korkutuyor hem de meraklandırıyordu. Bir fotoğraf çekip herkese göstermeyi düşündü. Sonra, kaynak bulunmadığı sürece o nesnenin bir tarihsel belge olmadığını kendine hatırlattı.
+Arjun — Hintli tarihçi — sesini en son çıkaranlardandı. Ona ulaşan mesaj farklıydı: Delhi'deki evine, Babür döneminden kalma eski bir hançer bırakılmıştı. Hançerin kabzasında küçük bir kurşun parçası vardı. Bir tarihçi olarak anlamıştı: kurşun, mühürlerden biriydi — ağırlık tutar. Ve hançer, kendi alanından, kendi geçmişinden seçilmişti; sanki ona "senin bildiğin her şeyi ben de biliyorum" deniyordu. Arjun bunu bir tehdit olarak okudu. Hançerin hangi döneme ait olduğunu saptamak, bırakanın kim olduğunu açıklamıyordu; kendi mesleğinin sınırını biliyordu. Yine de, yıllardır ulaşmayı istediği özel bir koleksiyondan gelmiş gibi duran bu nesnenin evinde durması onu hem korkutuyor hem de meraklandırıyordu. Bir fotoğraf çekip herkese göstermeyi düşündü. Sonra, kökeni doğrulanmadığı sürece o nesneyi bir tarihsel kanıt olarak kullanamayacağını kendine hatırlattı.
 
 O gece evinde yalnız kalmadı. İncelemeyi bırakmak zorunda olduğunu bir yakınına söyledi. Tarihsel kayıtları yakmadı; doğrulamadığı nesneyi de kendi çalışmasının içine sokmadı. Gruptan vedasız ayrıldı. Ren onun daha önce paylaşmış olduğu son notta tek bir satır buldu: "Sessizlik bir silahtır. Bunu bana tarih öğretti."
 
@@ -74,11 +74,11 @@ Kerem, fotoğraflarını çektikten sonra söz verdiği gibi defteri sahafa geri
 
 Ve Ren, kendi ailesinde de bir tehdit olduğunu düşündü. Annesi — yalnız yaşayan, yetmiş üç yaşında bir kadın — koro çalışmasından dönerken merdivende ayağı kayıp düştü, bileğini incitti. Ciddi bir şey değildi; bir gün hastanede kalıp eve döndü. Doktorlar "yaşına göre şanslı" dedi.
 
-Ren hastaneden çıkarken taşıdığı nota kitabını gördü. Annesine bir süre provaya gitmemesini söyledi. Kadın, doktorun tavsiyesine uyacağını ama korodan ayrılmayacağını anlattı.
+Ren hastaneden çıkarlarken annesinin taşıdığı nota kitabını gördü. Annesine bir süre provaya gitmemesini söyledi. Kadın, doktorun tavsiyesine uyacağını ama korodan ayrılmayacağını anlattı.
 
 “Bir süre oturarak söylerim,” dedi. “Zaten sahnede ayakta durmaktan hoşlanmıyorum.”
 
-Ren bu cevaba gülmedi. Annesi ona yüzünü buruşturarak baktı. "Kızım, ıslak merdivene bastım. Hepsi bu." Sonra kadının kırık değil, yalnız incinmiş bileğini nasıl dinlendireceğini konuştular. Ren, bir sonraki provaya komşunun onu götürüp götüremeyeceğini sordu. Annesi komşusunu kendisi aradı.
+Ren bu cevaba gülmedi. Annesi ona yüzünü buruşturarak baktı. "Kızım, ıslak merdivene bastım. Hepsi bu." Sonra bileğinin kırılmadığını, doktorun dinlendirmesini önerdiğini konuştular. Ren, bir sonraki provaya komşunun onu götürüp götüremeyeceğini sordu. Annesi komşusunu kendisi aradı.
 
 Ren bunun sıradan bir kaza olabileceğini biliyordu. Islak bir basamak, bir anlık dengesizlik. Yine de ardında hiçbir iz bulunmayan bir dokunuştan korkuyordu. O düşüşü, kanıtlayamasa da, bir mesaj gibi okudu. En-Nakar artık zincirleri kıran bir mahkûm değildi. Modern dünyanın dilini öğrenmişti. Tehdit etmek için kılıca gerek yoktu. Bir telefon görüşmesi, bir kayıt, bir basamak yeterdi.
 

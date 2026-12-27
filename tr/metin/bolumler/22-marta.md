@@ -74,6 +74,6 @@ Marta o kâğıdı sakladı. Örtünün yanındaki rafta, tozun altında. Ve ilk
 
 Kâğıdı raftan indirdi, okudu, geri koydu. Sonra üniversiteye sunduğu kısa itirazın kopyasını da bıraktı yanına. O cümleleri yazmamıştı. Bunu bilerek yaşamakla herkesi buna ikna etmeye çalışmak aynı şey değildi. İtirazın özel kayıtlarda kalmasına izin verdi, bir daha dünyanın önüne çıkarmadı.
 
-Kış geldi. Deniz tarafındaki örtü kalınlaştı. Bir sabah bakkalın okuldan dönen oğlu kapısını çaldı, ödevinde bir kelimenin nasıl kullanıldığını sordu. Marta kapıyı açtı. Çocuğun defterine baktı. Yanlış bağlaç kullanılmıştı; ilk anda elleri soğudu. Sonra ona nedenini anlattı. Çocuk kelimeyi yeniden yazdı. Bir daha sorduğunda doğruydu.
+Kış geldi. Deniz tarafındaki örtü kalınlaştı. Bir öğleden sonra bakkalın okuldan dönen oğlu kapısını çaldı, ödevinde bir kelimenin nasıl kullanıldığını sordu. Marta kapıyı açtı. Çocuğun defterine baktı. Yanlış bağlaç kullanılmıştı; ilk anda elleri soğudu. Sonra ona nedenini anlattı. Çocuk kelimeyi yeniden yazdı. İkinci cümlede bağlacı doğru kullandı.
 
 Marta o gün bir makale yayımlamadı. Yalnızca bir çocuğa bir kelime öğretti. Deniz tarafındaki örtüyü açmadı, ama masayı avludan ışık alan tarafa yaklaştırdı. Zafer değildi. Bir kelimenin, eski sahibinin diline dönmesi kadar küçük bir şeydi.

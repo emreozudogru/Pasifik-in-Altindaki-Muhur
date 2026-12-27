@@ -16,7 +16,7 @@ Ren cevap vermedi.
 
 "O zaman gerçeği de duymaya hazırsın." Voss ellerini birleştirdi; o ağır, dikkatli el hareketi. "İki bin yıl önce beni yakaladıklarını sandılar. Yedi yıl yol, yedi mühür, sayısız ölü. Büyük bir zafer. Ama sana bir sır vereyim, Ren — çünkü artık fark etmez. Beni kimse yakalamadı."
 
-Ren'in içi soğudu. Eirene'nin kuşkusunu okuduğundan beri içinde duran soru buydu. Ama Voss'un buna bir cevap vermesi, cevabın doğru olduğunu göstermiyordu. Tüm yolculuğu kendisinin istediğine inanması, yıllar boyunca yolda ölenlerin başka hiçbir seçeneği olmadığı anlamına da gelmiyordu.
+Ren'in içi soğudu. Eirene'nin kuşkusunu okuduğundan beri içinde duran soru buydu. Ama Voss'un buna bir cevap vermesi, cevabın doğru olduğunu göstermiyordu. Tüm yolculuğu kendisinin istediğini söylemesi, yıllar boyunca yolda ölenlerin başka hiçbir seçeneği olmadığı anlamına da gelmiyordu.
 
 "Bir bedeni hapsedebilirsin," diye devam etti Voss. "Bir fikri hapsedemezsin. O obsidyen odaya bedenimi kapattılar. Ama ben çoktan dışarıda da vardım — beni mühürleyenlerin içinde. Mühür bana bir hapishane değildi. Bir tapınaktı. İki bin yıl boyunca insanlar beni unutmamak için bekçiler yetiştirdi, korkular besledi, hikâyeler anlattı. Bana tapmadılar — benden korktular. Ve korku, tapınmadan daha iyi besler. Mührü ben kurdurdum, Ren. En büyük zaferim, yenilmiş gibi görünmekti."
 
@@ -24,7 +24,7 @@ Ren'in içi soğudu. Eirene'nin kuşkusunu okuduğundan beri içinde duran soru 
 
 "Çünkü kazandığını sandığın anda kaybetmeni istiyorum. En sevdiğim an budur." Gülümsedi. "Beni yenemezsin. Çünkü ben senin düşmanın değilim. Ben senin bir parçanım. Korktuğun her an oradayım. Beni yok etmek istiyorsan, önce kendinden o parçayı sökmen gerekir. Ve insan, korkusunu söküp attığında, geriye ne kalır biliyor musun?"
 
-Ren, annesinin merdivende düştüğü haberi aldığında nasıl korktuğunu düşündü. Bu korku, bir ambulans çağırmak ve onun yanında olmak için gerekliydi. Sonra Voss geldiğinde aynı korku ona her şeyi yakıp unutmasını söylemişti. İkisi aynı değildi.
+Ren, annesinin merdivende düştüğü haberi aldığında nasıl korktuğunu düşündü. Bu korku yardım istemeye ve annesinin yanında olmaya yarıyordu. Sonra Voss geldiğinde aynı korku ona her şeyi yakıp unutmasını söylemişti. İkisi aynı değildi.
 
 "Benim korkumu sen yaratmadın," dedi Ren.
 

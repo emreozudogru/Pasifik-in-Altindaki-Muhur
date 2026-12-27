@@ -36,7 +36,7 @@ Ren gülümsedi. Çocukken annesinin mırıldandığı ezgilerden başka şarkı
 
 Annesi mahalle salonunda haftada iki gün birlikte şarkı söyleyen bir grubun olduğunu anlatıyordu. İlk dinletileri gelecek ay yapılacaktı. Ren'in gelmesini istiyordu, ama gelmese de şarkı söyleyecekti. Nota kitabını gösterip bir bölümde sık sık şaşırdığını söyledi; dönüp dönüp aynı yere geldiğinde ötekiler onu bekliyordu. “Birlikte söylemek iyiymiş,” dedi. “Hata yaptığında dünyanın sonu gelmiyor.”
 
-Ren bir şey söyleyecek oldu. O tarihe Arakawa ile bir çalışma koymuştu. Annesi kızının ağzını açıp kapadığını görünce güldü. “Gelirsen gel. Ben yine oradayım.”
+Ren bir şey söyleyecek oldu. O gün Arakawa ile çalışmayı planlamıştı. Annesi kızının ağzını açıp kapadığını görünce güldü. “Gelirsen gel. Ben yine oradayım.”
 
 Dinleti günü Ren arka sıralardan birine oturdu. Annesi sahnede onu görünce belli belirsiz elini kaldırdı. Bir şarkının ortasında gerçekten şaşırdı, sonra yandakini dinleyip yeniden katıldı. Ren eve dönene kadar annesine bunu söylemedi. Kadın yolda kendisi anlattı, kendi hatasına güldü. Ren de güldü. O akşam yanında hiçbir belge yoktu.
 
@@ -64,7 +64,7 @@ Ren bir hafta sonra ofis kapısını çaldı. “Bilmiyorsanız, söyleyebilirsi
 
 Arakawa yüzüne baktı. Bir zamanlar ona yanılmanın o kadar tehlikeli olmadığını kendisi öğretmişti. Şimdi bu öğrencinin bir şeyleri bilmemesini, yanlış bilmesinden daha güvenli buluyordu. “Üzerinde çalışma,” dedi.
 
-Ren kâğıtlarını topladı. Arakawa'nın önceden anlattığı o şeyi, söylemediğin bir şeyin de bazen geri alınamadığını hatırladı. Hocası ona artık güvenmiyor muydu, yoksa onu kendisinden korumaya mı çalışıyordu? İkisi arasındaki farkı öğrenemedi. Ren sormayı bıraktı. Yıllar sonra, hastane koridorunda, o susuşun kendi ailesinin geçmişiyle bir ilgisi olabileceğini düşünecekti.
+Ren kâğıtlarını topladı. Arakawa'nın daha önce söylediği cümleyi hatırladı: söylemediğin bir şey de bazen geri alınamaz. Hocası ona artık güvenmiyor muydu, yoksa onu kendisinden korumaya mı çalışıyordu? İkisi arasındaki farkı öğrenemedi. Ren sormayı bıraktı. Yıllar sonra, hastane koridorunda, o susuşun kendi ailesinin geçmişiyle bir ilgisi olabileceğini düşünecekti.
 
 O hafta Arakawa sandığı açtı, kapattı. Parmak izine bir süre baktı. Ren'in sorusunu yeniden düşündü. Cevabını bilmiyor muydu, yoksa vermekten mi korkuyordu? Deftere yazdı: *Ren sormasın. Ben de cevap vermeyeyim.* Üstünü çizmedi bu kez. Ertesi sabah ofiste karşılaştıklarında Ren, hocasının yüzünde o eski “İyi”yi aradı. Bulamadı.
 

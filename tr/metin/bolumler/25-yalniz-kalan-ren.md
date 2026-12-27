@@ -60,9 +60,9 @@ Ren konuşmadı.
 
 "Biliyorum," dedi Voss. "Ama annen yaşayabilir."
 
-Ren ona baktı. Voss’un yüzünde o eski, tanıdık gülümseme yoktu. Bu kez Ren'e, tutulabilir bir teklif yapıyormuş gibi görünüyordu. Gerçekten bekliyordu.
+Ren ona baktı. Voss’un yüzünde o eski, tanıdık gülümseme yoktu. Bu kez Ren'e, gerçekten gerçekleştirebileceği bir şey teklif ediyormuş gibi görünüyordu. Gerçekten bekliyordu.
 
-Ve korkunç olan şuydu: Ren ona inanmak istiyordu. Bir telefon, bir imza ve yetmiş üç yaşındaki bir kadını kurtarma ihtimali. Voss buna güvence veriyordu. Bu kadar basit. Bu kadar ucuz. Tek yapması gereken durmaktı. Bırakmaktı. Unutmaktı. Hasta annesinin başında bekleyen, normal bir hayat yaşayan bir evlat olmak istiyordu. Bir an, annesinin mahalle salonunda şarkı söylediği eski bir günü düşündü. Voss ona yalnızca yeni bir doktor önermiyordu. O günleri geri verebileceği bir gelecek gösteriyordu.
+Ve korkunç olan şuydu: Ren ona inanmak istiyordu. Bir telefon, bir imza ve yetmiş üç yaşındaki bir kadını kurtarma ihtimali. Voss bunun güvencesini verebileceğini iddia ediyordu. Bu kadar basit. Bu kadar ucuz. Tek yapması gereken durmaktı. Bırakmaktı. Unutmaktı. Hasta annesinin başında bekleyen, normal bir hayat yaşayan bir evlat olmak istiyordu. Bir an, annesinin mahalle salonunda şarkı söylediği eski bir günü düşündü. Voss ona yalnızca yeni bir doktor önermiyordu. O günleri geri verebileceği bir gelecek gösteriyordu.
 
 Ve bir an — Ren bunu sonradan en çok kendine itiraf etmekten korktuğu an olarak hatırlayacaktı — bir an, evet demeyi düşündü. Çünkü makuldü. Kim annesini bir defter için feda ederdi ki? Hangi ahlak bunu haklı çıkarırdı? Voss ona kötü bir şey teklif etmiyordu. İyi bir şey teklif ediyordu — bir evladın annesini kurtarması. En karanlık seçenek değildi bu; en parlak seçenekti. Tuzak da buydu zaten.
 
@@ -106,7 +106,7 @@ Ren bunu inkâr edemedi.
 
 “Ben de,” dedi annesi. “Ama buna sen sebep olmadın.”
 
-Ren “Bilemezsin,” diye düşündü. O sırada bunu söylemediği için annesi rahatladı sanmıştı. Oysa kadın kızının ne kadar zamandır kendi kendine taşıdığı bir şey olduğunu görüyordu. Ren'in elini tuttu.
+Ren “Bilemezsin,” diye düşündü. O sırada bunu söylemediği için annesi rahatladı sanmıştı. Oysa annesi kızının uzun zamandır kendi başına ağır bir şey taşıdığını görüyordu. Ren'in elini tuttu.
 
 “Her aradığımda telefonu açamazsın. İşin çoksa söylersin. Ben de komşuya giderim, arkadaşlarımla şarkı söylerim. Ama bana ne yapacağımı söylemeden önce benimle konuş, olur mu?”
 
@@ -180,4 +180,4 @@ Ertesi öğle annesinin mesajı hâlâ açılmamıştı. Kırmızı nokta. Küç
 
 Akşam bildirimi sildi, mesajı değil. Perde kapalı. İki iz, boşluk. Boşluk durdu. Ren de.
 
-Daha sonra, haftalar geçip annesi doktorlarının izin verdiği kadar koroya döndüğünde başka bir bildirim gelecekti: küçük bir ses kaydı. Ren ekrana dokunmadan önce duracak, annesinin yirmi bir yıl önce salonda şaşırıp yeniden şarkıya katıldığı anı düşünecekti. O kaydı dinlememek, Voss'a bir cevap vermemekle aynı şey miydi? Ren bu soruyu da kendisine sormayacak, küçük panjuru kapalı tutacaktı.
+Daha sonra, haftalar geçip annesi doktorlarının izin verdiği kadar koroya döndüğünde başka bir bildirim gelecekti: küçük bir ses kaydı. Ren ekrana dokunmadan önce duracak, annesinin yirmi yıl kadar önce salonda şaşırıp yeniden şarkıya katıldığı anı düşünecekti. O kaydı dinlememek, Voss'a bir cevap vermemekle aynı şey miydi? Ren bu soruyu da kendisine sormayacak, küçük panjuru kapalı tutacaktı.

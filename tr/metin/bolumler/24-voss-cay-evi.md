@@ -44,7 +44,7 @@ Karşısındaki adamı ilk kez doğru dürüst inceledi. Sıradan biriydi. Yorgu
 
 Voss, Ren'in fincanını ona doğru çekti. “Ellerin üşüyor.”
 
-Ren fincanı tutmak istemedi. Yine de sıcaklığı avuçlarına ulaşınca biraz rahatladı. Voss onun hiçbir şey yapmasını istememişti. O an yemeğini, uykusunu düşünmediği uzun günler geçti aklından. Birinin bunu fark etmesi bile iyiydi. Sıcak bir çayı kabul etmekle bir yabancıya güvenmek aynı şey değildi.
+Ren fincanı tutmak istemedi. Yine de sonunda avuçlarını fincana sardı. Sıcaklık ellerine ulaşınca biraz rahatladı. Voss onun hiçbir şey yapmasını istememişti. O an yemeğini, uykusunu düşünmediği uzun günler geçti aklından. Birinin bunu fark etmesi bile iyiydi. Sıcak bir çayı kabul etmekle bir yabancıya güvenmek aynı şey değildi.
 
 “Sen nesin?” dedi sonunda.
 
@@ -134,7 +134,7 @@ Eve döndüğünde kaydı dinledi. Çay evindeki fincanın masaya konulduğu ses
 
 Gece, perdeyi aralamadı. Ren defterini açtı, *Do not answer* satırının altına Kerem'le yazışmalarından tanıdığı Türkçe iki kelimeyi ekledi: *Cevap verme.* Yanına bir tarih yazdı. Çay evi gecesi.
 
-Ertesi öğle kapı çalındı. Bir kez. Ren gözetleme deliğinden baktı. Koridor boştu. “Kim o?” demedi. Bir an elini kapı koluna götürdü, sonra indirdi. Sabaha kadar sürecek bir zafer değildi bu. Yalnızca, kapıyı açmakta bir saniye gecikmişti.
+Ertesi öğle kapı çalındı. Bir kez. Ren gözetleme deliğinden baktı. Koridor boştu. “Kim o?” demedi. Bir an elini kapı koluna götürdü, sonra indirdi. Uzun sürecek bir zafer değildi bu. Yalnızca, kapıyı açmakta bir saniye gecikmişti.
 
 Akşam fincanını yıkarken Voss'unkini hatırladı; adamın içtiğini görmüş olmasına rağmen o fincan zihninde hâlâ doluydu.
 

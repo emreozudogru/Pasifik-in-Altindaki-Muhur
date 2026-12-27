@@ -24,7 +24,7 @@ Kerem telefonda saydı. Bir, iki, üç. Ren'in cevabı geldiğinde ikisi de gül
 
 Bu zaman içinde birbirlerine adadan başka şeyleri de anlatmaya başladılar. Ren, annesinin mahalledeki korosundan söz etti. Kerem bir gün Ren'in de katılacağını sandı. Ren, şarkı söylemek için değil dinlemek için gittiğini anlattı. Kerem, birkaç hafta boyunca her görüşmede annesinin nasıl olduğunu sorup durdu. Başka bir görüşmede Ren, bir gün İstanbul'da ya da Tokyo'da buluşabileceklerini söyledi. Kerem bunu önce çok ister gibi konuştu, sonra sustu. Hayatında uçağa hiç binmediğini itiraf etti. Ren ona korkusunun saçma olduğunu söylemedi. “O zaman şimdilik böyle devam ederiz,” dedi.
 
-Kerem bu cümleyi sevdi. Bir şey yapması için kendisine bir sebep gösteriliyordu hep; ilk kez birini hayal kırıklığına uğratmadan hayır diyebilmişti.
+Kerem bu cümleyi sevdi. Başkaları korkusunu yenmesi için hep ona yeni gerekçeler sunardı. Bu kez birini hayal kırıklığına uğratmadan hayır diyebilmişti.
 
 Başka bir gece, geç saatte, Kerem içini döktü: "Bunun gerçek olduğunu düşünmek istemiyorum. Çünkü gerçekse, hiçbir şey eskisi gibi olmayacak. Ama sahte olduğunu da düşünemiyorum. Çünkü o zaman neden korktuğumu bilemem."
 
@@ -36,7 +36,7 @@ Sabaha karşı Kerem bir taslak açtı. Konu: "Ada. İsim." Sonra sildi. "Ada" k
 
 Arşiv'in altı kişisi aynı görüşmeye katılabilmek için bile ayrı ayrı saat hesabı yapmak zorundaydı. 2021'de bir akşam Ren sabaha kadar bekledi, Ana henüz işini bitirmişti, Arjun'un arkasından sokak sesleri geliyordu. Yüzlerini göstermeden bir sesli görüşme yaptılar. Ana'nın kızı henüz çok küçüktü; arada su istedi. Ana mikrofonu kapattı, kızına su götürdü, sonra yeniden konuşmaya başladı.
 
-O gün Arjun'un sıradışı bir keşfi vardı. Babür dönemi belgelerini incelerken 16. yüzyılda bir Hint tüccarın seyahatnamesinde “denizin ortasında dilsiz ada” tanımını bulmuştu. Aynı tanımı bir Arapça seyahat kaydının çevirisinde de görmüştü. Bu, farklı arşivlerde karşılaştığı yedinci benzer kayıttı.
+O gün Arjun'un sıra dışı bir keşfi vardı. Babür dönemi belgelerini incelerken 16. yüzyılda bir Hint tüccarın seyahatnamesinde “denizin ortasında dilsiz ada” tanımını bulmuştu. Aynı tanımı bir Arapça seyahat kaydının çevirisinde de görmüştü. Bu, farklı arşivlerde karşılaştığı yedinci benzer kayıttı.
 
 “En az yedi kültürde aynı korku var,” dedi. Sesinden, bunu bir makalenin ilk cümlesi olarak çoktan düşündüğü anlaşılıyordu.
 
@@ -48,15 +48,15 @@ Arjun sabırsızlandı. Belgeleri bulması aylar sürmüştü. “İkisini farkl
 
 “Onu inkâr etmiyorum,” dedi Ana. “Ama aynı kâğıdın iki kez seyahat etmiş olması da mümkün.”
 
-Daniel ise bir süredir hastalarından duyduğu bazı anlatılarla tarihi metinlerin kalıpları arasında benzerlik görüyordu. Grupta hasta dosyalarını paylaşmak istemediğini özellikle söyledi. Birinin bir ses duyması, onun bir varlık tarafından yönetildiği anlamına gelmiyordu. Hastalar kararlarını kendileri verirken de güçlük çekebiliyorlardı. Daniel, yalnızca kişisel bilgi içermeyen gözlemlerini, birer varsayım olarak anlatacaktı.
+Daniel ise bir süredir hastalarından duyduğu bazı anlatılarla tarihî metinlerin kalıpları arasında benzerlik görüyordu. Grupta hasta dosyalarını paylaşmak istemediğini özellikle söyledi. Birinin bir ses duyması, onun bir varlık tarafından yönetildiği anlamına gelmiyordu. Hastalar kararlarını kendileri verirken de güçlük çekebiliyorlardı. Daniel, yalnızca kişisel bilgi içermeyen gözlemlerini, birer varsayım olarak anlatacaktı.
 
-Kerem, notları üç ayrı başlık altında ayırdı: doğrudan görüp inceledikleri, kopyalardan gelenler, henüz doğrulayamadıkları. Arjun'un heyecanla yazdığı yedi sayısının yanına, ikisini inceleyebildikleri halde beşinin kökeninden emin olamadıklarını not ettiler. Kayıtların hiçbirini çıkarmadılar, yalnızca bulgunun nasıl ifade edildiğini değiştirdiler.
+Kerem, notları üç ayrı başlık altında ayırdı: doğrudan görüp inceledikleri, kopyalardan gelenler, henüz doğrulayamadıkları. Arjun'un heyecanla yazdığı yedi sayısının yanına, ikisini inceleyebildikleri hâlde beşinin kökeninden emin olamadıklarını not ettiler. Kayıtların hiçbirini çıkarmadılar, yalnızca bulgunun nasıl ifade edildiğini değiştirdiler.
 
 Arjun o gece, “Bunu yayımlamaya çalışıyorum. Her defasında bir parçasını söküyorsunuz,” diye yazdı.
 
 Ren ona cevap verdi. “Bir gün yayımlarsan, çökmesi en zor parça kalsın.”
 
-Bir hafta sonra Arjun, asıl seyahatnameyi yeniden incelemeyi başardı. İki çevirinin ortak bir daha eski anlatıya dayandığını düşündürecek bir kayıt bulmuştu. Bu kez herkesten önce kendisi önceki yorumunu düzeltti. Ana çocuğunu uyuttuktan sonra ekrana döndü. “Bunu ben bulabilirdim,” dedi şakayla. Arjun güldü.
+Bir hafta sonra Arjun, asıl seyahatnameyi yeniden incelemeyi başardı. İki çevirinin daha eski, ortak bir anlatıya dayandığını düşündürecek bir kayıt bulmuştu. Bu kez herkesten önce kendisi önceki yorumunu düzeltti. Ana çocuğunu uyuttuktan sonra ekrana döndü. “Bunu ben bulabilirdim,” dedi şakayla. Arjun güldü.
 
 İlk kez bir yanılgıyı aralarından birini kaybetmeden taşımışlardı.
 

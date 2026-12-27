@@ -52,7 +52,7 @@ Birkaç kişi gülümsedi. Tanıdık bir doğru duymanın rahatlığıyla.
 
 Voss ilk örneğini gerçek bir sıkıntıdan seçti. Bir şehirde ağır bir fırtına beklenirken, insanlar yüzlerce farklı uyarı okuyordu. Biri dışarı çıkmalarını, öteki evde kalmalarını söylüyordu. Bazıları korkudan hangi uyarıya kulak vereceğini bile düşünemez hâle gelmişti. “Bu insanlara daha çok bilgi vermek,” dedi, “bazen daha çok yardım etmek demek değil.”
 
-Ön sıralardaki bir kadın başını salladı. O temayla ilgili araştırması vardı; kriz anlarında doğrulanmış bilginin nasıl ayırt edileceği üzerine çalışıyordu. Voss gerçekten ona katılıyordu.
+Ön sıralardaki bir kadın başını salladı. O temayla ilgili araştırması vardı; kriz anlarında doğrulanmış bilginin nasıl ayırt edileceği üzerine çalışıyordu. Voss'un ilk sözleri kadının araştırmasındaki fikirlerle örtüşüyordu.
 
 “Size güvenilir tek bir adresi gösterebiliriz. Aradan gürültüyü çekebiliriz. Hepimiz bunu isteriz, değil mi?”
 
@@ -96,7 +96,7 @@ Salondaki bazı kişiler not aldı.
 
 Bazıları başını salladı.
 
-Az önce soru soran kadın elindeki kalemi bıraktı. Ren onun tekrar elini kaldıracağını sandı. Kaldırmadı. Ve Ren'i asıl ürküten bu oldu — o cümleye, sorusu daha az önce yarım kalmış olan kadın bile itiraz etmedi. Kimse rahatsız olmuş gibi görünmüyordu. Cümle salona bir provokasyon gibi değil, bir teselli gibi düşmüştü. İnsanlar sanki uzun zamandır birinin bunu söylemesini bekliyormuş gibi rahatlamış, hatta minnettardı. Voss bir şeyi onlara öğretmiyordu. Onlara zaten bildikleri, ama itiraf etmekten korktukları bir şeyi söylemenin iznini veriyordu.
+Az önce soru soran kadın elindeki kalemi bıraktı. Ren onun tekrar elini kaldıracağını sandı. Kaldırmadı. Ve Ren'i asıl ürküten bu oldu — o cümleye, az önce ikinci sorusunu soramayan kadın bile itiraz etmedi. Kimse rahatsız olmuş gibi görünmüyordu. Cümle salona bir provokasyon gibi değil, bir teselli gibi düşmüştü. İnsanlar sanki uzun zamandır birinin bunu söylemesini bekliyormuş gibi rahatlamış, hatta minnettardı. Voss bir şeyi onlara öğretmiyordu. Onlara zaten bildikleri, ama itiraf etmekten korktukları bir şeyi söylemenin iznini veriyordu.
 
 Ren ayağa kalkıp ona bir soru sormak istedi. *Bir insanın yanılmasına da izin verecek misiniz?* Arakawa'nın bir zamanlar seminerde kendisine söylediği şeyi hatırladı: söylemediğin bir şey de geri alınamaz bazen. Eli koltuğun kenarında kaldı. Bu sorunun Voss'un sunumuna yeni bir kurban gibi eklenmesini istemiyordu.
 
