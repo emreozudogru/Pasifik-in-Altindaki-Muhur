@@ -14,7 +14,7 @@ Eirene saymadı günleri. Sadece elleri saydı: her sabah, kaç el kalkabiliyor 
 
 **Birinci mühür: Taş.**
 
-İlk gün, taşındı.
+İlk gün taş yerini buldu.
 
 Anadolu'lu usta, kıyıdan getirdiği yassı bir kayayı kapının üstüne yerleştirdi. Onu seçerken, denizin bin yılda yonttuğu yüzlerce kara bloğa eliyle dokunmuştu; hangisinin yük taşıyacağını, hangisinin çatlayacağını yalnızca avucu biliyordu. Bu taş çatlamayacaktı. Bu taş susacaktı.
 
@@ -58,7 +58,7 @@ Bu da bir kapının kendisi değil, aynasıydı.
 
 Arabistanlı tüccar kurşunu kendi eliyle eritti. Ömrü boyunca yük taşımıştı; kurşunun ne demek olduğunu hepsinden iyi bilirdi. *Ben deve çöktürdüm,* demişti bir gece. *Çöken devenin yükü hafiflemez. Sadece yere yakınlaşır.*
 
-Kurşun kaynadı. Kıpkırmızı oldu, sonra köz rengi, sonra yine kara. Tüccar onu kapının kilit yerine döktü.
+Kurşun eridi. Ateşin kızıllığını yansıttı, sonra yüzeyi karardı. Tüccar onu kapının kilit yerine döktü.
 
 Soğudu.
 
@@ -82,9 +82,9 @@ Kimse konuşmadı.
 
 Bu mühür, konuşmakla değil, konuşmamakla vuruluyordu.
 
-Lu Shen kâğıda En-Nakar'ın bütün adlarını yazdı. Sümerce — kil tablete yanlış kazınan ilk ad. Mısırca: işiten yüz. Aramice. Sanskritçe — yazılmayan, sadece tarif edilen ad. Pers dilinde: yalanın bedeni. Kendi dilinde hiçbir şey yazmadı; çünkü kendi halkı ona hiç ad vermemiş, sadece bir uyarı bırakmıştı.
+Lu Shen kâğıda En-Nakar için bildiği adları ve tarifleri yazdı. Sümerce — kil tablete yanlış kazınan ilk ad. Mısırca: işiten yüz. Hint metinlerinde ad yerine geçen o tarif: konuşan açlık. Pers dilinde: yalanın bedeni. Kendi dilinde hiçbir şey yazmadı; çünkü kendi halkı ona hiç ad vermemiş, sadece bir uyarı bırakmıştı.
 
-Sıraladı hepsini, alt alta. Beş dil, beş ad, tek bir açlık.
+Sıraladı hepsini, alt alta. Farklı diller, farklı adlar, tek bir açlık.
 
 Sonra mumun alevini kâğıdın ucuna değdirdi.
 
@@ -102,11 +102,11 @@ Külleri kapının eşiğine döktü.
 
 **Beşinci mühür: Sessizlik.**
 
-Üçüncü gün, hiçbir şey yapılmadı.
+Üçüncü günün ilk saatlerinde hiçbir şey yapılmadı.
 
 Yapılmaması, mührün kendisiydi.
 
-Mühürcüler bir dakika boyunca — hiç kimse bilmiyordu kaç dakika olduğunu, çünkü saymıyorlardı — sesini çıkarmadı. Rüzgâr vardı. Deniz vardı. Ve içeriden, taşın derinliğinden, çok yavaş, çok alçak bir şey duyuluyordu.
+Mühürcüler bir süre boyunca — ne kadar sürdüğünü kimse bilmiyordu, çünkü saymıyorlardı — ses çıkarmadı. Rüzgâr vardı. Deniz vardı. Ve içeriden, taşın derinliğinden, çok yavaş, çok alçak bir şey duyuluyordu.
 
 Nefes gibi.
 
@@ -144,9 +144,9 @@ Mühürcüler sıraya girdi. Her biri kapıya yaklaştı ve içinden bir şey si
 
 Mısırlı, adayı haritasından sildi. Yıldızlarla çizdiği o haritayı yıllarca taşımıştı; şimdi adanın durduğu noktayı, parmağıyla, mürekkep henüz tazeyken bulanıklaştırdı. Bir leke kaldı geriye. Leke yön göstermezdi.
 
-Pers, tapınak kayıtlarından sildi. Hangi ateşin neyi yaktığını, hangi duanın neyi mühürlediğini — hepsini kendi dilinde, kendi elinden çıkardı.
+Pers, yanında taşıdığı tapınak kayıtlarının kopyalarından sildi. Hangi ateşin neyi yaktığını, hangi duanın neyi mühürlediğini — hepsini kendi dilinde, kendi elinden çıkardı.
 
-Anadolu'lu usta, taş üzerindeki en kritik işareti gömülü bir levhaya gömdü. O işaret, eşiğin nasıl açılacağını bilenler için bir anahtardı. Usta onu toprağın altına, taşın görmediği bir yere koydu; sonra üstüne bir blok daha yuvarladı. Elleri yine kanadı. Saymadı artık yaralarını.
+Anadolu'lu usta, taş üzerindeki en kritik işaretin kazılı olduğu levhayı gömdü. O işaret, eşiğin nasıl açılacağını bilenler için bir anahtardı. Usta onu toprağın altına, taşın görmediği bir yere koydu; sonra üstüne bir blok daha yuvarladı. Elleri yine kanadı. Saymadı artık yaralarını.
 
 Arabistanlı, yolculuğun asıl hedefini ticaret rotası olarak yeniden yazdı. Kervan kayboldu, denecekti. Sadece bir kervan, sadece bir yol, sadece bir ada efsanesi.
 
@@ -170,7 +170,7 @@ Unutma, tarihin en güçlü silahıydı.
 
 Dördüncü gün, sabaha karşı.
 
-Bu mühür, beklenmişti. Yolculuğun en başından beri, taş masada yedi boş satır çizildiğinden beri, herkes bu son satırın bir gün doldurulacağını biliyordu. Ve herkes, onun ne isteyeceğini de biliyordu.
+Bu mühür, beklenmişti. Yolculuğun başından beri herkes, son mührün bir bedel isteyeceğini seziyordu. Kıyıda o yedi satır doldurulunca bunun adını da öğrenmişlerdi. Ve herkes, onun ne isteyeceğini de biliyordu.
 
 Lu Shen bıçağını çıkardı.
 
@@ -184,9 +184,9 @@ Her biri birbirinin gözüne baktı.
 
 Kimse konuşmadı.
 
-Çünkü söylenecek söz, yedi yılda, yedi bedende, sayısız ölüde söylenmişti. Geriye söz kalmamıştı. Sadece kan kalmıştı, ve kan da bir dildi — ama yalnızca bir kerelik konuşan bir dil.
+Çünkü söylenecek söz, yedi yıllık yolculukta, sayısız ölüde söylenmişti. Geriye söz kalmamıştı. Sadece kan kalmıştı, ve kan da bir dildi — ama yalnızca bir kerelik konuşan bir dil.
 
-Lu Shen son defterini çıkardı. Sayfaların çoğu çoktan yanmıştı; yolculuk boyunca, her ölüde, her sırrı küle çevirmişti. İçindeki son sayfayı yırttı, ateşe attı. Kül kapının eşiğine savruldu, dördüncü mührün külüne karıştı.
+Lu Shen son defterini çıkardı. Sayfaların çoğu çoktan yanmıştı; yolculuk boyunca, her ölüde, her sırrı küle çevirmişti. Yedi mührün kaydını ayrı tutmuştu. Geri kalan son sayfayı yırttı, ateşe attı. Kül kapının eşiğine savruldu, dördüncü mührün külüne karıştı.
 
 "İsimler yanar," dedi. "Sadece iz kalır."
 
@@ -200,15 +200,13 @@ Ve usta, halka soğurken, yere oturdu.
 
 Bir daha kalkmadı.
 
-Kimse ona koşmadı. Kimse adını çağırmadı. Çünkü çağırmak bir sesti, ve burada ses yasaktı. Onun bedeli buydu: sessizce indirilen bir yük gibi, sessizce bitti. Eirene yalnızca ona baktı — yüzüne değil, ellerine. Açılmış, durmuş, kanı kurumuş ellere. Bir bedeni neyin tükettiği, yüzünden değil, elinden okunurdu. Bu el, yolu okumuştu.
+Kimse adını çağırmadı. Eirene yanına eğildi, bileğindeki nabzı yokladı. Yoktu. Onun bedeli buydu: sessizce indirilen bir yük gibi, sessizce bitti. Sonra Eirene'nin bakışı yüzünden ellerine kaydı. Açılmış, durmuş, kanı kurumuş ellere. Bir bedeni neyin tükettiği, yüzünden değil, elinden okunurdu. Bu el, yolu okumuştu.
 
 Eirene en sona kaldı.
 
 Bıçağı aldı. Avucunu kesti. Ama kanı kapıya sürmedi.
 
-Kapının eşiğine çöktü. Elini taşa bastırdı.
-
-Kendi kanını bıçağın ağzıyla değil, parmağıyla çizdi. Yavaş. Tek tek.
+Kapının eşiğine çöktü. Kan bulaşmış parmaklarını taşa tek tek bastırdı. Yavaşça.
 
 Kanı kuruduğunda parmak izi kaldı.
 
@@ -244,7 +242,7 @@ Unutma sildi.
 
 Ve bedel — ödendi.
 
-Mühürcüler ayağa kalktı. Beş kişi kalmışlardı; biri eşiğin yanında, soğumuş elleriyle oturuyordu, ve onu denize verecek güçleri ancak güneş doğunca toplanacaktı.
+Beş Mühürcü ayağa kalktı. Altıncı, eşiğin yanında soğumuş elleriyle oturuyordu. Onu denize verecek güçleri ancak güneş doğunca toplanacaktı.
 
 Eirene son kez kapıya baktı. İçinden, yıllar önce sorduğu soruyu bir daha geçirmedi — *bir düşmanı mı gömüyoruz, yoksa bir tohumu mu?* O soruyu da gömdü, kül gibi, eşiğe. Çünkü cevap bu nesle ait değildi. Cevap, başka bir nesle, başka bir dilde, başka bir duraklamada verilecekti.
 
@@ -256,13 +254,13 @@ Ve yerin altında, obsidyen odada, iki bin yıllık bir bekleme başladı.
 
 Kıyıda, panolu kulübenin önünde, tünelde çalışan genç (adı hâlâ yoktu) sabah balık kokusu içinde durdu. Çivileri yokladı. Yerindeydi. İçeride mühür kapanmıştı; dışarıda tahta panolar hâlâ işliyordu. Eirene uzaktan baktı, el kaldırmadı. Selam da sesti. Genç annesine demedi. Karısına demedi. Yıllar sonra kulübe yıkılınca panolar denize dağıldı; alışkanlık kaldı. O koyda pencereler gece kapanırdı. Bu kez sebep, taşın altındaki odanın kapanışıyla aynı elden geliyordu: bakma, cevap verme, isim koyma. Genç o sabah denize tükürdü, tuzlu. Sonra balığa gitti. Hikâye orada bitti. Pano, mührün isimsiz torunuydu.
 
-Beş gölge adadan ayrılırken genç balığa bakmadı. Bakmak, veda etmek olurdu. Veda, isim isterdi. Sis kapandı. Ada, dışarıdan, yine sıradan bir kara kayaydı. İçeride bekleme. Dışarıda pano. İkisi de sustu.
+Beş gölge adadan ayrılırken genç gemiye bakmadı. Bakmak, veda etmek olurdu. Veda, isim isterdi. Sis kapandı. Ada, dışarıdan, yine sıradan bir kara kayaydı. İçeride bekleme. Dışarıda pano. İkisi de sustu.
 
 Gemide Lu Shen kâğıdı açtı. Yedinci satır: *kan.* Kalemi tuttu. Düzeltmedi. Rüzgâr kâğıdı kıpırdattı. Eirene yanındaydı, bakmadı. Bakmak, yalanı çoğaltırdı. Ada sisin ardında küçüldü. Beş gölge, güvertede, farklı yönlere baktı. Kimse "ev" demedi. Ev, isimdi. Sandık yoktu artık; yerin altındaydı. Yine de herkes omuzunda bir ağırlık taşıyordu. Bedel, henüz bitmemişti. Sadece taşınmıştı.
 
 Mısırlı astronom güverte kenarında durdu, yıldız aradı. Sis. "Kuzey yok," dedi kimseye. Kimse cevap vermedi. İyi.
 
-Gece gemi sallandı. Beş kişi güvertede nöbet tutmadı; hepsi uyudu, yarım. Usta ellerini sardı, kan kurumuş. Lu Shen kâğıdı göğsünde, *kan* yazılı, düzeltmedi. Eirene taşını avucunda tuttu, iz gizli. Pers rahibi dua etmedi. Dua, isim. Ada geride, pano ve taş. İçeride bekleme. Dışarıda sis. Kimse "döndük mü" demedi. Dönmek, veda isterdi. Veda, isim. Sabah rüzgâr. Yön belirsiz. Yine de gittiler. Bedel, omuzlarda, isimsiz. Yedi mühür geride. Sekizinci, henüz yoktu. Sadece susmak, denizde de işliyordu.
+Gece gemi sallandı. Beş kişi güvertede nöbet tutmadı; hepsi uyudu, yarım. Ustadan boşalan yere kimse oturmadı. Lu Shen kâğıdı göğsünde, *kan* yazılı, düzeltmedi. Eirene taşını avucunda tuttu, iz gizli. Pers rahibi dua etmedi. Dua, isim. Ada geride, pano ve taş. İçeride bekleme. Dışarıda sis. Kimse "döndük mü" demedi. Dönmek, veda isterdi. Veda, isim. Sabah rüzgâr. Yön belirsiz. Yine de gittiler. Bedel, omuzlarda, isimsiz. Yedi mühür geride. Sekizinci, henüz yoktu. Sadece susmak, denizde de işliyordu.
 
 Sis kapandı. Ada kayboldu. Kimse el sallamadı. El sallamak, veda idi.
 

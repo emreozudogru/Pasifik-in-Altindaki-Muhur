@@ -34,11 +34,15 @@ Bu, en uzun süren işti. Çünkü her sembol bir el, her el bir dil, her dil bi
 
 Obsidyenin üzerine semboller kazındı. Bu semboller tek bir medeniyete ait değildi. Mısır hiyeroglifleri, Arami harfleri, Sanskrit işaretleri, eski Çin karakterleri ve henüz adı olmayan yerel Japon kabile işaretleri aynı duvarda birleşti. Bu yüzden mührün gücü bir dinden gelmiyordu. Bir ortak karardan geliyordu. İnsanın, kendi karanlığını dışarıda bırakma kararından.
 
-Yedi ay, bedensiz geçmedi.
+Yedi ay kayıpsız geçmedi.
 
 İki işçi tünelin çöken bir kesiminde kaldı. Bir yerli, gümüş tozunu soluya soluya öksürmeye başladı ve bir daha iyileşmedi. Anadolu’lu ustanın iki parmağı bir bloğun altında ezildi; usta hiç ses çıkarmadı, sadece elini bağladı ve ertesi sabah yeniden çekice sarıldı. Mısırlı astronom gece gökyüzüne bakarken donmaya yaklaştı; sabah onu kıyıda, taşa yapışmış buldular, hâlâ yıldızları sayıyordu. Adada mezar kazılamıyordu, çünkü toprak taştı. Ölüleri denize verdiler. Deniz, her seferinde onları sessizce aldı.
 
 Kimse şikâyet etmedi. Çünkü şikâyet bir sesti, ve ses tehlikeliydi. Ama her gece, ateşin başında, Mühürcüler birbirinin yüzüne bakar ve sayardı: bugün kim eksildi. Eirene saymadı. O sadece yaşayanların ellerine baktı — titreyen, kanayan, nasırlaşan eller. Bir hekim olarak bildiği bir şey vardı: bir bedeni neyin tükettiği, yüzünden değil, elinden okunurdu.
+
+Yedinci ayın son haftasında, tünelde çalışan yerli bir genç (adı kayıtlara girmedi) obsidyen duvara kulağını dayadı. İçeriden bir ritim geldi. Kendi kalbi gibi. "Anne," sandı. "Beni çağırıyor." Elini duvara koydu. Duvar ılıktı. Ağzını açtı. Anadolu'lu usta, arkasından, taşla duvara bir kez vurdu. Sert. Ses kesti. Usta parmaklarıyla işaret etti: hayır. Konuşma. Genç sustu. O gece tünelden çıktı, kıyıya indi, kulübenin denize bakan penceresindeki gevşemiş panoyu yeniden çaktı. Nedenini bilmiyordu. Elleri biliyordu. Sabah işe döndü. Kimseye bir şey demedi. Akşam yemeğinde annesi sordu: "Tünelde ne gördün?" Genç omuz silkti. "Taş." Yalan değildi. Eksikti. Annesi ısrar etmedi. Masada balık vardı, tuzlu. O gece yine panoyu kontrol etti. Çiviler yerindeydi. Yıllar sonra o kulübe yıkıldı; tahta panolar denize dağıldı. Alışkanlık kaldı: o koyda pencereler gece kapanırdı. Çocuklar "uğursuz rüzgâr" derdi. Rüzgâr, bazen, bir elin hatırasıydı.
+
+Aynı gece, genç panoyu çaktıktan sonra, Lu Shen kıyıya indi. Panoya baktı. Çiviler düzensizdi, acele. Kâğıdına bir not düşmek istedi: *yerli, pencere, sus.* Sonra yazmadı. Yazmak, kayda almak, kaydı okunur kılmaktı. Okunan şey, bir gün isim olurdu. Lu Shen kâğıdı katladı. Boş. Eirene arkadan geldi. "Gördün," dedi. Lu Shen başını salladı. "Görmedim," dedi. Yalan değildi. Tam da değildi. İkisi de gülümsemedi. Tuz, rüzgârda.
 
 Yedinci ayın sonunda oda hazırdı.
 
@@ -52,7 +56,7 @@ Sonra Mühürcülere.
 
 Ve güldü.
 
-Bu kez sesi duyulmadı. Çünkü odanın girişinde gümüş kaplama üç perde vardı. Ama herkes onun güldüğünü gördü.
+Bu kez sesi duyulmadı. Odanın girişinde gümüş şeritlerle örülmüş üç perde vardı. Ama aralıklarından onun güldüğünü gördüler.
 
 Sonra dudakları kıpırdadı.
 
@@ -60,40 +64,28 @@ Lu Shen, dudaklarını okuyabildi.
 
 "Bir gün," diyordu. "İnsan kendi güneşini yere indirecek."
 
-Kimse anlamadı.
+Lu Shen okuduğu sözleri ötekilere aktardı. Kimse anlamadı.
 
 Ama kimse de unutmadı.
 
-Yalnız Eirene, bunu bir kehanet gibi duymadı. Bir kehanette korku vardır; bilinmeyenin korkusu. Oysa En-Nakar'ın sesinde korku yoktu. Sabır vardı. Sanki uzak bir günü işaret etmiyor, bir randevu veriyordu. Sanki o kapı kapanmadan önce, kapanışın nasıl biteceğini çoktan biliyordu. Eirene, hapsettikleri şeyin gülümsemesine baktı ve içinden geçirdi: *Biz bir düşmanı mı gömüyoruz, yoksa bir tohumu mu ekiyoruz?* Sonra bu düşünceyi de gömdü. Söylenecek gün değildi.
+Yalnız Eirene, o sözleri bir kehanet olarak görmedi. Bir kehanette korku vardır; bilinmeyenin korkusu. Oysa En-Nakar'ın yüzünde korku yoktu. Sabır vardı. Sanki uzak bir günü işaret etmiyor, bir randevu veriyordu. Sanki o kapı kapanmadan önce, kapanışın nasıl biteceğini çoktan biliyordu. Eirene, hapsettikleri şeyin gülümsemesine baktı ve içinden geçirdi: *Biz bir düşmanı mı gömüyoruz, yoksa bir tohumu mu ekiyoruz?* Sonra bu düşünceyi de gömdü. Söylenecek gün değildi.
 
 Çünkü Eirene, yedi aydır gördüğü şeyi biliyordu: bu duvarlar onun karanlığını dışarıda tutmak için yapılmıştı, ama duvarı örenler, taşı kazıyanlar, gümüşü gömenler de aynı karanlığı içlerinde taşıyorlardı. Mühür, o karanlığı yok etmiyordu. Sadece bir karar koyuyordu araya. Ve karar, taştan daha kırılgandı.
 
 Kapı henüz kapanmamıştı.
 
-Yedinci ayın son haftasında, tünelde çalışan yerli bir genç (adı kayıtlara girmedi) obsidyen duvara kulağını dayadı. İçeriden bir ritim geldi. Kendi kalbi gibi. "Anne," sandı. "Beni çağırıyor." Elini duvara koydu. Duvar ılıktı. Ağzını açtı. Anadolu'lu usta, arkasından, taşla duvara bir kez vurdu. Sert. Ses kesti. Usta parmaklarıyla işaret etti: hayır. Konuşma. Genç sustu. O gece tünelden çıktı, kıyıya indi, denize bakan bir kulübenin penceresini tahta ile çaktı. Nedenini bilmiyordu. Elleri biliyordu. Sabah işe döndü. Kimseye bir şey demedi. Akşam yemeğinde annesi sordu: "Tünelde ne gördün?" Genç omuz silkti. "Taş." Yalan değildi. Eksikti. Annesi ısrar etmedi. Masada balık vardı, tuzlu. O gece yine panoyu kontrol etti. Çiviler yerindeydi. Yıllar sonra o kulübe yıkıldı; tahta panolar denize dağıldı. Alışkanlık kaldı: o koyda pencereler gece kapanırdı. Çocuklar "uğursuz rüzgâr" derdi. Rüzgâr, bazen, bir elin hatırasıydı.
+O gece, son kapanmadan önce, Mühürcüler dışarıda oturdu. Her biri geride bıraktığı yeri düşündü. Mısır'ı. Pers ülkesini. Çin'i. Anadolu'yu. Arabistan'ı. Ege'yi. Hindistan'a dönecek matematikçi artık aralarında değildi. Çoğu, kendi yurduna dönemeyebilirdi. Bu yolculuk onları kendi evlerinden çok daha uzaklara taşımıştı. Ve şimdi, dünyanın ucunda, obsidyen bir odanın önünde oturuyorlardı.
 
-Aynı gece, genç panoyu çaktıktan sonra, Lu Shen kıyıya indi. Panoya baktı. Çiviler düzensizdi, acele. Kâğıdına bir not düşmek istedi: *yerli, pencere, sus.* Sonra yazmadı. Yazmak, kayda almak, kaydı okunur kılmaktı. Okunan şey, bir gün isim olurdu. Lu Shen kâğıdı katladı. Boş. Eirene arkadan geldi. "Gördün," dedi. Lu Shen başını salladı. "Görmedim," dedi. Yalan değildi. Tam da değildi. İkisi de gülümsemedi. Tuz, rüzgârda.
+Sabah mühürlemeye başlayacaklardı.
 
-O gece, son kapanmadan önce, Mühürcüler dışarıda oturdu. Her biri farklı bir yönü seyretti. Mısır'ı. Persya'yı. Hindistan'ı. Çin'i. Ege'yi. Artık hiçbirine dönmeyeceklerdi, en azından büyük çoğunluğu. Bu yolculuk onları kendi evlerinden çok daha uzaklara taşımıştı. Ve şimdi, dünyanın ucunda, obsidyen bir odanın önünde oturuyorlardı.
-
-Sabah kapıyı kapatacaklardı.
-
-Ve o kapının önünde, bir gece daha konuşacaklardı.
+Ama önce o kapının önünde bir gece daha konuşacaklardı.
 
 Mühürlerin ne anlama geldiğini.
 
 Her birinin ne gerektirdiğini.
 
-Ve yedincisinin, en son mühürün, kimden ne isteyeceğini.
+Ve yedincisinin, en son mührün, kimden ne isteyeceğini.
 
-O gece Eirene tünelin ağzına indi. Lamba yok. Ay zayıf. İçeriden nefes. "Bedel," demedi yüksek sesle. Sadece taşı sıktı. Soğuk. Anadolu'lu usta arkadan geldi, konuşmadı. İkisi de eşiğe bakmadı uzun. Bakmak, sormak olurdu. Usta kurşun halkayı yokladı. Yerinde. Eirene balmumu uzatmadı; ada toprağında gerek yoktu belki. Gerek vardı: ağızlar. Sustular. Sabaha kadar nöbet, isimsiz. Kapı henüz kapanmamıştı. Yine de o gece, iki insan, kapıyı içeriden değil dışarıdan tuttu: cevap vermeyerek.
+O gece Eirene tünelin ağzına indi. Lamba yok. Ay zayıf. İçeriden nefes. "Bedel," demedi yüksek sesle. Sadece taşı sıktı. Soğuk. Anadolu'lu usta arkadan geldi, konuşmadı. İkisi de eşiğe bakmadı uzun. Bakmak, sormak olurdu. Usta kurşun halkayı yokladı. Yerinde. Eirene balmumu uzatmadı; ellerinde çok az kalmıştı. O gece asıl gereken ağızlarını kapalı tutmaktı. Sustular. Sabaha kadar nöbet, isimsiz. Kapı henüz kapanmamıştı. Yine de o gece, iki insan, kapıyı içeriden değil dışarıdan tuttu: cevap vermeyerek.
 
-Lu Shen uzaktan izledi, yazmadı. Sabah kapı kapanacaktı. O gece kapanmış gibiydi zaten.
-
-Şafakta yerli genç panoyu yokladı. Çivi yerinde. Tünele girmedi. Girmek, nefes duymak olurdu. Eirene ve usta eşiği terk etti, konuşmadan. Lu Shen kâğıda *kapı* yazmadı. Yazmak, saymak. Saymak, kapıyı büyütmek. Mısırlı astronom kayalara tırmandı, indi. "Küçük ada," dedi yine. Eirene başını salladı. Küçük, iyi. Pers rahibi ateş yakmadı. "Yarın," dedi kimseye. Yarın, yedinci mühürdü. Bugün, ağızlar kapalı, panolar kapalı, kurşun yerinde. Ada, iki dilde, bekliyordu: taş ve tahta. İçeride nefes. Dışarıda cevap yok. Yeterli.
-
-Kapı, öğleye kadar, hâlâ dışarıdaydı. Ağızlar da.
-
-
-
-
+Lu Shen uzaktan izledi, yazmadı. Sabah ilk mühür vurulacaktı. O gece kapı kapanmış gibiydi zaten.
