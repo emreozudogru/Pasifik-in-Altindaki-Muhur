@@ -16,21 +16,21 @@ Ren cevap yazmadı. Sonradan, bunu hiç affetmedi kendine.
 
 Kerem'in takıntısı, İstanbul defterindeki parmak iziydi.
 
-Beş parmak, ince, bir kadın eli. Defterin ilk sayfasında, mürekkebi solmuş. Defter yandıktan sonra elinde yalnızca yüksek çözünürlüklü fotoğraflar kalmıştı — ama bir siber güvenlik mühendisi için fotoğraf yeterliydi. Kerem o izi sayısallaştırdı. Çizgilerini, kıvrımlarını, kırık noktalarını bir biyometrik desene çevirdi. Sonra onu karşılaştırmaya başladı.
+Beş parmak, ince, bir kadın eli. Defterin ilk sayfasında, mürekkebi solmuş. Defter yandıktan sonra elinde yalnızca yüksek çözünürlüklü fotoğraflar kalmıştı. Bir siber güvenlik mühendisi olarak bunlardan ne çıkarabileceğini sınamak istiyordu. Kerem o izi sayısallaştırdı. Çizgilerini, kıvrımlarını, kırık noktalarını bir biyometrik desene çevirdi. Sonra onu karşılaştırmaya başladı.
 
-Önce tarihsel örneklerle: Kuroshima taşlarından alınan kopyalar, Arakawa'nın sandığındaki iz, Nagasaki kilisesinin temel taşı. Hepsi uyuyordu. Aynı el, iki bin yıl boyunca, aynı izi bırakmıştı. Bu başlı başına imkânsızdı, ama Kerem artık imkânsıza alışmıştı.
+Önce tarihsel örneklerle: Kuroshima taşlarından alınan kopyaları, Arakawa'nın sandığındaki izleri ve Nagasaki kilisesinin temel taşının fotoğrafını yan yana getirdi. Bazıları birbirinin kopyası olabilirdi; bağımsız izler olduklarından emin değildi. Yine de Nagasaki'deki ayrı taşta gördüğü birkaç çizginin eskilerle benzerliği tuhaftı.
 
-Sonra, bir gece — neden yaptığını kendisi de tam bilmeden — izi modern bir veri tabanıyla karşılaştırdı.
+Sonra, bir gece — neden yaptığını kendisi de tam bilmeden — eski görüntüyü modern bir örnekle karşılaştırmayı düşündü.
 
-Açık kaynaklı bir akademik kimlik sistemi. Araştırmacıların güvenlik için parmak izi verdiği, sıradan bir arşiv. Kerem oraya Eirene'nin iki bin yıllık izini sürdü ve "eşleşme ara" dedi — bir şaka gibi, ihtimal sıfır diye.
+Arşiv'in ilk yıllarında, tarihi parmak izleri üzerine çalışırken kendi küçük deneme veri kümelerini hazırlamışlardı. Test için Kerem ve Ren, kendi izlerini gönüllü olarak paylaşmıştı. Kayıtlarda adları yerine iki kod vardı. Kerem o eski görüntüyü test koleksiyonuna karşılaştırılmak üzere verdi.
 
-Sistem bir eşleşme buldu.
+Ekran bir sonuç gösterdi.
 
-%94 benzerlik. Neredeyse kesin. Modern bir kayıt. Yaşayan biri.
+%94 benzerlik. Bu sayı ne bir akrabalık oranı ne de bir kimlik eşleşmesinin olasılığıydı. Kerem o kadar eski ve hasarlı bir izin ne derece güvenilir olduğunu bilmiyordu. Ama çizgiler, bir rastlantı diye geçiştiremeyeceği kadar benzer görünüyordu. Aynı DNA'yı taşıyan ikizlerin bile ince çizgileri birbirinden ayrılırdı. Ekrandaki şey gerçekten aynı izse, bildiği hiçbir doğal açıklama yeterli değildi.
 
-İsim, sistemde gizliydi — yalnızca bir kullanıcı kodu görünüyordu. Ama Kerem o kodu tanıyordu. Çünkü o veri tabanına, yıllar önce, Arşiv kurulurken üç kişi kaydolmuştu. Kendisi. Bir de Ren.
+Kodu tanıdı.
 
-Kod, Ren'indi.
+Ren'indi.
 
 ---
 
@@ -38,7 +38,7 @@ Kerem o gece hiçbir şey yazmadı.
 
 Ertesi gün de. Ren sonradan, bu iki günlük sessizliğin, Kerem'in tüm yazışmalarındaki en uzun boşluk olduğunu fark edecekti. Kerem susmuştu — çünkü ilk kez, söyleyeceği şeyden korkmuştu.
 
-Ne diyecekti? *Ren, iki bin yıl önce o varlığı mühürleyen kadının parmak izi seninkiyle eşleşiyor. Sen onun soyundansın. Bu hikâye sana tesadüfen gelmedi. Sen buraya çağrıldın.*
+Ne diyecekti? *Ren, iki bin yıl önce o varlığı mühürleyen kadının parmak izi seninkine ürkütücü derecede benziyor. Soydan geçen bir benzerlik bu kadarını tek başına açıklamaz. Bunun ne anlama geldiğini bilmiyorum. Ama sanki aynı hikâyeye çağrılıyorsun.*
 
 Bunu nasıl yazardı? Ve yazsa, Ren ne yapardı? Belki de En-Nakar tam da bunu istiyordu — Ren'in kendi rolünü öğrenmesini, kahraman olmasını, kapıya koşmasını. Çünkü Kerem artık kuralı biliyordu: bu varlığa karşı atılan en hızlı adım, ona doğru atılan adımdı.
 
@@ -46,15 +46,15 @@ Sonunda bir karar verdi. Bir taslak açtı. Konu satırına yazdı: "Eirene'nin 
 
 Sonra parmakları klavyenin üstünde durdu.
 
-Ve sildi. Her şeyi. Yalnızca konu satırını bıraktı — boş bir gövdenin üstünde asılı duran bir başlık. Bir uyarı değil; bir soru işareti. Ren bulursa, kendisi bağlantıyı kurardı. Kuramazsa, demek ki henüz hazır değildi. Kerem, bilgiyi vermek yerine, onu bölmüştü — tıpkı eski Mühürcüler gibi, ama bunu öğrenmeden, içgüdüyle.
+Eşleşme sonucunu sildi. Ham görüntüleri ayrı ayrı sakladı. Yalnızca konu satırını bıraktı — boş bir gövdenin üstünde asılı duran bir başlık. Bir uyarı değil; bir soru işareti. Ren bulursa, kendisi bağlantıyı kurardı. Kuramazsa, demek ki henüz hazır değildi. Kerem, bilgiyi vermek yerine, onu bölmüştü — tıpkı eski Mühürcüler gibi, ama bunu öğrenmeden, içgüdüyle.
 
 Belki de bu, onun taşıdığı küçük mühür payıydı.
 
-Silmeden önceki gece telefon çaldı. Bilinmeyen numara. Kerem baktı. Açmadı. Sesli mesaj yoktu. Bir dakika sonra yine. Yine bakmadı. Pasaportu masadaydı, açık, fotoğraf sayfası. Kerem kapağı kapattı. "Uçağa binmeyeceğim," dedi boş odaya. Kimse dinlemiyordu. Ya da dinliyordu. Fark etmezdi. O gece pencereyi aralamadı. İstanbul ışıkları uzakta, sarı. Kerem deftere bir satır yazdı, sildi: *Cevap verme.* İngilizce bilmiyordu; cümle yine de geldi, sanki başka bir çekmeceden. Sabah bulaşıkları yıkadı. Normal. Sonra videoyu kaydetti.
+Silmeden önceki gece telefon çaldı. Bilinmeyen numara. Kerem baktı. Açmadı. Sesli mesaj yoktu. Bir dakika sonra yine. Yine bakmadı. Pasaportu masadaydı, açık, fotoğraf sayfası. Kerem kapağı kapattı. "Uçağa binmeyeceğim," dedi boş odaya. Kimse dinlemiyordu. Ya da dinliyordu. Fark etmezdi. O gece pencereyi aralamadı. İstanbul ışıkları uzakta, sarı. Kerem deftere bir satır yazdı, sildi: *Cevap verme.* O cümleyi nereden hatırladığını çıkaramıyordu; yine de ona tuhaf ölçüde tanıdık geldi. Sabah bulaşıkları yıkadı. Normal. Sonra videoyu kaydetti.
 
 ---
 
-Son sesli notu, kaybolmasından bir gün önce kaydedilmişti.
+Son şifreli video kaydı, kaybolmasından bir gün önce hazırlanmıştı.
 
 Ren onu haftalar sonra dinledi. Kerem'in sesi yorgundu, ama o eski sıcaklık hâlâ oradaydı.
 
@@ -66,18 +66,14 @@ Sadece şunu bil: yedinci mühür kan değildi. Yanlış çevirmişiz. Kan deği
 
 Kayıt orada bitiyordu. Ren dinlerken çekmecedeki kâğıdı düşündü. Do not answer. Kerem bilmeden aynı kapıyı işaret etmişti.
 
-Ertesi gün havaalanı kayıtları, Kerem'in Bakü'ye uçtuğunu gösterdi. Bilet dijitaldi. Yüz tanıma geçmişti. Her şey tutarlıydı.
+Kaydın yapıldığı günün ertesi günü havaalanı kayıtları, Kerem'in Bakü'ye uçtuğunu gösterdi. Bilet dijitaldi. Yüz tanıma geçmişti. Her şey tutarlıydı.
 
-Pasaportu hâlâ evindeydi. Ve Kerem, hayatında bir kez bile uçağa binmemişti.
+Pasaportu ve kimlik kartı hâlâ evindeydi. Ve Kerem, hayatında bir kez bile uçağa binmemişti.
 
-Ren o cümleyi defterine yazdı, sildi. Yazmak, kanıt biriktirmekti. Kanıt, bazen kapı olurdu. Bunun yerine pasaport fotoğrafına baktı. Kerem gülümsüyordu, eski bir gülümseme. Ren çekmeceyi kapattı. Telefon çalmadı. İyi. O gece pencereyi aralamadı. İstanbul ışıkları uzakta. Kerem'in videosu hâlâ şifreli. Ren şifreyi çözdü, dinledi, durdurdu, tekrar dinlemedi. Bir kez yetmişti. Cevap vermemek, bazen, ikinci kez basmamaktı.
+Ren o cümleyi defterine yazdı, sildi. Yazmak, kanıt biriktirmekti. Kanıt, bazen kapı olurdu. Bunun yerine pasaport fotoğrafına baktı. Kerem gülümsüyordu, eski bir gülümseme. Ren çekmeceyi kapattı. Telefon çalmadı. İyi. O gece pencereyi aralamadı. İstanbul ışıkları uzakta. Ren şifreyi çözdükten sonra kaydı yalnızca bir kez dinlemişti. Yeniden açmadı. Bir kez yetmişti. Cevap vermemek, bazen, ikinci kez basmamaktı.
 
-Sabah Ana yazdı: "Kerem'ten haber?" Ren: "Yok." Yalan değildi. Video haber değildi; veda idi. Ana "tamam" dedi. Konu kapandı. Ren kahve demledi. İçmedi. Soğudu. Düzen, o sabah, bu kadardı.
+Sabah Ana yazdı: "Kerem'den haber?" Ren: "Yok." Yalan değildi. Video haber değildi; veda idi. Ana "tamam" dedi. Konu kapandı. Ren kahve demledi. İçmedi. Soğudu. Düzen, o sabah, bu kadardı.
 
-Öğleye doğru Ren Kerem'in dairesine girmedi. Girmek, pasaportu yeniden görmek olurdu. Pasaport, evde, gülümseme. Video, bir kez dinlenmiş, yeter. Ana "polis?" yazdı. Ren: "Yok." Yalan değildi. Polis, tutarlı hikâyeyi severdi; Ren sevmiyordu. Marta yazmadı. Daniel yazmadı. Grup seyreldi. Ren deftere *Bakü* yazmadı. Yazmak, yalanı çoğaltmaktı. Pencere kapalı. İstanbul tuz getirdi, uzak. Kerem'in son cümlesi: kahraman olma. Ren olmadı. Sadece, ikinci kez basmadı. Cevap vermemek, o öğle, bu kadardı. Kahve soğuk. Düzen, soğukta da işliyordu.
+Öğleye doğru Ren Kerem'in dairesine girmedi. Girmek, pasaportu yeniden görmek olurdu. Pasaport, evde, gülümseme. Video, bir kez dinlenmiş, yeter. Ana "polis?" yazdı. Ren: "Yeni bir şey yok." Polis, tutarlı hikâyeyi severdi; Ren sevmiyordu. Marta yazmadı. Daniel yazmadı. Grup seyreldi. Ren deftere *Bakü* yazmadı. Yazmak, yalanı çoğaltmaktı. Pencere kapalı. İstanbul tuz getirdi, uzak. Kerem'in son cümlesi: kahraman olma. Ren olmadı. Sadece, ikinci kez basmadı. Cevap vermemek, o öğle, bu kadardı. Kahve soğuk. Düzen, soğukta da işliyordu.
 
 Telefon kapalı. Mesaj yok. İyi.
-
-
-
-

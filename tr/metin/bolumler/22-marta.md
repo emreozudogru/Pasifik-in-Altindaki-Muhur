@@ -18,7 +18,7 @@ Bölüm başkanı onu çağırdığında, Marta önce bir yanlış anlaşılma o
 
 "Ben yazmadım," dedi.
 
-Ama IP adresi onundu. Saatler, onun çalışma saatleriydi. Ve en kötüsü — Marta bunu kimseye söyleyemedi — üslup da onundu. Cümleler onun kurduğu gibi kuruluyordu. O sevdiği noktalı virgül. O tikine dönüşmüş "esasen" kelimesi. Bir başkası bunları taklit etmiş olamazdı; bu kadar iyi taklit, taklit değildi. Bu, onu yıllarca okumuş, içselleştirmiş, öğrenmiş birinin elinden çıkmıştı.
+Ama kayıtlar, iletilerin onun her zamanki bağlantısından gönderildiğini gösteriyordu. Saatler, onun çalışma saatleriydi. Ve en kötüsü — Marta bunu kimseye söyleyemedi — üslup da onundu. Cümleler onun kurduğu gibi kuruluyordu. O sevdiği noktalı virgül. O tikine dönüşmüş "esasen" kelimesi. Bir an, bunu bir başkasının bu kadar iyi taklit edemeyeceğini düşündü. Bu, onu yıllarca okumuş, içselleştirmiş, öğrenmiş birinin elinden çıkmıştı.
 
 Ya da onun kendi elinden.
 
@@ -30,7 +30,7 @@ Geceleri uyuyamadı.
 
 Bir dilbilimci olarak biliyordu: insan, hiç düşünmediğini sandığı şeyleri de düşünür. Zihnin bodrumunda, hiç ışık tutmadığımız raflarda, kabul etmek istemediğimiz cümleler durur. Marta da bir insandı. O da, yorgun bir günün sonunda, metroda iten birine, geç kalan bir öğrenciye, kendi dilini doğru konuşmayan birine karşı, bir an için, bir kıvılcım gibi, o yasak cümlelerden birini düşünmemiş miydi hiç?
 
-Düşünmüştü. Herkes düşünmüştü. Ama herkes onu bodrumda tutardı.
+Düşünmüştü. Yine de bir düşüncenin zihnine uğramasıyla onu benimsemesi aynı şey değildi. Farkı bilen bir insandı o.
 
 Şimdi biri, o bodrumun kapısını açmış, içerideki en çirkin cümleyi alıp Marta'nın adıyla dünyaya salmıştı. Ve Marta, dehşet içinde, o cümleleri tanıdığını fark etti. Yabancı değillerdi. Kendi karanlığının yankısıydılar — yalnızca, hiç söylemeyeceği, asla eyleme dökmeyeceği, ama orada, derinde, var olan bir yankı.
 
@@ -58,15 +58,13 @@ Marta akademiyi bıraktı. Bir köye taşındı. Bir daha hiçbir şey yayımlam
 
 Köyde, kiralık evin denize bakan penceresi vardı. İlk gece araladı. Rüzgâr tuz getirdi. İçinden bir cümle geldi, kendi üslubuyla, o sahte e-postaların tonunda: "Görüyorsun ya, sen de." Marta perdeyi çekti. Çivi buldu, panoyu değil, kalın bir örtüyü tutturdu. Sabah bakkal sordu: "Neden karanlık?" Marta omuz silkti. "Uyuyorum." Yalan. Her gece, o tarafa bakmamayı seçti. Bir ay sonra, köyde kimse sormaz oldu. Alışkanlık, başkasının da panosu gibi, bulaşıcı değildi; sadece onundu.
 
-Üçüncü ayda, fırtına gecesi, örtü çarptı. İçeriden, sahte e-postaların tonunda bir cümle: "Aç. Gerçeği gör." Marta açmadı. Elleri mandalda kaldı. Sabah bakkal yine sormadı. İyi. O gün markete yürüdü, denize bakmadan. Keşişin örtüsü, balıkçı panjuru, Morita'nın panosu: Marta bilmiyordu. Yine de aynı hareketi yaptı. Bakmamak. Cevap vermemek. Köyde bu, onun isimsiz mührüydü.
+Üçüncü ayda, fırtına gecesi, örtü çarptı. İçeriden, sahte e-postaların tonunda bir cümle: "Aç. Gerçeği gör." Marta açmadı. Elini örtünün kenarına götürdü, geri çekti. Sabah bakkal yine sormadı. İyi. O gün markete yürüdü, denize bakmadan. Keşişin örtüsü, balıkçı panjuru, Morita'nın panosu: Marta bilmiyordu. Yine de aynı hareketi yaptı. Bakmamak. Cevap vermemek. Köyde bu, onun isimsiz mührüydü.
 
 
-Yıllar sonra, adını hiç bilmediği bir araştırmacının dağıttığı küçük bir kâğıt eline geçti. Üzerinde beş kural vardı. İkincisinde şöyle yazıyordu: "Bir ses sana 'bu sensin' diyorsa, dur. Belki haklıdır. Ama haklı olması, ona itaat etmen gerektiği anlamına gelmez."
+Yıllar sonra, adını hiç bilmediği bir araştırmacının dağıttığı küçük bir kâğıt eline geçti. Üzerinde beş kural vardı. İkincisinde şöyle yazıyordu: "Bir ses sana 'başka çaren yok' diyorsa, en çok o cümleden şüphe et." Marta o cümlenin kendisine bakan tarafını gördü: İçindeki bir karanlığı tanıması, ona itaat etmesi gerektiği anlamına gelmiyordu.
 
 Marta o kâğıdı sakladı. Örtünün yanındaki rafta, tozun altında. Ve ilk kez, uzun zamandır ilk kez, rahat bir nefes aldı. Perdeyi açmadı. Açmaya gerek yoktu. Sabah kahvesini karanlıkta içti. Dışarıda martı vardı. Sesini duydu, bakmadı. Bakmamak, o köyde, onun küçük zaferiydi.
 
-Kâğıdı raftan indirdi, okudu, geri koydu. Paylaşmadı. Paylaşmak, işaret çoğaltmaktı. Bakkal bir daha sormadı. Komşu "neden buradasın?" demedi. İyi. Marta bir mektup yazdı, yakmadı, göndermedi: "Ben yapmadım." Kanıt, tuzak olurdu. Mektubu yırttı. Parçalar sobada. Kül. Örtü yerinde. Deniz sesi. Bakmadı. O köyde, isimsiz bir kadın, her sabah aynı seçimi yaptı: açmamak, cevap vermemek, adını koymamak. Zafer değildi. Mühürdü. Küçük. Tutuyordu.
+Kâğıdı raftan indirdi, okudu, geri koydu. Paylaşmadı. Paylaşmak, işaret çoğaltmaktı. Bakkal bir daha sormadı. Komşu "neden buradasın?" demedi. İyi. Marta kendini savunan kısa bir mektup yazdı ama göndermedi: "Ben yapmadım." Onu yayımlamanın bir başka tuzağa dönüşeceğinden korkuyordu. Mektubu yırttı. Parçaları sobaya attı. Kül. Örtü yerinde. Deniz sesi. Bakmadı. O köyde, isimsiz bir kadın, her sabah aynı seçimi yaptı: açmamak, cevap vermemek, adını koymamak. Zafer değildi. Mühürdü. Küçük. Tutuyordu.
 
 Kış geldi. Örtü kalınlaştı. Marta "uğursuz rüzgâr" demedi kimseye. Demek, ninni olurdu. Ninni, bazen, isimdi. Sustu. Kâğıt rafta. Toz. İyi.
-
-

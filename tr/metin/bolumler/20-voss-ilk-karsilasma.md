@@ -10,7 +10,7 @@ Ren normalde böyle etkinliklere gitmezdi. Kalabalık onu yorardı. Çok fazla y
 
 **Dr. Elias Voss.**
 
-Kurum bağlantısı belirsizdi. Geçmişi fazla düzgündü. CV'sinde boşluk yoktu, ama her şey garip şekilde yüzeyseldi. Oxford, Berlin, Singapur, Washington. Danışmanlıklar, özel laboratuvarlar, kriz analizi ekipleri. Tarihler birbirini tutuyordu, başlıklar saygındı, hiçbir kurum onu reddetmemiş gibiydi. Ama Ren ne kadar aradıysa, adamın bir yüzünü bulamadı. Bir tek fotoğraf bile. Akademik bir veri tabanında, bir konferans afişinde, bir gazete köşesinde — hiçbir yerde. İsim her yerdeydi; insan hiçbir yerde.
+Geçmişteki kurum bağlantılarının ayrıntıları belirsizdi. Geçmişi fazla düzgündü. CV'sinde boşluk yoktu, ama her şey garip şekilde yüzeyseldi. Oxford, Berlin, Singapur, Washington. Danışmanlıklar, özel laboratuvarlar, kriz analizi ekipleri. Tarihler birbirini tutuyordu, başlıklar saygındı, hiçbir kurum onu reddetmemiş gibiydi. Ama Ren ne kadar aradıysa, adamın bir yüzünü bulamadı. Bir tek fotoğraf bile. Akademik bir veri tabanında, bir konferans afişinde, bir gazete köşesinde — hiçbir yerde. İsim her yerdeydi; insan hiçbir yerde.
 
 Ren bunu bir gece önce, Arakawa'nın bıraktığı kutuların arasında otururken fark etmişti. Hocasının el yazısı kenar notlarından biri aklına takılmıştı: *İsmi olan ama yüzü olmayanlardan korkun. Onlar kendilerini saklamıyorlar — sizi izlemek için yer açıyorlar.*
 
@@ -46,7 +46,7 @@ Voss konuşmaya başladı. Sesi sakin ve akıcıydı. Yükseltmiyordu, vurgulam�
 
 Salon dikkatle dinliyordu.
 
-"Bunu bir hakaret olarak söylemiyorum. Bir gözlem olarak söylüyorum. Sizden birine bir tehdit gösterin — beyin bir saniyenin binde biri içinde karar verir. Geri çekilmek mi, saldırmak mı, boyun eğmek mi. Düşünce sonra gelir. Düşünce, kararı haklı çıkarmak için var olan bir avukattır. Müvekkilini hiç sorgulamaz."
+"Bunu bir hakaret olarak söylemiyorum. Bir gözlem olarak söylüyorum. Sizden birine bir tehdit gösterin — çoğu zaman, ne hissettiğini sözcüklere dökmeden önce bedeni tepki verir. Geri çekilmek mi, saldırmak mı, boyun eğmek mi. Gerekçe sonra gelir. Düşünce, kararı haklı çıkarmak için var olan bir avukattır. Müvekkilini hiç sorgulamaz."
 
 Birkaç kişi gülümsedi. Tanıdık bir doğru duymanın rahatlığıyla.
 
@@ -70,13 +70,15 @@ Ama değildi.
 
 Bu, eski fısıltının modern versiyonuydu. Kelimesi kelimesine değil. Ama özü özüne aynıydı. Ren bunu kemiklerinde hissetti. Hocasının notlarındaki o cümleyi hatırladı: *o şey ölmedi — sadece modern olmayı öğrendi.* O ana kadar bu cümle Ren için bir metafordu, yorgun bir bilim insanının paranoyası. Şimdi, salonun yarı karanlığında, adamın sakin sesini dinlerken, artık bir metafor değildi. Bir tarifti.
 
-İçinden bir ses, kalk ve git, diyordu. Ama bedeni hareket etmiyordu. Çünkü konuşma mantıklıydı. En korkunç kısmı buydu: söylenen her cümle doğruydu. Ren hiçbirine itiraz edemiyordu. İnsanlar gerçekten önce karar verir. Korku gerçekten çerçevelenebilir. Adam yalan söylemiyordu. Sadece gerçeği, onu izleyen bir avcının soğukkanlılığıyla anlatıyordu.
+İçinden bir ses, kalk ve git, diyordu. Ama bedeni hareket etmiyordu. Çünkü konuşmanın bir yanı mantıklıydı. En korkunç kısmı buydu. Ren bazı kesin hükümlere itiraz edebilirdi. Ama korkunun gerçekten nasıl çerçevelenebildiğini, gerekçenin bazen kararın ardından geldiğini biliyordu. Adam tanıdık doğruları, onu izleyen bir avcının soğukkanlılığıyla yan yana koyuyordu.
 
 Ren, hocasının bir kenar notunu daha hatırladı; o notta Arakawa, yüzyıllar boyunca bu sesin nasıl konuştuğunu derlemeye çalışmıştı. *Asla emretmez,* diye yazmıştı hocası. *Asla tehdit etmez. Sadece zaten içinde olduğun şeyi sana gösterir ve "işte busun" der. İtiraz edemezsin, çünkü doğrudur. İşte tuzak budur — yalanla değil, gerçekle avlar.* O zaman Ren bunu fazla şiirsel bulmuştu. Şimdi, sahnedeki adam tam da bunu yaparken, notun her kelimesinin ne kadar tam, ne kadar ölçülü olduğunu anlıyordu. Arakawa bu odada hiç bulunmamıştı. Ama bu konuşmayı, ölmeden çok önce, kelime kelime tarif etmişti.
 
 Voss slaytı değiştirdi. Ekranda tek bir cümle belirdi:
 
 **"İnsan özgür kalmak istemez. Doğru efendiyi seçmek ister."**
+
+Ren bu cümleyi 2023’teki taramada görmüştü. Forum yazısı 2019 tarihliydi. Voss bunu başka bir yerden almış olabilirdi. Yine de aynı sözü şimdi o salonda duymak, ekrandaki bir eşleşmeden daha ürkütücüydü.
 
 Salondaki bazı kişiler not aldı.
 
@@ -116,7 +118,7 @@ Eli titriyordu, ama yüzü sakindi. Bu bir tehditti, evet. Ama tehditten daha k�
 
 Adımlarını hızlandırdı.
 
-Telefon yine titredi. Aynı bilinmeyen. Ren baktı. Açmadı. Mesaj zaten gelmişti; ikinci bir cevap istemiyordu. Cebine koydu. Warren'ın kâğıdı, evde, çekmecede duruyordu. *Do not answer.* Bu da ondan.
+Telefon yine titredi. Aynı bilinmeyen numara. Ren bildirime baktı ama açmadı. Bir kez okumuştu; yeniden okumak istemiyordu. Cebine koydu. Warren'ın kâğıdı, evde, çekmecede duruyordu. *Do not answer.* Bu da ondan.
 
 Arkasına bakmadı.
 
@@ -124,12 +126,6 @@ Bakmak, görülmek demekti. Ve artık görülmüştü. Yine de cevap vermemişti
 
 Metroda oturdu. Karşısındaki adam gazete okuyordu, ya da öyle görünüyordu. Ren bakmadı uzun. Bakmak, tanışmak olurdu. İstasyon geldi. İndi. Sokakta rüzgâr. Evde çekmeceyi açtı, Warren'ın kâğıdına baktı, kapattı. *Do not answer.* Altına, bu kez, kendi eliyle tarih yazmadı. Tarih, iz. İz, bazen kapı. Çay demledi. İçmedi. Soğudu. Yine de demlemek, bir düzen. Telefon kapalı kaldı. Bilinmeyen numara bir daha gelmedi. O gece. Yeterli.
 
-Yatmadan önce Arakawa'nın sandığını düşündü. Açmadı. Açmak, sormak olurdu. Sormak, cevap isterdi. Cevap, o gece, Voss'un gülümsemesine benzerdi. Ren ışığı kapattı. Koridorda ayak sesi. Durdu. Geçti. Nefes. Bir, iki, üç. Uyudu, yarım.
+Yatmadan önce Arakawa'nın kendisine bıraktığı notların kutusuna baktı. Açmadı. Açmak, sormak olurdu. Sormak, cevap isterdi. Cevap, o gece, Voss'un gülümsemesine benzerdi. Ren ışığı kapattı. Koridorda ayak sesi. Durdu. Geçti. Nefes. Bir, iki, üç. Uyudu, yarım.
 
 Sabah mesaj yoktu. İyi. Ren bilerek Voss adını aramadı. Aramak, tıklamaktı. Ofise gitti. Koridorda bir meslektaş "dün birini gördüm, seni soruyordu" dedi. Ren "kim?" demedi. Demek, kapı olurdu. Omuz silkti. "Yanlış kişi." Yalan değildi. Tam da değildi. Öğleye kadar ekran karanlık. *Do not answer* çekmecede. Çay soğuk. Yarım saniye, defterde, hâlâ. Voss kazanmadı. Ren de. Sadece, isim söylemekte bir saniye gecikti.
-
-Akşam metro. Gazete yok. Telefon kapalı. Evde perde. Çay demledi. İçmedi. Soğudu. Düzen.
-
-
-
-
