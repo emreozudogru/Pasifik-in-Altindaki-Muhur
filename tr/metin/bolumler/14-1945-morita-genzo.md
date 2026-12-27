@@ -30,7 +30,23 @@ Morita kuralları ezberlemişti. Anlamlarını bilmiyordu. Hiç sormamıştı. B
 
 Morita büyüdü, dede öldü, kurallar kaldı. Onları bir dua gibi taşıdı; sözleri kemikleşmiş, anlamı çoktan buharlaşmış bir dua gibi. Kırk yılın çoğu gecesinde, uyumadan önce, içinden bir kez tekrarlardı. Niçin, bilmiyordu. Belki de tekrar, anlamın yokluğunu dolduruyordu. Belki de adada yalnız bir adamın, geceye karşı söyleyebileceği tek şeydi.
 
-Evde bir pencere vardı. Denize bakan taraf. Dede onu tahta panoyla örtmüştü; yazın da kışın da. Morita çocukken sormuştu: "Neden o taraf kapalı?" Dede omuz silkmişti. "Rüzgâr." Yalan değildi, tam da değildi. Bir gece, Hideko henüz hayattayken, panoyu aralamışlardı. Deniz karanlıktı. Uzakta, kara kayanın silueti. Hideko fısıldamıştı: "Orası soğuk duruyor." Morita panoyu yeniden çakmıştı. Çivi sesi, odada uzun süre kalmıştı. O günden sonra pencere yine örtülü kaldı. Kuralların beşincisi yoktu; ama evin kendisi, bakmamak ve cevap vermemek buyruğuna yeni bir alışkanlık eklemişti: denizin o köşesine pencere açma.
+Evde bir pencere vardı. Denize bakan taraf. Dede onu tahta panoyla örtmüştü; yazın da kışın da. Morita çocukken sormuştu: "Neden o taraf kapalı?" Dede omuz silkmişti. "Rüzgâr." Yalan değildi, tam da değildi.
+
+Hideko eve gelince uzun süre bu pencereyle kavga etmişti. Ana karadan getirdiği kumaşları küçük bir masanın başında diker, güneş ışığı masaya yeterince gelmeyince işini dışarı taşırdı. Morita ona panoyu dedesinin çaktığını anlatırdı.
+
+"Deden dikmiyormuş burada," derdi Hideko. "Yapacak işim var benim."
+
+Bir kış, yağmur odaya girdiğinde panoyu onarmak için yerinden çıkarmaları gerekti. Dışarıdan ilk kez akşam ışığı düştü içeri. Hideko'nun yüzünde Morita'nın yıllardır görmediği açık bir renk vardı. Deniz, kara kayanın çevresinde koyu duruyordu.
+
+"Orası soğuk duruyor," demişti Hideko.
+
+Morita panoyu yeniden çaktı. Hideko öfkeyle oturup kaldı. Ertesi gün masasını evin aydınlık tarafına taşıdı. Morita onu sessizce izledi. Bir süre sonra pencereye yeni bir raf ekledi; ışığın vurduğu yerden malzemelerini kolayca alabilecekti. Hideko gülümsedi ama onu bağışladığını söylemedi. Morita da kurallardan vazgeçmedi. Aynı odada bir orta yol bulmuşlardı.
+
+Bir başka gün Hideko ana karaya tek başına gitmişti. Tekne döndüğünde deniz kabarıktı. Morita kıyıda bekledi. "Sen de korktun mu?" diye sordu Hideko, tekneden inerken. Morita bunu söylemenin zayıflık olduğunu sandığı için önce sustu. Kadın su içti, ısındı. "Bir daha böyle olursa," dedi, "bana yetişeceğim diye denize girme. Kayığı sürenlere haber ver. Ben de korkarım. O yüzden sağ döndüm."
+
+Morita bunu hatırladı, ama dedesinin kuralları kadar sık tekrar etmedi.
+
+Kuralların beşincisi yoktu; evin kendisi, bakmamak ve cevap vermemek buyruğuna yeni bir alışkanlık eklemişti: denizin o köşesine pencere açma.
 
 O sabah, daha güneş doğmadan panoyu kontrol etti. Çiviler yerindeydi. Hideko yoktu; ölmüştü. Yine de eli panoya gitti. Tahtaların arasından açıklayamadığı soluk bir ışık sızıyordu. Morita pencereyi açmadı. Bakmak, bir tür cevap vermek gibi geldi. Tüfeğini alıp evden çıktı. Pano arkada kaldı, örtülü, dilsiz. Keşişin örtüsü, balıkçı karısının panjuru, yerli gencin tahtası: aynı el, farklı yüzyıl. Morita bilmiyordu. Elleri biliyordu.
 
@@ -68,7 +84,9 @@ Kapıdan içeri ses geldi.
 
 "Genzo."
 
-Karısının sesiydi. Hideko. Beş yıl önce ölmüştü. Son sözü "Üşüyorum" olmuştu. Morita o sözü beş yıldır taşıyordu; geceleri, soğuk çöktüğünde, kendi battaniyesini bir başkasına örtmek isteyen bir el gibi içinde kalkardı. Ona bir battaniye daha veremezdi artık. Veremediği için hiç affetmemişti kendini.
+Karısının sesiydi. Hideko. Beş yıl önce ölmüştü. Son gününde Morita, onun ana karadaki pazara götürmek için ayırdığı kumaşları dolaptan çıkarmıştı. Karısı bir tanesine dokunmuş, kalanını komşuya vermesini istemişti; yarım bıraktığı işleri başka biri tamamlayabilirdi. Sonra, "Üşüyorum," demişti. Morita üzerine örtüyü çekmişti.
+
+O sözü beş yıldır taşıyordu; geceleri, soğuk çöktüğünde, kendi battaniyesini bir başkasına örtmek isteyen bir el gibi içinde kalkardı. Ona bir battaniye daha veremezdi artık. Sakladığı kumaşların bir bölümünü komşuya vermişti. Küçük bir parçayı kendisi için tutmuştu. Onu ısıtamadığı için hiç affetmemişti kendini.
 
 Şimdi o ses oradaydı. Kapının ardında. Sıcak. Yakın.
 
@@ -108,7 +126,9 @@ Morita tüfeği bıraktı.
 
 Ve o an, hayatının en uzun anı oldu — gerçekte bir saniyeden kısa, ama içine koca bir ömrün sığdığı bir an. Çünkü Morita, o aralıkta, iki şey arasında durduğunu hissetti. Biri, içeriden gelen o yumuşak çağrıydı: *gel, dinlen, bırak, kırk yıl yeter.* Teslim olmak kolaydı; teslim olmak, o an, neredeyse şefkat gibiydi. Karısı oradaydı. Çocukluğu oradaydı. Huzur oradaydı. Tek yapması gereken, o ele uzanmaktı.
 
-Diğeri ise bir histi, gerekçesi olmayan, soyu kadar eski bir his: *hayır.* Neden hayır, bilmiyordu. Dedesi ona sebebini hiç söylememişti. Belki sebep yoktu. Belki tek sebep, o ele uzanmamanın, onun kendi seçimi olabilecek son şey olduğunu, kemiklerinin bir yerinde bilmesiydi.
+Diğeri ise bir histi, gerekçesi unutulmuş eski bir his: *hayır.* Dedesi ona sebebini hiç söylememişti. Ama başka bir şey de hatırlıyordu. Karısının gerçekten yardıma ihtiyaç duyduğu bir gün, ona tek başına denize girmemesini söylemişti. Ses, ölmüş karısının usulca söylediği her şeye benziyordu. Yalnız istediği şey farklıydı. Hideko, onun ardından gelsin diye hayatını tehlikeye atmasını istememişti.
+
+Morita geriye, tünelin ağzına baktı. Köye dönebilir, balıkçılara haber verebilirdi. Ama dedesinin sesi bunu da yasaklıyordu zihninde: Deniz siyaha dönerse kaçma. Oysa Hideko o gün kıyıya dönmeyi bilmişti. Morita da bu tünelden dönüp yardım isteyebilirdi. Dedesinin hiç öğretmediği seçeneği şimdi görebiliyordu. Sonra kapıya, elin kendisine uzandığı yere döndü. Bu seçenek, kırk yıl boyunca nöbet tutmuş bir adama korkaklık gibi geldi.
 
 Morita seçti. Büyük bir karar değildi; kahramanca da değildi. Sadece, teslim olmak yerine, belindeki kısa bıçağı çıkardı. Koştu. Bıçağı elin üzerine sapladı. Bu onu kurtarmayacaktı — bunu biliyordu. Ama bir insanın, yutulmadan önce yapabileceği son şey, en azından *kendi eliyle* bir şey yapmaktı. Boyun eğerek değil, direnerek gitmek. Fark buydu. Küçük, anlamsız, ama onundu.
 

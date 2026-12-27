@@ -74,7 +74,7 @@ Sonra durdu. Çünkü Eirene'nin ona öğrettiği şeyi hatırladı: *Sana en ç
 
 Eirene onu bir sonraki nöbetten çıkardı. Tüccar, karaya vardıklarında ona bir başka gemide yer bulmaya çalışacaktı. O sırada denizin ortasında bir kararın hemen yerine getirilememesi, onu yanlış karar yapmıyordu. Muhafız ilk kez, sandığın içindeki sesin söylediği doğruyla kendisinden istediği şeyi ayırmıştı.
 
-Ama herkes o kadar güçlü değildi. Aynı gece, başka bir muhafız uykusunda aynı sesi duydu, aynı vaadi aldı — ve durmadı. Sabah, bileklerinde kendi açtığı yaralarla bulundu. Geç ödenen bedel, diye düşündü Eirene, cesedi denize verirken. Geç vurulan mühür tutmuyordu.
+Ama herkes o kadar güçlü değildi. Aynı gece, başka bir muhafız uykusunda aynı sesi duydu, aynı vaadi aldı — ve durmadı. Sabah onu ölü buldular; duyduğu sese boyun eğerek kendi yaşamına son vermişti. Geç ödenen bedel, diye düşündü Eirene, cesedi denize verirken. Geç vurulan mühür tutmuyordu.
 
 O gece En-Nakar, Eirene'ye döndü. İki bin yıl boyunca soracağı soruyu ilk kez sordu:
 

@@ -30,7 +30,15 @@ On ikinci yüzyılda bir balıkçı, gece denizin altından gelen donuk bir ış
 
 On üçüncü yüzyılda Moğol fırtınaları Japon kıyılarını dövdüğünde, yaşlı bir keşiş Kuroshima'nın altında hapsedilen "eski düşmanın" denizi kızdırdığını söyledi. Kimse onu dinlemedi. Fırtına geçti, gemiler battı, halk bunu tanrıların rüzgârı sandı. Adanın altındaki şeyi düşünen olmadı. Çünkü onu düşünmek, onu beslemek demekti — ama bunu artık kimse hatırlamıyordu. Yalnızca o keşiş, ölmeden önce bir levhaya tek bir cümle kazıdı: "Susmak da bir nöbettir." Levha kayboldu. Cümle kalmadı. Nöbet sürdü.
 
-On dördüncü yüzyılda, aynı kıyıda, bir balıkçının karısı denize bakan panjurları her akşam kapattı. Kocası sordu: "Neden?" Kadın omuz silkti. "Rüzgâr." Yalan değildi. Tam da değildi. Bir gece, fırtınada, panjur çarptı. İçeriden, kocasının denizde kaybolmuş abisinin sesi geldi: "Aç. Beni gör." Kadın açmadı. Elleri panjurun mandalında kaldı, sabaha kadar. Sabah deniz sakin. Kadın torununa ninni söyledi: "Gece o tarafa bakma." Sebebini bilmiyordu. Bilmemek, onu daha az sıkı tutmuyordu. O hareket, yüzyıllar geçse de bu kıyıda unutulmadı.
+On dördüncü yüzyılda, aynı kıyıda, bir balıkçının karısı denize bakan panjurları her akşam kapattı. Kocası sordu: "Neden?" Kadın omuz silkti. "Rüzgâr." Yalan değildi. Tam da değildi.
+
+Bir gece, fırtınada, panjur çarptı. Deniz tarafından kocasının yıllar önce kaybolmuş abisinin sesi geldi: "Aç. Beni gör." Kadın mandala dokundu, açmadı. Kocasını uyandırdı. İkisi beklediler. Ses kesilmedi. Bir süre sonra başka bir ses duydular; bu kez avlu kapısında birinin eli tahtaya vuruyordu. Adam korktu. Karısına bakıp başını iki yana salladı.
+
+Kadın lambayı aldı. Avluyu gören küçük aralıktan baktı; yağmur altında, üstü başı sırılsıklam bir komşuları bekliyordu. Eve dönmeye çalışan bir balıkçının teknesi kıyıya sürüklenmişti. Pencereyi açmadı kadın. Öteki kapıyı açtı. Kocasını da yanına aldı, yardım etmeye gittiler.
+
+Sabah içeride yabancı bir ses yoktu. Mutfakta ıslak ayakkabılar, masada birkaç kâse çorba vardı. Yıllar sonra kadın o gecenin hikâyesini torununa anlatırken, "Gece o tarafa bakma," dedi. Çocuk, "Niçin?" diye sordu. Yaşlı kadının aklında komşunun üşüyen yüzü, çorba kâsesi vardı. Ama denizden duyduğu sesi yeniden anlatmak istemedi. "Rüzgâr," dedi.
+
+Torun büyüyüp kendi evini kurdu. Çocuğuna “Gece o tarafa bakma,” demeyi unutmadı. Öteki kapıyı gösteren el, hikâyeden silinmişti.
 
 On beşinci yüzyılın ortasında, kıyıdaki bir tapınakta genç bir keşiş vardı. Adı sonradan silindi; kayıtlar yangında gitti. Bir kış gecesi, rüzgâr kapıyı açtı ve içeri, tuz ve metal kokusuyla birlikte, çok alçak bir ses girdi — keşişin ölmüş abisinin sesi: *Gel. Beni unuttun.* Keşiş ayağa kalktı. Avluya çıktı. Denize doğru üç adım attı. Sonra durdu. Çünkü abisinin sesi, tam o anda, abisinin hiç bilmediği bir kelimeyi fısıldamıştı — keşişin kendi, gizli, utanç verici bir arzusunun adı. Keşiş anladı: bu abisi değildi. Geri döndü, kapıyı kapattı, sabaha kadar oturdu, ağzını açmadı. Sabah, avludaki kara taşa elini bastırdı — bilmeden, ince beş parmak. İz kalmadı; taş ıslaktı. Ama o günden sonra keşiş, denize bakan taraftaki pencereyi örttü. Ölene kadar açmadı. Sonraki keşişler "rüzgâr uğursuz" diye anlattı. Rüzgâr değildi. Tanımaydı — bir anlık, isimsiz ve kapanmış.
 
@@ -50,6 +58,6 @@ Ve mühür hâlâ oradaydı. Zayıflamıştı. Ama kırılmamıştı. Çünkü E
 
 Ama o gün yaklaşıyordu. Ve mühür, beklenmedik bir şekilde, ilk kez dışarıdan değil içeriden çatlayacaktı.
 
-O çatlamadan bir kuşak önce, kıyıda bir öğretmen çocuklara harita gösterdi. Kuroshima yoktu. Bir çocuk kıyıdan gördüğü kara kayayı haritada aradı. "Burada neden yok?" diye sordu. Öğretmen omuz silkti. "Rüzgâr uğursuz." Yalan değildi. Tam da değildi. Çocuk gece pencereyi o tarafa açmadı. Annesi sormadı. Alışkanlık, isimsiz, tuttu. Öğretmen defterine ada adını yazmadı. Yazmak, saymak olurdu. Saymak, kapı. Harita boş kaldı. Mühür, o boşlukta, bir gün daha dayandı.
+O çatlamadan bir kuşak önce, kıyıda bir öğretmen çocuklara harita gösterdi. Kuroshima yoktu. Bir çocuk kıyıdan gördüğü kara kayayı haritada aradı. "Burada neden yok?" diye sordu. Öğretmen omuz silkti. "Rüzgâr uğursuz." Bir başkası da aynı kayayı tanıdı. Çocukların yüzleri birden aydınlandı; kendilerinden saklanmış bir yer bulmuşlardı. Ertesi gün keşfe çıkmayı konuşmaya başladılar. Öğretmen telaşlandı, haritayı kaldırdı. Çocuklara bunun nedenini anlatabilecek kadar bilmiyordu. Yalnızca gidenin başının derde gireceğini biliyor gibiydi. Bu yüzden ödev olarak denizdeki o kayayı değil, kıyıdaki gerçek feneri çizmelerini istedi. Çocuklar başka bir şeyle uğraştı, kaya o gün unutuldu. Harita boş kaldı. Mühür, o boşlukta, bir gün daha dayandı.
 
 Çocuk büyüdü, denize bakmadan balık tuttu. "Uğursuz," demedi. Demek, ninni olurdu. Sustu.

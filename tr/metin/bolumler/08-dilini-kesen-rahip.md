@@ -46,7 +46,7 @@ Sandıktan hiçbir tepki gelmedi. Çünkü sunuya ihtiyacı yoktu — sununun ke
 
 Eirene, rahibi yaşatmaya çalıştı. Kanamayı durdurdu. Ama yarası iyileşse bile, yaşamak istemesi için ona söz veremeyeceği bir gelecek gerekiyordu.
 
-Daha sonra rahip, nöbetçilerden biri Eirene'yi çağırmaya gittiğinde ayağa kalktı. Eirene'ye baktı. Konuşamıyordu artık; ama gözleriyle bir şey söyledi. Bir özür değildi. Bir veda da değildi. Bir davetti: *Gel. Bu huzur, sana da var.*
+Daha sonra nöbetçilerden biri Eirene'yi çağırıp getirdiğinde rahip ayağa kalktı. Eirene'ye baktı. Konuşamıyordu artık; ama gözleriyle bir şey söyledi. Bir özür değildi. Bir veda da değildi. Bir davetti: *Gel. Bu huzur, sana da var.*
 
 Sonra nöbetçilerin gözden kaybettiği bir anda kıyıya gitti. Dönmedi. Onu denizin aldığı haberi kervana ulaştığında Eirene hâlâ yaralıyı beklediği yeri boş tutuyordu.
 
