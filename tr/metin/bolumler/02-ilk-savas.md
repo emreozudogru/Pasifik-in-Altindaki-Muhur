@@ -34,7 +34,7 @@ Kral, ölene kadar, bunun doğru karar olduğuna inandı. Tek bir geceyi hariç 
 
 O insanları büyülemezdi. Daha kötüsünü yapardı. Onlara, zaten içlerinde var olan şeyi gösterirdi: Korkuyu. Kıskançlığı. Açlığı. Ölümsüzlük arzusunu. İktidar hırsını. Ve sonra fısıldardı: “Bunlar sen değilsin sanıyorsun. Ama sensin.”
 
-En-Nakar’ın gücü buydu. O, ayna gibiydi. Ama aynaların aksine, insana en karanlık köşesini gösterir ve “Bak, bu sensin,” derdi. Ve insan, o andan itibaren kendi karanlığını inkâr edemezdi. Çünkü artık dışarıdan bir ses onu doğrulamıştı. Aynanın gösterdiğini yok sayabilirsin. Ama bir başkası da aynı şeyi gördüğünü söylerse, artık yok sayamazsın. En-Nakar yalan söylemezdi; onun korkunçluğu da buydu. Söyledikleri makuldü. Mantıklıydı. Çoğu zaman doğruydu. Sadece, söylenmemesi gereken doğrulardı. Tarih kitaplarında bu etkiyi “deli”lik, “ihanet”, “kötü yönetim” diye kaydederler. Kimse o fısıltının varlığını yazmadı. Çünkü yazanlar genellikle fısıltının etkisi altındaydı.
+En-Nakar’ın gücü buydu. O, ayna gibiydi. Ama aynaların aksine, insana en karanlık köşesini gösterir ve “Bak, bu sensin,” derdi. Ve insan, o andan itibaren kendi karanlığını inkâr edemezdi. Çünkü artık dışarıdan bir ses onu doğrulamıştı. Aynanın gösterdiğini yok sayabilirsin. Ama bir başkası da aynı şeyi gördüğünü söylerse, artık yok sayamazsın. En-Nakar'ın yalan söylemesi çoğu zaman gerekmiyordu; onun korkunçluğu da buydu. Söyledikleri makuldü. Mantıklıydı. Çoğu zaman doğruydu. Sadece, bir gerçeği söyleyip öteki gerçeği karanlıkta bırakıyordu. Tarih kitaplarında bu etkiyi “deli”lik, “ihanet”, “kötü yönetim” diye kaydederler. Kimse o fısıltının varlığını yazmadı. Çünkü yazanlar genellikle fısıltının etkisi altındaydı.
 
 İlk gerçek direniş sessizlikle başladı. Kılıçla, orduyla, tanrı buyruğuyla değil. Sessizlikle.
 
@@ -46,7 +46,25 @@ Eirene adamın gözlerine baktı. Bir an, çok kısa bir an, orada gri bir yorgu
 
 Eirene cebindeki taşı bir kez daha sıktı. Soğuktu. Bir kelime kadar ağırdı. O taş, ona köyde öğrendiği tek şeyi hatırlatıyordu: bu şeye atılan her adım ona doğru atılıyordu. Öfke onu besliyordu. İhbar onu besliyordu. Kahramanlık onu besliyordu. Geriye tek bir şey kalıyordu. Beslememek.
 
-Eirene ona su uzattı. Adam içmedi. "Konuşursam," dedi, "daha fazla insan ölecek." Eirene başını salladı. Suskunluk, o andan itibaren silah hâline geldi.
+Eirene ona su uzattı. Adam içmedi. "Konuşursam," dedi, "daha fazla insan ölecek."
+
+Eirene kupayı aralarındaki taşın üstüne koydu.
+
+"Efendinin tabletindeki adı kim sildi?"
+
+Adam önce gözlerini kaçırdı. "Yabancı hangi tablete bakacağımı gösterdi."
+
+"Kim değiştirdi?"
+
+"Ben."
+
+Bir süre sustular. Adam yeniden konuştu: "O zaman ben de onun gibiyim."
+
+Eirene başını iki yana salladı. "Yaptığın şey senin. Öteki bütün kötülüklerin de senin olması gerekmiyor."
+
+Adam, ilk defa ona bakıp ağladı. Eirene kalkmadı. Onun yerine konuşmadı, korkusunu merak eden yolculara anlatmadı, bir bağışlanma sözü vermedi. Kupayı yakınına sürdü. Adam içebilene kadar yanında oturdu.
+
+Suskunluk, o andan itibaren silah hâline geldi. Ama bir insanın kendi yaptığını söylemesiyle, yabancının onu daha kötüsüne çağırmasına cevap vermesi aynı şey değildi. Eirene henüz bu ayrımın ne kadar zor korunacağını bilmiyordu.
 
 Kervan yolları boyunca birbirine benzeyen haberler yayılmıştı. Eirene'nin gördüğü yüzü başka diyarlarda da görenler, aynı izleri takip ederek kervansaraya ulaşmıştı. O gece taş masanın başında beş kişi buluştu. Mısırlı astronom, Pers ateş rahibi, Hintli matematikçi, Çinli kâtip Lu Shen ve Eirene. Beşi beş ayrı uçtan, ayrı inançlardan gelmişti. Birbirlerinin dilini doğru dürüst bilmiyorlardı. Ama hepsi aynı yüzü görmüştü — kendi krallarında, kendi tapınaklarında, kendi köylerinde. Mısırlı astronom masaya beraberinde taşıdığı yazı tomarını açtı. Lu Shen sarayda bambu çıtalara, kimi zaman ipeğe yazmaya alışmıştı; bu ince papirüs şeritleri yolculukta daha hafifti. Ortak bildikleri birkaç söz ve işaretle anlaştılar. Her biri kendi dilinde aynı cümleyi bir şeride yazdı: *Sessizlik bir silahtır.* Beş ayrı yazı. Tek bir cümle.
 
@@ -56,7 +74,7 @@ Roma bunu bilmedi. Kartaca bunu bilmedi. Halklar bunu savaş, ticaret ve salgın
 
 Kâseyi boşalttıkları gece, kervansarayın avlusunda bir köpek uludu. Beş kişi masada kaldı. Kimse isim söylemedi. Lu Shen papirüse *sessizlik* yazdı, sonra henüz ıslak mürekkebi bezle sildi. Yazmak da sesti, o gece. Eirene taşı masaya koydu. "Bunu unutmayın," demedi. Sadece bıraktı. Pers rahibi ateşe bakmadı; ateş yoktu. Matematikçi toza parmaklarıyla bir denklem çizdi; sabaha silinecekti. Astronom kardeşini düşündü, söylemedi. Sabah yollar ayrıldı. Aynı yöne değil. Aynı yasağa. İsim yok. Cevap yok. Besleme yok. Küçük bir mühür, henüz yedi değildi. Beş ağızda.
 
-Kâtip, avluda, hâlâ titriyordu. Eirene ona bakmadı uzun. Bakmak, sormak olurdu. Adam suyu sonunda içti. Teşekkür etmedi. Teşekkür sesti. Gitti. Nereye, bilinmedi. İyi. Bilinmeyen, o sabah, bir tür korumaydı.
+Sabah kâtip avluda uyanıp Eirene'nin yanına geldi. Boş kupayı geri verdi. "Efendimin çocukları hayatta," dedi. "Onları arayacağım." Eirene adamın nereye gittiğini sormadı. Ne bulacağını da bilmiyordu. Yalnız, kupayı alırken eli titremiyordu artık.
 
 Öğleye doğru beş kişi yeniden buluşmadı. Gerek yoktu. Aynı yasağı taşımak, masaya oturmaktan daha sağlamdı. Eirene doğuya baktı. Lu Shen batıya. Matematikçi denklemi tozda bırakmıştı; çoban duvar örmüştü belki. Fikir, duvarda değil, ağızlarda susuyordu. Pers rahibi bir tapınağa girdi, ateşe bakmadı, çıktı. Astronom kardeşinin adını bir kez daha yuttu. O gün imparatorluklar savaştı. Mühürcüler, isimsiz, yürüdü. Küçük mühür, beş ağızda, henüz yedi değildi. Yine de tutuyordu.
 

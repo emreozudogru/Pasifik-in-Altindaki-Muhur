@@ -42,13 +42,25 @@ O, savaş alanlarından gelmiş bir hekimdi. Adı Eirene'ydi; Ege'den, Kos'tan. 
 
 Eirene konuşmadı. Sadece izledi. İyi bir hekim önce izler.
 
+Hastalığın üçüncü günü bir kadın, kızını kucağına alıp Eirene'nin kaldığı eve geldi. Çocuk yeniden konuşabiliyordu; annesi bunu göstermek ister gibi ona durmadan adını soruyordu. Eirene çocuğun ellerini tuttu. Parmakları güçsüzdü. Konuşması geri dönmüştü ama hâlâ susuzluktan kıvranıyordu.
+
+"Su," dedi çocuk, annesinin sorularına cevap vermek yerine.
+
+Kadın yabancının öğrettiği şekilde hazırlanmış bir testi getirmişti. Eirene suyun bulanıklığını görünce testiyi yana koydu. "Ona başka su bulalım."
+
+"Ama konuştu," dedi kadın. "Onu gördün."
+
+"Gördüm. Şimdi de susadığını görüyorum."
+
+Kapıda duran kralın kılıç taşıyıcısı tartışmayı duydu. Kılıcını sedire bıraktı, boş testiyi aldı. Köyün dışında, askerlerin kullandığı kuyudan su getirdi. Çocuk içebildiği kadar içti, sonra uyudu. Annesi yabancıya teşekkür etmek için meydana gitti. Adam boş testiyi Eirene'ye bırakıp kılıcını aldı. Çocuğun kime teşekkür ettiğinin bir önemi yoktu onun için. Eirene, o gün bu adama güvenmişti.
+
 Yabancı artık kralın yanında, taş bir tahtta oturuyordu. Konuşmuyordu. Sadece gülümsüyordu. Ve etrafındaki herkes, onun sustuğu yerde, kendi en karanlık fikrinin sesini duymaya başladı.
 
 Genç bir kâtip yabancının yanına oturdu. Yabancı ona eski bir tabletin nasıl okunacağını gösterdi — sadece gösterdi, başka bir şey söylemedi. Kâtip o gece tableti kendi lehine çevirdi; efendisinin adını kazıdı, yerine kendi adını yazdı. Ertesi hafta sarayın en yüksek görevine yükseldi. Efendisi, kendi mührünü taşıyan adama, "Senin sayende yaşıyoruz," dedi.
 
 Dördüncü haftada ilk cesetler bulundu.
 
-Savaşın iptal edildiği köyde. Köylüler komşu ordunun gelip herkesi kılıçtan geçirdiğini sandılar. Ama kılıç izi yoktu. Sadece susuzluk. Nehir kurumuştu. Yabancının öğrettiği "temizlik" yöntemi — kaynatılan su, karıştırılan kül — köyün tek pınarını yavaş bir zehre çevirmişti. Çocukları kurtaran el, köyü öldüren eldi. Aynı el. Aynı öğüt.
+Savaşın iptal edildiği köyde. Köylüler komşu ordunun gelip herkesi kılıçtan geçirdiğini sandılar. Ama kılıç izi yoktu. Sadece susuzluk. Nehir kurumuştu. Yabancının öğrettiği "temizlik" yöntemi — kaynatılan su, karıştırılan kül — köylülerin gözünde tartışılmaz bir buyruğa dönüşmüştü. Başta yalnızca kaplarında yaptıkları işi, sonra bütün pınara uygulamışlardı. Suyu içilemez hâle getirdiklerinde bile öğüdün yanlış olabileceğini düşünmemişlerdi. Çocukların iyileşmesinden doğan minnet, köyün susuzluğuna dönüşmüştü. Aynı el. Aynı öğüt.
 
 Köylüler bunu yabancının öğüdüyle ilişkilendirmedi. Çünkü herkes yabancıyı kurtarıcı biliyordu — ve insan, kurtarıcısından şüphe etmeyi en son öğrenir.
 
@@ -62,9 +74,21 @@ Doğru sonuca vardı.
 
 Kimse itiraz etmedi. Çünkü bu doğruydu. Yabancı gerçekten de her felaketin ortasındaydı. Kılıç taşıyıcısı haklıydı. Ve işte bu yüzden tehlikeliydi — çünkü adam, doğru olduğundan emindi.
 
-Eirene kalabalığın arkasından bir adım öne çıktı. Tek kelime etti: "Dur."
+Eirene kalabalığın arkasından bir adım öne çıktı. "Dur," dedi.
 
-Ama meydan onu duymadı. Doğru bir öfkenin sesi, yaşlı bir kadının fısıltısından her zaman daha yüksektir.
+Kılıç taşıyıcısı döndü. Onu tanıdı. "Sen de gördün."
+
+"Üç evde hâlâ yaşayanlar var. Su gerekiyor. Geçen seferki kuyuya git."
+
+Adamın bakışı meydana döndü. "Sonra."
+
+"Ama onlar bekleyemez."
+
+"Önce bunu bitireceğim." Kılıcını gösterdi. "Bir daha kimsenin su aramasına gerek kalmasın diye."
+
+Adam kötü bir şey istediğini düşünmüyordu. Eirene bunu, yıllar geçse de unutamadı. Bir zamanlar çocuğa su getirmek için bırakabildiği kılıcı, şimdi aynı çocuk adına elinden bırakamıyordu.
+
+Aralarında mesafe açıldı. Eirene bir şey daha söylemek istedi. Ama meydan onu duymadı. Doğru bir öfkenin sesi, yaşlı bir kadının sesinden her zaman daha yüksektir.
 
 Kılıç taşıyıcısı yabancıya yürüdü. Yabancı kaçmadı. Direnmedi. Sadece başını hafifçe eğdi — neredeyse minnetle. Kılıç kalktı. İndi.
 
@@ -86,7 +110,9 @@ Yabancının bedeni ölmüştü. Ama yabancı ölmemişti. Onu öldüren adamın
 
 Bunu tek bir kişi gördü.
 
-Eirene, meydanın kıyısında, hareketsiz durdu. Ağlamadı. Bağırmadı. İhbar etmedi. Çünkü o an öfkenin, ihbarın, kahramanlığın, hatta adalet duygusunun onun yemeğine dönüşebileceğini anladı. Ona karşı atılan her adım, ona doğru atılıyordu.
+Eirene, meydanın kıyısında, hareketsiz durdu. Ağlamadı. Bağırmadı. Bir insan daha öldürülmesi için kalabalığa isim vermedi. Çünkü o an öfkenin, kahramanlığın, hatta adalet duygusunun onun yemeğine dönüşebileceğini anladı. Ona karşı atılan o adımların hepsi, ona doğru atılıyordu.
+
+Hasta evine döndüğünde kızın annesi yoktu. Çocuk sedirin altında, dizlerini göğsüne çekmiş oturuyordu. Eirene onu kaldırdı. Kız annesini sordu. Eirene bilmediğini söyledi. Suyu getiren askeri sordu. Onu da çağırmadı. Köyün dışındaki kuyunun yanına vardıklarında çocuk sığınanlar arasındaki bir kadını görünce ona koştu. "Anneanne!" Yaşlı kadın kızın titremesini görünce onu kucağına aldı. Eirene o titremeyi kesmek istemedi; çocuk doğru şeyden korkuyordu. Sonra kuyunun başından ayrıldı. Meydanda bir düşmanı bekleyenler vardı, burada ise bir çocuğu.
 
 O şey öldürülemezdi. Öldürmek, onun en sevdiği şeydi.
 
