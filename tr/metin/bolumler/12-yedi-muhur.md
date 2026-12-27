@@ -172,13 +172,11 @@ Dördüncü gün, sabaha karşı.
 
 Bu mühür, beklenmişti. Yolculuğun başından beri herkes, son mührün bir bedel isteyeceğini seziyordu. Kıyıda o yedi satır doldurulunca bunun adını da öğrenmişlerdi. Ve herkes, onun ne isteyeceğini de biliyordu.
 
-Lu Shen bıçağını çıkardı.
+Lu Shen öne çıktı.
 
-Avucunu kesti.
+Kan, obsidyen kapıya sürüldü. Sıcaktı; siyah taşın üzerinde bir an parladı, sonra koyulaştı. Diğerleri sırayla kendi kanlarından iz bıraktı. Mısırlı. Pers. Arabistanlı. Anadolulu.
 
-Kan, obsidyen kapıya sürüldü. Sıcaktı; siyah taşın üzerinde bir an parladı, sonra koyulaştı. Diğerleri sırayla aynı şeyi yaptı. Mısırlı. Pers. Arabistanlı. Anadolulu.
-
-Her biri bıçağı aldı, avucunu kesti, kanını kapıya koydu.
+Eirene, tünelin ağzında bekleyen genç adamı gördü. Genç ellerine baktı; yeni gelenlerin yaptığı işi tekrarlamak istiyor gibiydi. Eirene ona başını iki yana salladı. İstemediği gibi, istediğini düşündüğü o biçimde de ondan bir bedel almayacaklardı. Buraya gelirken altı kişi bir yük kabul etmişti. Genç, adasında kalan hayatı korumak için gerekli olanı zaten yapmıştı. O gün onun eli eşiğe değmedi.
 
 Her biri birbirinin gözüne baktı.
 
@@ -194,17 +192,19 @@ Sonra Anadolulu usta öne çıktı.
 
 Son kurşun halkayı döktü. Bu, dört gün boyunca onun bekleyen işiydi — en ağırı, en sonuncusu. Kurşun eridi, döküldü, kilidin son boşluğunu doldurdu. Halka soğurken, ustanın elleri titriyordu. Yedi yıl boyunca herkesten çok yıpranan oydu; sandığın gevşeyen halkalarını kendi gövdesiyle bastırmış, gemide kırılan direklerle boğuşmuş, parmaklarını bloğun altında ezdirmiş, her sabah parmaklarını teker teker zorlayarak açmış, sonra yeniden çekice sarılmıştı.
 
-Şimdi halka soğudu.
+Şimdi halka soğuyordu. Usta çekilip yerli gence eliyle yerini gösterdi. Genç birkaç gün önce öğrendiği gibi taşın kenarına eğildi, çatlağı aradı. Başını kaldırdı; her şey yerindeydi.
 
-Ve usta, halka soğurken, yere oturdu.
+Ve usta, halka soğurken, yere oturdu. Gence işaret etti; taş artık onun elinde değildi. Bir şey söylemek için ağzını açtı ama sesi çıkmadı.
+
+Eirene koştu. İki kişiye işaret etti; ustanın düşmemesi için onu tuttular. Ustanın eli bir an Eirene'nin koluna değdi. Çocuğunu gördü mü, elini dert ettiği taşı mı düşündü, hiçbiri bilemedi.
 
 Bir daha kalkmadı.
 
-Kimse adını çağırmadı. Eirene yanına eğildi, bileğindeki nabzı yokladı. Yoktu. Onun bedeli buydu: sessizce indirilen bir yük gibi, sessizce bitti. Sonra Eirene'nin bakışı yüzünden ellerine kaydı. Açılmış, durmuş, kanı kurumuş ellere. Bir bedeni neyin tükettiği, yüzünden değil, elinden okunurdu. Bu el, yolu okumuştu.
+Eirene bileğindeki nabzı yeniden yokladı. Yoktu. O anda mührün tutmasından çok adamın bir kez daha nefes almasını istiyordu. Genç, kendisine bırakılan çekici tutuyordu; ustanın öldüğü yerde ölmek zorunda değildi. Usta, taşıyabildiği son yükü indirmişti. Eirene'nin bakışı ustanın yüzünden ellerine kaydı. Açılmış, durmuş, kanı kurumuş ellere. Bir bedeni neyin tükettiği, yüzünden değil, elinden okunurdu. Bu el, yolu okumuştu.
 
 Eirene en sona kaldı.
 
-Bıçağı aldı. Avucunu kesti. Ama kanı kapıya sürmedi.
+O da kendi kanından iz bırakmayı kabul etti. Ama kanını kapıya sürmedi.
 
 Kapının eşiğine çöktü. Kan bulaşmış parmaklarını taşa tek tek bastırdı. Yavaşça.
 
@@ -216,7 +216,7 @@ Aynı izi daha önce de bırakmıştı. Bir vadide, astronomun kardeşinin yanı
 
 Lu Shen ona baktı.
 
-"Kan değil," dedi Eirene. "Bedel. Ama kan yeterliydi, benim için."
+"Kan değil," dedi Eirene. "Bedel. Bugün benim verebildiğim şey bu. Bir gün bir başkasından aynısını istemeyin."
 
 Lu Shen cevap vermedi. Anlamadı — ya da anladı ama söyleyemedi. Çünkü o, taşa kazınacak kelimeyi çoktan seçmişti ve o kelime *kan*dı. Kan somuttu. Bedel soyuttu. Soyutun torunları olmuyordu.
 
@@ -252,7 +252,15 @@ Sonra döndüler.
 
 Ve yerin altında, obsidyen odada, iki bin yıllık bir bekleme başladı.
 
-Kıyıda, panolu kulübenin önünde, tünelde çalışan genç (adı hâlâ yoktu) sabah balık kokusu içinde durdu. Çivileri yokladı. Yerindeydi. İçeride mühür kapanmıştı; dışarıda tahta panolar hâlâ işliyordu. Eirene uzaktan baktı, el kaldırmadı. Selam da sesti. Genç annesine demedi. Karısına demedi. Yıllar sonra kulübe yıkılınca panolar denize dağıldı; alışkanlık kaldı. O koyda pencereler gece kapanırdı. Bu kez sebep, taşın altındaki odanın kapanışıyla aynı elden geliyordu: bakma, cevap verme, isim koyma. Genç o sabah denize tükürdü, tuzlu. Sonra balığa gitti. Hikâye orada bitti. Pano, mührün isimsiz torunuydu.
+Kıyıda, panolu kulübenin önünde, tünelde çalışan genç sabah balık kokusu içinde durdu. Ustanın öğrettiği gibi tahtanın kenarına dokundu; iki çividen biri gevşemişti. Onu yerine oturttu. İçeride mühür kapanmıştı; dışarıda tahta pano da yerindeydi.
+
+Karısı panonun artık gerekip gerekmediğini sordu. Genç, "Gece bir ses duyarsan pencereyi hemen açma," dedi. "Uyandır beni. Önce beraber dinleyelim."
+
+"Ya biri gerçekten yardıma ihtiyaç duyuyorsa?"
+
+Genç durdu. Tünelde bağırdığı gün öteki adamın elini hatırladı. “O zaman yardım ederiz.”
+
+Yıllar sonra kulübe yıkıldı, tahta panolar denize dağıldı; alışkanlık kaldı. O koyda pencereler gece kapanırdı. Bir çocuk, dedesinin neden önce bekle dediğini bilemeyecekti. Yine de pencerenin yanında o küçük duraksamayı öğrenecekti. Pano, mührün isimsiz torunuydu.
 
 Beş gölge adadan ayrılırken genç gemiye bakmadı. Bakmak, veda etmek olurdu. Veda, isim isterdi. Sis kapandı. Ada, dışarıdan, yine sıradan bir kara kayaydı. İçeride bekleme. Dışarıda pano. İkisi de sustu.
 

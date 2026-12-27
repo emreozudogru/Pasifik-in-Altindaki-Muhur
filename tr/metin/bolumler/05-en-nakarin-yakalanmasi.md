@@ -42,7 +42,7 @@ Ama asıl savaş, o gece başladı.
 
 Gece yarısı. Vadi rüzgârsızdı. Ateşler sönmüştü. En-Nakar zincirliydi, gözleri kapalıydı. Nöbetçiler uyanıktı. Her şey yolundaydı.
 
-Sonra Mısırlı astronomun kardeşi geldi. Genç bir adam, adı kayıtlara geçmedi. Sadece yiyecek getirmek için gelmişti. Kervanın erzağı bitmişti, o da yakındaki bir köyden ekmek ve kuru et almıştı. Ağabeyinin haber bıraktığı yerden yolunu bulmuştu. Yükü bırakmak, biraz dinlenmek istiyordu. Uzaktan zincir sesini duyunca, ağabeyinin yeni bir hayvan satın aldığını sandı. Yolculuğun gerçek tehlikesinden habersizdi; ona söylenmemişti. Karanlıkta kimse onu fark etmedi.
+Sonra Mısırlı astronomun kardeşi geldi. Genç bir adam, adı kayıtlara geçmedi. Sadece yiyecek getirmek için gelmişti. Kervanın erzağı bitmişti, o da yakındaki bir köyden ekmek ve kuru et almıştı. Ağabeyinin söylediği kasabada yükü bırakacaktı. Ama oradaki kervancı ona ağabeyinin kampının yalnızca birkaç saat ötede olduğunu söylemişti. Bir süredir onu görmüyordu; erzakı kendi götürüp yüzünü görmeye karar verdi. Yükü bırakmak, biraz dinlenmek istiyordu. Uzaktan zincir sesini duyunca, ağabeyinin yeni bir hayvan satın aldığını sandı. Yolculuğun gerçek tehlikesinden habersizdi; ona söylenmemişti. Karanlıkta kimse onu fark etmedi.
 
 En-Nakar gözlerini açtı.
 

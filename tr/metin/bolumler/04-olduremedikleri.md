@@ -94,7 +94,7 @@ Karar gecesi, masanın etrafında kimse alkışlamadı. Mısırlı astronom oğl
 
 Yola çıkmadan önceki son saatte astronom, kervansaray kapısında bekleyen bir ulakla kardeşine kısa bir haber gönderdi. Erzak gerektiğinde hangi kasabalara haber bırakacağını söyledi. Ne taşıyacaklarını söylemedi. Kardeşi yıllardır onun işlerini sorusuz sualsiz yapardı; bunu da yapacağını biliyordu.
 
-"Yolun hiçbir yerinde bizi aramasın," diye ekledi.
+"Erzakı birbirimizi tanıyan kervancıların yanına bıraksın. Biz kendimiz alırız; bizzat peşimizden gelmesin," diye ekledi.
 
 Ulak, "Neden?" dedi.
 

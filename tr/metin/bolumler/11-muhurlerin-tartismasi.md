@@ -44,7 +44,15 @@ Herkes onu bekliyordu. Çünkü sessizlik bir kişi için bile zordu; bir toplul
 
 "Nasıl öğrenecek?" diye sordu usta. "Söylemeden?"
 
-"Tam olarak."
+"Belki," dedi rahip. "Ama bütünü söylemeden."
+
+Usta, tüneldeki işçiyi hatırladı. "Bir taş üstüne geliyorsa, birinin bağırması gerekir."
+
+Lu Shen kalemini bıraktı. "Sandık konuşulmasın."
+
+"Taş başka," dedi usta. "Sandık başka."
+
+Eirene ateşin kenarındaki boş bir şeride iki çizgi çekti. "Sandığın sesini başkasına taşıma. Ama bir insanın başı dertteyse sesini duyur." Lu Shen ilk çizginin yanına bir işaret çizdi, ikincisinin yanına başka bir işaret. Kayıttaki beşinci satıra ise yalnızca *sessizlik* yazdı. Taşa uzun bir cümle kazımanın zor olacağını, gelecekte kimin hangi dilde okuyacağını bilemeyeceklerini söyledi.
 
 Uzun bir sessizlik oldu.
 
@@ -74,7 +82,11 @@ Lu Shen onu okudu. Başını kaldırıp Eirene'ye baktı.
 
 Anadolulu usta, kanayan ellerini açtı. “Taş ve kurşun da bedel ister,” dedi. “Biz yedi ayda yedi beden kaybettik. Bu da bir bedel.”
 
-Kimse itiraz etmedi.
+Eirene ona baktı. "O bedeli, ölenler ödedi. Bizim hesabımıza yazamayız."
+
+Tüccar eliyle ateşe doğru koyduğu bir taşın yerini değiştirdi. Ölen işçilerden birine borçlu olduğu karşılığı, adamın ailesine vermişti. Ne kadar verirse versin adam dönmeyecekti. Kendi harcadığı gümüşü o adamın yaşamıyla aynı şey sanmak istemedi. "Doğru," dedi, ötekilere değil, kendi hesabına.
+
+Kimse hemen itiraz etmedi.
 
 Kimse de tam anlamadı.
 
@@ -112,7 +124,7 @@ Eirene başını salladı. O gece daha konuşmadılar. Sabah mühürleme başlay
 
 Gece yarısından sonra, tünelin ağzında bir yerli genç nöbet tutuyordu. Adı kayda girmedi. Elinde bir lamba, ayağında ıslak kum. İçeriden, gümüş perdelerin arkasından, nefes gibi bir ritim geliyordu. Genç lamba ışığını duvara tuttu. Obsidyen parladı. Sonra ses, kendi annesinin sesiyle fısıldadı: "Adını söyle. Beni çıkar. Sen de kurtulursun."
 
-Genç dudağını araladı. Bir hece hazırdı. Sonra Eirene, kıyıdan, sessiz adımlarla geldi. Elini gencin omzuna koydu. Hekim eli. Sıkı. İşaret: hayır. Genç sustu. Lambayı indirdi. Eirene balmumu uzatmadı; yol boyunca taşıdıkları balmumu artık tükenmişti. Sadece baktı. Genç anladı. O gece tünelin ağzında iki kişi oturdu, isimsiz. Sabaha karşı genç kalktı, kulübesine indi, denize bakan panoyu bir kez daha yokladı. Çivi yerindeydi. Annesine demedi. Karısına demedi. Mühür, henüz taşa basılmadan, ağızda ve tahtada birden işliyordu.
+Genç dudağını araladı. Bir hece hazırdı. Sonra Eirene, kıyıdan, sessiz adımlarla geldi. Elini gencin omzuna koydu. Hekim eli. Sıkı. İşaret: hayır. Genç sustu. Lambayı indirdi. Eirene balmumu uzatmadı; yol boyunca taşıdıkları balmumu artık tükenmişti. Gencin yüzüne baktı. Sonra tüneli değil, kulübelerin olduğu tarafı gösterdi. Annesi o tarafta, evinde uyuyordu. Genç de orayı biliyordu. O gece tünelin ağzında iki kişi oturdu. Sabaha karşı genç kalktı, kulübesine indi, denize bakan panoyu bir kez daha yokladı. Çivi yerindeydi. Annesini uyurken gördü. Sandığın sesine cevap vermeden annesinin gerçekten nerede olduğunu öğrenmişti. Mühür, henüz taşa basılmadan, ağızda ve tahtada birden işliyordu.
 
 Şafağa doğru Anadolulu usta, son halka için hazırladığı kurşunu tünelin ağzına taşıdı. Pers rahibi sönmüş ateşin başından kalktı. Sis yüzünden ne deniz ne gökyüzü seçilebiliyordu. Astronom, gece boyunca çizdiği haritayı kapattı.
 
